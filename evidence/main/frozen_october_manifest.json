@@ -1,0 +1,140 @@
+{
+  "classification": "RETROSPECTIVE_NEWLY_COLLECTED_AND_LOCKED_NOT_STRICT_POST_P3_LOCK",
+  "collection_script_sha256": "0f723067a1560b1b980a6015f678e2fbf11edab7b07ffd85dc8850d208d5acef",
+  "created_utc": "2026-10-27T16:50:46.932043+00:00",
+  "daily_ncbi_counts_at_collection": {
+    "2026/10/20": 4188,
+    "2026/10/21": 502,
+    "2026/10/22": 5020,
+    "2026/10/23": 10544,
+    "2026/10/24": 5451,
+    "2026/10/25": 1724,
+    "2026/10/26": 5507
+  },
+  "data_sha256": "38d692aff2cbd8a57acd789c1a6b19280efdef1ed234e3de01db54ad38382952",
+  "date_semantics": "PubMed MEDLINE citation DateCreated (CRDT), not EDAT or publication date",
+  "limitations": [
+    "Retrospective 20-26 October window overlaps period of P3 final experimental work; do NOT call strictly post-lock.",
+    "No tokenizer scores were viewed before freezing; selection is based on fixed creation dates and a seeded random PMID order. V3 XML date correction performed before scoring.",
+    "Only exact normalized text overlap against accessible training sample and earlier evaluations was checked, NOT full 38GB corpus.",
+    "NCBI records may be updated between PMID snapshot and EFetch; creation date is verified in PubMedPubDate PubStatus=entrez.",
+    "Moses preprocessing approximates but does not perfectly replicate historical preprocessing."
+  ],
+  "model_sha256": {
+    "P2_v2": "4ebfedde689b566e18d3a5f64f6111c59f54d842203caf35f28d76d8d3eb1885",
+    "P3": "2d9f9bebe27fc812cb2f22fb576ce23d9576e2c70512274c9dd035f132cd12c5"
+  },
+  "ncbi_create_end": "2026/10/26",
+  "ncbi_create_start": "2026/10/20",
+  "ncbi_total_hits_at_collection": 32936,
+  "num_documents": 2000,
+  "overlap_audit": {
+    "exact_normalized_matches": 0,
+    "files_scanned": {
+      "heldout": 200621,
+      "prior_2026": 4985,
+      "train_sample": 1980025
+    },
+    "limitations": "Exact normalized text only; non-identical duplicates and full unsampled 38GB training corpus not exhaustively checked."
+  },
+  "prior_2026_sha256": "c8703f1c19433024176ab395989e9593c6b487d334ac967acdc9e38f1d3aaeb6",
+  "protocol_change": "v1 Oct27 EDAT had one PMID; v2 stopped on 10K ESearch limit; v3 retrieved 32936 PMIDs but rejected all because XML DateCreated was removed in 2018; v4 reads CRDT from PubMedPubDate PubStatus=entrez. No earlier version produced tokenizer scores.",
+  "query": "(2026/10/20:2026/10/26[crdt]) AND hasabstract[filter]",
+  "records_examined": 2160,
+  "sample_pmids_sha256": "08a781272b54d2b6c5540817cd8073e38dae9c280d4d72e0af7aec9000bbdc22",
+  "scoring_spec": {
+    "CI": "2000 paired document bootstrap resamples, relative percent token savings",
+    "fertility": "sum token counts / sum whitespace-separated words",
+    "formats": [
+      "raw_whitespace_collapsed",
+      "moses_style"
+    ],
+    "models": [
+      "P3_42K",
+      "P2_v2_42K",
+      "BioGPT_published"
+    ],
+    "primary": "raw_whitespace_collapsed",
+    "secondary": "moses_style as legacy-corpus comparison",
+    "token_count": "every emitted ID counted including standalone ▁; no added model special tokens"
+  },
+  "snapshot_method": "Exhaustive creation-day ESearch; large day split by disjoint UID ranges, paginated leaf ID retrieval (each <=9000); reuse exact V3 snapshot when eligible",
+  "status": "FROZEN_NEVER_RETUNE",
+  "terms_sha256": "788760ab3b4bfb6d1cbe9982336f86146bb5929369304cb7e1034dfc22c87d93",
+  "train_source_sha256": "e838055c862259a9684053c580d5d5d21c5cecd5071875f08fafc9b19a6ba056",
+  "uid_partition_audit": {
+    "2026/10/20": [
+      {
+        "count": 4188,
+        "n_pages": 2,
+        "uid_max": null,
+        "uid_min": null
+      }
+    ],
+    "2026/10/21": [
+      {
+        "count": 502,
+        "n_pages": 1,
+        "uid_max": null,
+        "uid_min": null
+      }
+    ],
+    "2026/10/22": [
+      {
+        "count": 5020,
+        "n_pages": 3,
+        "uid_max": null,
+        "uid_min": null
+      }
+    ],
+    "2026/10/23": [
+      {
+        "count": 6155,
+        "n_pages": 3,
+        "uid_max": 42915345,
+        "uid_min": 42907716
+      },
+      {
+        "count": 4389,
+        "n_pages": 2,
+        "uid_max": 42922974,
+        "uid_min": 42915346
+      }
+    ],
+    "2026/10/24": [
+      {
+        "count": 5451,
+        "n_pages": 3,
+        "uid_max": null,
+        "uid_min": null
+      }
+    ],
+    "2026/10/25": [
+      {
+        "count": 1724,
+        "n_pages": 1,
+        "uid_max": null,
+        "uid_min": null
+      }
+    ],
+    "2026/10/26": [
+      {
+        "count": 5507,
+        "n_pages": 3,
+        "uid_max": null,
+        "uid_min": null
+      }
+    ]
+  },
+  "v3_snapshot_migration": {
+    "from_version": "P3_FIXED_RETROSPECTIVE_CRDT_PAGINATED_UID_v3",
+    "old_eligible_count": 0,
+    "previous_pmids_inspected": 12060,
+    "prior_progress_sha256": "385af90f74f8dcbf1fa0ecef6992138df47e1da134daeaef167d52983cd6c805",
+    "reason": "V3 used obsolete MedlineCitation/DateCreated instead of PubMedPubDate PubStatus=entrez",
+    "restarted_efetch_offset": 0
+  },
+  "version": "P3_FIXED_RETROSPECTIVE_CRDT_XML_FIXED_v4",
+  "words_moses": 575378,
+  "words_raw": 483000
+}

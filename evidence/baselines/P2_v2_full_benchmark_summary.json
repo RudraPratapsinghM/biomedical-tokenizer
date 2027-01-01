@@ -1,0 +1,390 @@
+{
+  "version": "P2_V2_HONEST_BENCH_2026_10_25_complete_v2",
+  "created_utc": "2026-10-25T06:57:40.947575+00:00",
+  "settings": {
+    "version": "P2_V2_HONEST_BENCH_2026_10_25_complete_v2",
+    "quick": false,
+    "heldout": {
+      "path": "/content/drive/MyDrive/TRANSFER/tokenizer_ready/full_corpus_heldout.txt",
+      "size": 306245199,
+      "mtime_ns": 1790768927000000000
+    },
+    "mesh": {
+      "path": "/content/drive/MyDrive/TRANSFER/tokenizer_ready/mesh_full_descriptors.tsv",
+      "size": 641394,
+      "mtime_ns": 1788969439000000000
+    },
+    "fresh": {
+      "path": "/content/drive/MyDrive/TRANSFER/tokenizer_ready/pubmed_2026_eval_sample.tsv",
+      "size": 9478866,
+      "mtime_ns": 1792068004000000000
+    },
+    "num_docs": 200621
+  },
+  "tokenizers": {
+    "P2_v2": {
+      "heldout_fertility": 1.1376835290359852,
+      "heldout_total_tokens": 55727910,
+      "heldout_unknown_tokens": 0,
+      "heldout_lone_space_tokens": 230493,
+      "heldout_bytes_per_token": 5.353179205895215,
+      "fresh_2026_fertility": 1.169257832306042,
+      "fresh_2026_unknown_tokens": 0,
+      "mesh_avg_pieces": 3.854562010562739,
+      "mesh_lowercase_avg_pieces": 3.2515388818065927,
+      "legacy_fertility_diagnostic_only": 1.1958506967381237
+    },
+    "BioGPT": {
+      "heldout_fertility": 1.1336767444070028,
+      "heldout_total_tokens": 55531643,
+      "heldout_unknown_tokens": 1662,
+      "heldout_lone_space_tokens": 0,
+      "heldout_bytes_per_token": 5.372099093124257,
+      "fresh_2026_fertility": 1.1693875228079373,
+      "fresh_2026_unknown_tokens": 24,
+      "mesh_avg_pieces": 3.8784556547077034,
+      "mesh_lowercase_avg_pieces": 3.184847932981242,
+      "legacy_fertility_diagnostic_only": 1.1811662892732349
+    },
+    "tok_0": {
+      "heldout_fertility": 1.1322546785289611,
+      "heldout_total_tokens": 55461985,
+      "heldout_unknown_tokens": 130714,
+      "heldout_lone_space_tokens": 232152,
+      "heldout_bytes_per_token": 5.378846231342062,
+      "fresh_2026_fertility": 1.1624152786448723,
+      "fresh_2026_unknown_tokens": 6001,
+      "mesh_avg_pieces": 3.8009470041886724,
+      "mesh_lowercase_avg_pieces": 3.2087415771262067,
+      "legacy_fertility_diagnostic_only": 1.1505147883539888
+    },
+    "old_P2": {
+      "heldout_fertility": 1.176557018006778,
+      "heldout_total_tokens": 57632076,
+      "heldout_unknown_tokens": 114790,
+      "heldout_lone_space_tokens": 2304010,
+      "heldout_bytes_per_token": 5.176309959752274,
+      "fresh_2026_fertility": 1.213642337050438,
+      "fresh_2026_unknown_tokens": 5168,
+      "mesh_avg_pieces": 3.8763431069022034,
+      "mesh_lowercase_avg_pieces": 3.4458204334365323,
+      "legacy_fertility_diagnostic_only": 1.1279298401494022
+    },
+    "PubMedBERT": {
+      "heldout_fertility": 1.158787461926594,
+      "heldout_total_tokens": 56761658,
+      "heldout_unknown_tokens": 230,
+      "heldout_lone_space_tokens": 0,
+      "heldout_bytes_per_token": 5.255686664402932,
+      "fresh_2026_fertility": 1.1924441485784059,
+      "fresh_2026_unknown_tokens": 5,
+      "mesh_avg_pieces": 3.365725733017665,
+      "mesh_lowercase_avg_pieces": 3.365725733017665,
+      "legacy_fertility_diagnostic_only": 1.2059685751208118
+    },
+    "SciBERT": {
+      "heldout_fertility": 1.1880080392512884,
+      "heldout_total_tokens": 58192989,
+      "heldout_unknown_tokens": 12342,
+      "heldout_lone_space_tokens": 0,
+      "heldout_bytes_per_token": 5.126416328262499,
+      "fresh_2026_fertility": 1.220948465271574,
+      "fresh_2026_unknown_tokens": 741,
+      "mesh_avg_pieces": 3.5794937169914407,
+      "mesh_lowercase_avg_pieces": 3.5794937169914407,
+      "legacy_fertility_diagnostic_only": 1.2348302399009146
+    }
+  },
+  "comparisons": {
+    "P2_v2_vs_P2_v2": {
+      "heldout": {
+        "a": 1.1376835290359852,
+        "b": 1.1376835290359852,
+        "relative_pct": 0.0,
+        "difference": 0.0,
+        "difference_ci95": [
+          0.0,
+          0.0
+        ],
+        "bootstrap_replicates": 1000
+      },
+      "fresh_2026": {
+        "a": 1.169257832306042,
+        "b": 1.169257832306042,
+        "relative_pct": 0.0,
+        "difference": 0.0,
+        "difference_ci95": [
+          0.0,
+          0.0
+        ],
+        "bootstrap_replicates": 1000
+      },
+      "mesh_original": {
+        "a": 3.854562010562739,
+        "b": 3.854562010562739,
+        "relative_pct": 0.0,
+        "difference": 0.0,
+        "difference_ci95": [
+          0.0,
+          0.0
+        ],
+        "bootstrap_replicates": 1000
+      },
+      "mesh_lowercase": {
+        "a": 3.2515388818065927,
+        "b": 3.2515388818065927,
+        "relative_pct": 0.0,
+        "difference": 0.0,
+        "difference_ci95": [
+          0.0,
+          0.0
+        ],
+        "bootstrap_replicates": 1000
+      }
+    },
+    "P2_v2_vs_BioGPT": {
+      "heldout": {
+        "a": 1.1376835290359852,
+        "b": 1.1336767444070028,
+        "relative_pct": 0.35343272663481695,
+        "difference": 0.004006784628982407,
+        "difference_ci95": [
+          0.003855182448407332,
+          0.004178288433039849
+        ],
+        "bootstrap_replicates": 1000
+      },
+      "fresh_2026": {
+        "a": 1.169257832306042,
+        "b": 1.1693875228079373,
+        "relative_pct": -0.01109046397073099,
+        "difference": -0.0001296905018952632,
+        "difference_ci95": [
+          -0.0011311833874192046,
+          0.000781614475790722
+        ],
+        "bootstrap_replicates": 1000
+      },
+      "mesh_original": {
+        "a": 3.854562010562739,
+        "b": 3.8784556547077034,
+        "relative_pct": -0.6160607796549589,
+        "difference": -0.0238936441449642,
+        "difference_ci95": [
+          -0.035439810599162264,
+          -0.01289291568020397
+        ],
+        "bootstrap_replicates": 1000
+      },
+      "mesh_lowercase": {
+        "a": 3.2515388818065927,
+        "b": 3.184847932981242,
+        "relative_pct": 2.0940073193046693,
+        "difference": 0.06669094882535065,
+        "difference_ci95": [
+          0.05838462939355309,
+          0.0748552176288472
+        ],
+        "bootstrap_replicates": 1000
+      }
+    },
+    "P2_v2_vs_tok_0": {
+      "heldout": {
+        "a": 1.1376835290359852,
+        "b": 1.1322546785289611,
+        "relative_pct": 0.4794725612507378,
+        "difference": 0.00542885050702413,
+        "difference_ci95": [
+          0.0053098317316123056,
+          0.005581843414313927
+        ],
+        "bootstrap_replicates": 1000
+      },
+      "fresh_2026": {
+        "a": 1.169257832306042,
+        "b": 1.1624152786448723,
+        "relative_pct": 0.588649666507024,
+        "difference": 0.0068425536611698146,
+        "difference_ci95": [
+          0.006452909065167297,
+          0.007240856000585997
+        ],
+        "bootstrap_replicates": 1000
+      },
+      "mesh_original": {
+        "a": 3.854562010562739,
+        "b": 3.8009470041886724,
+        "relative_pct": 1.410569690000485,
+        "difference": 0.0536150063740668,
+        "difference_ci95": [
+          0.04643962848297214,
+          0.06064560189400838
+        ],
+        "bootstrap_replicates": 1000
+      },
+      "mesh_lowercase": {
+        "a": 3.2515388818065927,
+        "b": 3.2087415771262067,
+        "relative_pct": 1.333772248456233,
+        "difference": 0.042797304680386006,
+        "difference_ci95": [
+          0.03798852668002185,
+          0.04746038972864688
+        ],
+        "bootstrap_replicates": 1000
+      }
+    },
+    "P2_v2_vs_old_P2": {
+      "heldout": {
+        "a": 1.1376835290359852,
+        "b": 1.176557018006778,
+        "relative_pct": -3.304003832865565,
+        "difference": -0.03887348897079268,
+        "difference_ci95": [
+          -0.03906299431840762,
+          -0.0386660149422293
+        ],
+        "bootstrap_replicates": 1000
+      },
+      "fresh_2026": {
+        "a": 1.169257832306042,
+        "b": 1.213642337050438,
+        "relative_pct": -3.657132203567093,
+        "difference": -0.044384504744395814,
+        "difference_ci95": [
+          -0.045267871670497395,
+          -0.04340066699652059
+        ],
+        "bootstrap_replicates": 1000
+      },
+      "mesh_original": {
+        "a": 3.854562010562739,
+        "b": 3.8763431069022034,
+        "relative_pct": -0.5618980502701376,
+        "difference": -0.021781096339464234,
+        "difference_ci95": [
+          -0.028082316517938445,
+          -0.01591513385539975
+        ],
+        "bootstrap_replicates": 1000
+      },
+      "mesh_lowercase": {
+        "a": 3.2515388818065927,
+        "b": 3.4458204334365323,
+        "relative_pct": -5.638179800221965,
+        "difference": -0.19428155162993965,
+        "difference_ci95": [
+          -0.20101985066472408,
+          -0.18666727372063377
+        ],
+        "bootstrap_replicates": 1000
+      }
+    },
+    "P2_v2_vs_PubMedBERT": {
+      "heldout": {
+        "a": 1.1376835290359852,
+        "b": 1.158787461926594,
+        "relative_pct": -1.821208252937223,
+        "difference": -0.021103932890608856,
+        "difference_ci95": [
+          -0.02139784223705917,
+          -0.020835258366241897
+        ],
+        "bootstrap_replicates": 1000
+      },
+      "fresh_2026": {
+        "a": 1.169257832306042,
+        "b": 1.1924441485784059,
+        "relative_pct": -1.9444362488596045,
+        "difference": -0.023186316272363783,
+        "difference_ci95": [
+          -0.024665883399852206,
+          -0.021604332221743624
+        ],
+        "bootstrap_replicates": 1000
+      },
+      "mesh_original": {
+        "a": 3.854562010562739,
+        "b": 3.365725733017665,
+        "relative_pct": 14.523948661342345,
+        "difference": 0.4888362775450741,
+        "difference_ci95": [
+          0.4744809688581315,
+          0.5041376798397378
+        ],
+        "bootstrap_replicates": 1000
+      },
+      "mesh_lowercase": {
+        "a": 3.2515388818065927,
+        "b": 3.365725733017665,
+        "relative_pct": -3.392636841763519,
+        "difference": -0.11418685121107242,
+        "difference_ci95": [
+          -0.1267892915680204,
+          -0.10216171917683482
+        ],
+        "bootstrap_replicates": 1000
+      }
+    },
+    "P2_v2_vs_SciBERT": {
+      "heldout": {
+        "a": 1.1376835290359852,
+        "b": 1.1880080392512884,
+        "relative_pct": -4.236041217954966,
+        "difference": -0.05032451021530315,
+        "difference_ci95": [
+          -0.05062473253565879,
+          -0.05001172875954056
+        ],
+        "bootstrap_replicates": 1000
+      },
+      "fresh_2026": {
+        "a": 1.169257832306042,
+        "b": 1.220948465271574,
+        "relative_pct": -4.2336457627664466,
+        "difference": -0.051690632965532,
+        "difference_ci95": [
+          -0.053300674255468944,
+          -0.05003033891294512
+        ],
+        "bootstrap_replicates": 1000
+      },
+      "mesh_original": {
+        "a": 3.854562010562739,
+        "b": 3.5794937169914407,
+        "relative_pct": 7.684558636479277,
+        "difference": 0.27506829357129847,
+        "difference_ci95": [
+          0.2616955017301038,
+          0.28949371699144055
+        ],
+        "bootstrap_replicates": 1000
+      },
+      "mesh_lowercase": {
+        "a": 3.2515388818065927,
+        "b": 3.5794937169914407,
+        "relative_pct": -9.162045281098962,
+        "difference": -0.327954835184848,
+        "difference_ci95": [
+          -0.34114642141686397,
+          -0.3140748497541432
+        ],
+        "bootstrap_replicates": 1000
+      }
+    }
+  },
+  "caveats": [
+    "P2_v2 wrapper marker handling is separately self-tested; benchmark removes markers from all models.",
+    "Fertility uses every text token ID, excluding no standalone-space token.",
+    "Exact raw-text round-trip may fail under SentencePiece Unicode/whitespace normalization.",
+    "Tokenizer scores do not establish downstream language-model performance."
+  ],
+  "roundtrip_P2_v2": {
+    "exact": 20000,
+    "nfkc_equivalent": 0,
+    "other": 0,
+    "examples": [],
+    "sample_size": 20000,
+    "exact_pct": 100.0
+  }
+}

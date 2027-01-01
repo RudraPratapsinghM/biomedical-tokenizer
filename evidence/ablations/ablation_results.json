@@ -1,0 +1,225 @@
+{
+  "experiment": "P3_PAPER1_FULL42K_SELECTION_ABLATIONS_POSTHOC_V4_V1",
+  "created_utc": "2026-10-27T20:26:22.544512+00:00",
+  "interpretation": "POST HOC: V4 reference P3-vs-BioGPT/P2 results were viewed before these ablations were evaluated. Do not call this an untouched confirmatory comparison of ablation strategies.",
+  "frozen_documents_sha256": "38d692aff2cbd8a57acd789c1a6b19280efdef1ed234e3de01db54ad38382952",
+  "frozen_manifest_sha256": "8ccfb0c157e36bbf5f78a3e3c1f29fe2ac1c1e58949a27b0b8b5ff1c0040f9d6",
+  "original_counts_sha256": "da42ec498562f49baf7b2d9b284ffa313f4ebc1b73f20a1d714ef8fde4cdd670",
+  "control_models": {
+    "RANDOM100": {
+      "model_sha256": "6f7ea45e9b4b3a53216a97adfb2d83652ebcc3c5009c1c1008a82fcea9ef8896",
+      "terms_sha256": "041ffedae0abe33dd5583a93e11a7fcc54e9d75c16fa663d45c798c829fd9990",
+      "training_manifest_sha256": "c5f6938f16c99c111e494c1d4a37af8a5a339763aee0c0e29fd14829487f22b8",
+      "selection_manifest_sha256": "c585f4bf1ae719a4327d41d781a0d633d146b982a9e540cb205e249af570069b"
+    },
+    "FREQUENCY100": {
+      "model_sha256": "55b5da9cbd7040980f717d38d78b3e1d7080108fab359f1146ba5bdb4338eaa3",
+      "terms_sha256": "66e51952f20d986cbc357040c6be31bc1e8c574d9fc9aa241a7bd884fe5d8720",
+      "training_manifest_sha256": "1aa7809a7869f9adf8cb22ebd09caab190a3394ee29e6d5162ce91d30d6ef34b",
+      "selection_manifest_sha256": "2dc6f72d4b9f4f4e366856da592ac341bc1ddd3ee6a08eb2d2cf51c40facc6bf"
+    }
+  },
+  "bootstrap_seed": 20261028,
+  "bootstrap_resamples": 2000,
+  "formats": {
+    "raw_whitespace_collapsed": {
+      "words": 483000,
+      "tokens": {
+        "P3_42K": 675333,
+        "P2_v2_42K": 682027,
+        "BioGPT_published": 677170,
+        "RANDOM100": 681722,
+        "FREQUENCY100": 676809
+      },
+      "fertility": {
+        "P3_42K": 1.3982049689440994,
+        "P2_v2_42K": 1.412064182194617,
+        "BioGPT_published": 1.4020082815734989,
+        "RANDOM100": 1.411432712215321,
+        "FREQUENCY100": 1.4012608695652173
+      },
+      "paired": {
+        "RANDOM100_vs_P3_42K": {
+          "pct_fewer_tokens_new_model": -0.9460517996306983,
+          "new_model_tokens_saved": -6389,
+          "ci_95pct": [
+            -0.9989210088981831,
+            -0.8923596655282678
+          ],
+          "new_model_wins": 249,
+          "ties": 215,
+          "new_model_losses": 1536
+        },
+        "RANDOM100_vs_P2_v2_42K": {
+          "pct_fewer_tokens_new_model": 0.044719637199108764,
+          "new_model_tokens_saved": 305,
+          "ci_95pct": [
+            0.03218211650062225,
+            0.05695598599133402
+          ],
+          "new_model_wins": 383,
+          "ties": 1492,
+          "new_model_losses": 125
+        },
+        "RANDOM100_vs_BioGPT_published": {
+          "pct_fewer_tokens_new_model": -0.6722093418196406,
+          "new_model_tokens_saved": -4552,
+          "ci_95pct": [
+            -0.8071918998359723,
+            -0.5434667672795014
+          ],
+          "new_model_wins": 765,
+          "ties": 114,
+          "new_model_losses": 1121
+        },
+        "FREQUENCY100_vs_P3_42K": {
+          "pct_fewer_tokens_new_model": -0.2185588443034847,
+          "new_model_tokens_saved": -1476,
+          "ci_95pct": [
+            -0.26135340078335956,
+            -0.17133197938103809
+          ],
+          "new_model_wins": 660,
+          "ties": 577,
+          "new_model_losses": 763
+        },
+        "FREQUENCY100_vs_P2_v2_42K": {
+          "pct_fewer_tokens_new_model": 0.7650723505081225,
+          "new_model_tokens_saved": 5218,
+          "ci_95pct": [
+            0.7053354287680278,
+            0.8256909525085867
+          ],
+          "new_model_wins": 1390,
+          "ties": 184,
+          "new_model_losses": 426
+        },
+        "FREQUENCY100_vs_BioGPT_published": {
+          "pct_fewer_tokens_new_model": 0.05331009938420728,
+          "new_model_tokens_saved": 361,
+          "ci_95pct": [
+            -0.09406193731045343,
+            0.1897142607489278
+          ],
+          "new_model_wins": 1035,
+          "ties": 89,
+          "new_model_losses": 876
+        },
+        "P3_42K_vs_RANDOM100": {
+          "pct_fewer_tokens_P3": 0.9371855389733619,
+          "P3_tokens_saved": 6389,
+          "P3_wins": 1536,
+          "ties": 215,
+          "P3_losses": 249
+        },
+        "P3_42K_vs_FREQUENCY100": {
+          "pct_fewer_tokens_P3": 0.2180822063536425,
+          "P3_tokens_saved": 1476,
+          "P3_wins": 763,
+          "ties": 577,
+          "P3_losses": 660
+        }
+      }
+    },
+    "moses_style": {
+      "words": 575378,
+      "tokens": {
+        "P3_42K": 671817,
+        "P2_v2_42K": 678495,
+        "BioGPT_published": 677636,
+        "RANDOM100": 678204,
+        "FREQUENCY100": 676797
+      },
+      "fertility": {
+        "P3_42K": 1.16760981476525,
+        "P2_v2_42K": 1.179216097939094,
+        "BioGPT_published": 1.1777231663358696,
+        "RANDOM100": 1.178710343461168,
+        "FREQUENCY100": 1.1762649944905783
+      },
+      "paired": {
+        "RANDOM100_vs_P3_42K": {
+          "pct_fewer_tokens_new_model": -0.9507053260039644,
+          "new_model_tokens_saved": -6387,
+          "ci_95pct": [
+            -1.006895861888626,
+            -0.8968879301752808
+          ],
+          "new_model_wins": 278,
+          "ties": 203,
+          "new_model_losses": 1519
+        },
+        "RANDOM100_vs_P2_v2_42K": {
+          "pct_fewer_tokens_new_model": 0.042889041186744414,
+          "new_model_tokens_saved": 291,
+          "ci_95pct": [
+            0.03054067326788895,
+            0.055549894630537985
+          ],
+          "new_model_wins": 377,
+          "ties": 1504,
+          "new_model_losses": 119
+        },
+        "RANDOM100_vs_BioGPT_published": {
+          "pct_fewer_tokens_new_model": -0.08382081235354111,
+          "new_model_tokens_saved": -568,
+          "ci_95pct": [
+            -0.21751543315822297,
+            0.04644134935623263
+          ],
+          "new_model_wins": 986,
+          "ties": 106,
+          "new_model_losses": 908
+        },
+        "FREQUENCY100_vs_P3_42K": {
+          "pct_fewer_tokens_new_model": -0.7412732931735944,
+          "new_model_tokens_saved": -4980,
+          "ci_95pct": [
+            -0.8094907123863954,
+            -0.675795866797641
+          ],
+          "new_model_wins": 455,
+          "ties": 445,
+          "new_model_losses": 1100
+        },
+        "FREQUENCY100_vs_P2_v2_42K": {
+          "pct_fewer_tokens_new_model": 0.25025976609996947,
+          "new_model_tokens_saved": 1698,
+          "ci_95pct": [
+            0.17806963798771586,
+            0.3238637800129234
+          ],
+          "new_model_wins": 1146,
+          "ties": 189,
+          "new_model_losses": 665
+        },
+        "FREQUENCY100_vs_BioGPT_published": {
+          "pct_fewer_tokens_new_model": 0.12381278444474342,
+          "new_model_tokens_saved": 839,
+          "ci_95pct": [
+            -0.032083810543703795,
+            0.27959565843268
+          ],
+          "new_model_wins": 1089,
+          "ties": 86,
+          "new_model_losses": 825
+        },
+        "P3_42K_vs_RANDOM100": {
+          "pct_fewer_tokens_P3": 0.9417520392094425,
+          "P3_tokens_saved": 6387,
+          "P3_wins": 1519,
+          "ties": 203,
+          "P3_losses": 278
+        },
+        "P3_42K_vs_FREQUENCY100": {
+          "pct_fewer_tokens_P3": 0.7358188644453256,
+          "P3_tokens_saved": 4980,
+          "P3_wins": 1100,
+          "ties": 445,
+          "P3_losses": 455
+        }
+      }
+    }
+  },
+  "ablation_counts_sha256": "74a3f8cdd1746895da621f39ffa7cda8843a6af9f7f582df85c71d115d436939"
+}

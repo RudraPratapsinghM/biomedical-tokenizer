@@ -1,0 +1,1008 @@
+{
+  "created_utc": "2026-10-27T08:56:42.014341+00:00",
+  "source": "Deterministic reproduction of previous 14985-document audit",
+  "sample_seed": 20261026,
+  "cases": [
+    {
+      "source_collection": "held_out",
+      "source_index_zero_based": 186567,
+      "categories": {
+        "HYBRID70_30": "requires_manual_review",
+        "P2_v2": "requires_manual_review"
+      },
+      "p3_p2_decoded_identical": true,
+      "first_difference_p3": {
+        "offset": 1437,
+        "source_excerpt": "'is type of surgery at most . The majority of patients were males . The median length of hospital stay was 2.1 \\u200b ± \\u200b 2.3 days . Each year in Italy , this surgery costs an average of 2,133,401 € ± 342,143 € . The main prim'",
+        "decoded_excerpt": "'is type of surgery at most . The majority of patients were males . The median length of hospital stay was 2.1 ± 2.3 days . Each year in Italy , this surgery costs an average of 2,133,401 € ± 342,143 € . The main primary '",
+        "source_character": {
+          "char": "​",
+          "codepoint": "U+200B",
+          "name": "ZERO WIDTH SPACE"
+        },
+        "decoded_character": {
+          "char": "±",
+          "codepoint": "U+00B1",
+          "name": "PLUS-MINUS SIGN"
+        }
+      },
+      "changed_spans_p3": [
+        {
+          "operation": "delete",
+          "source_offset": [
+            1437,
+            1439
+          ],
+          "decoded_offset": [
+            1437,
+            1437
+          ],
+          "source": "'\\u200b '",
+          "decoded": "''"
+        },
+        {
+          "operation": "delete",
+          "source_offset": [
+            1440,
+            1442
+          ],
+          "decoded_offset": [
+            1438,
+            1438
+          ],
+          "source": "' \\u200b'",
+          "decoded": "''"
+        },
+        {
+          "operation": "delete",
+          "source_offset": [
+            1626,
+            1628
+          ],
+          "decoded_offset": [
+            1622,
+            1622
+          ],
+          "source": "'\\u200b '",
+          "decoded": "''"
+        },
+        {
+          "operation": "delete",
+          "source_offset": [
+            1689,
+            1691
+          ],
+          "decoded_offset": [
+            1683,
+            1683
+          ],
+          "source": "' \\u200b'",
+          "decoded": "''"
+        },
+        {
+          "operation": "delete",
+          "source_offset": [
+            1773,
+            1775
+          ],
+          "decoded_offset": [
+            1765,
+            1765
+          ],
+          "source": "' \\u200b'",
+          "decoded": "''"
+        },
+        {
+          "operation": "delete",
+          "source_offset": [
+            1861,
+            1863
+          ],
+          "decoded_offset": [
+            1851,
+            1851
+          ],
+          "source": "' \\u200b'",
+          "decoded": "''"
+        }
+      ],
+      "source_text": "Trends of ankle arthroscopy in Italy : Analysis of an official national database . Ankle arthroscopy has become increasingly popular as a less invasive surgical diagnostic and therapeutic procedure for a variety ankle disorder previously managed with open surgery . Despite literature reports encouraging outcomes and low complication rates , nationwide trends in ankle arthroscopy have been poorly investigated . To fully understand the burden of an emerging surgical approach as well as helping to create global standards for the diagnosis and treatment of ankle diseases , this study aimed to evaluate the incidence and demographics of patients undergoing ankle arthroscopy in Italy from 2001 to 2016 . Data were obtained from the National Hospital Discharge Records ( SDO ) provided by the Italian Ministry of Health . The patient 's age , gender , length of hospital stays , primary diagnosis , and primary procedure are among the anonymized data . Population data were obtained from the National Institute for Statistics ( ISTAT ) . According to the International Classification of Diseases , Ninth Revision , Clinical Modification ( ICD-9-CM ) ankle arthroscopy was defined by the following procedure code : 80.27 . A total of 23,644 procedures were performed in Italy . The 25 to 29 and 30 to 34 age groups underwent this type of surgery at most . The majority of patients were males . The median length of hospital stay was 2.1 ​ ± ​ 2.3 days . Each year in Italy , this surgery costs an average of 2,133,401 € ± 342,143 € . The main primary codified diagnoses were : \" contracture of joint , ankle and foot \" ( 13.4 ​ % ) , \" articular cartilage disorder , ankle and foot \" ( 8.6 ​ % ) , \" late effect of sprain and strain without mention of tendon injury \" ( 7.5 ​ % ) and \" other joint derangement , not elsewhere classified , ankle and foot \" ( 6.4 ​ % ) . The present study evaluated the burden of ankle arthroscopy on the national health care system and the distribution of the main diseases requiring this type of surgery . Surgeons and policy makers can allocate healthcare resources more effectively and provide patients with high-quality care by having a better understanding of national practice patterns . LEVEL OF EVIDENCE : III .",
+      "p3_decoded_text": "Trends of ankle arthroscopy in Italy : Analysis of an official national database . Ankle arthroscopy has become increasingly popular as a less invasive surgical diagnostic and therapeutic procedure for a variety ankle disorder previously managed with open surgery . Despite literature reports encouraging outcomes and low complication rates , nationwide trends in ankle arthroscopy have been poorly investigated . To fully understand the burden of an emerging surgical approach as well as helping to create global standards for the diagnosis and treatment of ankle diseases , this study aimed to evaluate the incidence and demographics of patients undergoing ankle arthroscopy in Italy from 2001 to 2016 . Data were obtained from the National Hospital Discharge Records ( SDO ) provided by the Italian Ministry of Health . The patient 's age , gender , length of hospital stays , primary diagnosis , and primary procedure are among the anonymized data . Population data were obtained from the National Institute for Statistics ( ISTAT ) . According to the International Classification of Diseases , Ninth Revision , Clinical Modification ( ICD-9-CM ) ankle arthroscopy was defined by the following procedure code : 80.27 . A total of 23,644 procedures were performed in Italy . The 25 to 29 and 30 to 34 age groups underwent this type of surgery at most . The majority of patients were males . The median length of hospital stay was 2.1 ± 2.3 days . Each year in Italy , this surgery costs an average of 2,133,401 € ± 342,143 € . The main primary codified diagnoses were : \" contracture of joint , ankle and foot \" ( 13.4 % ) , \" articular cartilage disorder , ankle and foot \" ( 8.6 % ) , \" late effect of sprain and strain without mention of tendon injury \" ( 7.5 % ) and \" other joint derangement , not elsewhere classified , ankle and foot \" ( 6.4 % ) . The present study evaluated the burden of ankle arthroscopy on the national health care system and the distribution of the main diseases requiring this type of surgery . Surgeons and policy makers can allocate healthcare resources more effectively and provide patients with high-quality care by having a better understanding of national practice patterns . LEVEL OF EVIDENCE : III .",
+      "p2_decoded_text": "Trends of ankle arthroscopy in Italy : Analysis of an official national database . Ankle arthroscopy has become increasingly popular as a less invasive surgical diagnostic and therapeutic procedure for a variety ankle disorder previously managed with open surgery . Despite literature reports encouraging outcomes and low complication rates , nationwide trends in ankle arthroscopy have been poorly investigated . To fully understand the burden of an emerging surgical approach as well as helping to create global standards for the diagnosis and treatment of ankle diseases , this study aimed to evaluate the incidence and demographics of patients undergoing ankle arthroscopy in Italy from 2001 to 2016 . Data were obtained from the National Hospital Discharge Records ( SDO ) provided by the Italian Ministry of Health . The patient 's age , gender , length of hospital stays , primary diagnosis , and primary procedure are among the anonymized data . Population data were obtained from the National Institute for Statistics ( ISTAT ) . According to the International Classification of Diseases , Ninth Revision , Clinical Modification ( ICD-9-CM ) ankle arthroscopy was defined by the following procedure code : 80.27 . A total of 23,644 procedures were performed in Italy . The 25 to 29 and 30 to 34 age groups underwent this type of surgery at most . The majority of patients were males . The median length of hospital stay was 2.1 ± 2.3 days . Each year in Italy , this surgery costs an average of 2,133,401 € ± 342,143 € . The main primary codified diagnoses were : \" contracture of joint , ankle and foot \" ( 13.4 % ) , \" articular cartilage disorder , ankle and foot \" ( 8.6 % ) , \" late effect of sprain and strain without mention of tendon injury \" ( 7.5 % ) and \" other joint derangement , not elsewhere classified , ankle and foot \" ( 6.4 % ) . The present study evaluated the burden of ankle arthroscopy on the national health care system and the distribution of the main diseases requiring this type of surgery . Surgeons and policy makers can allocate healthcare resources more effectively and provide patients with high-quality care by having a better understanding of national practice patterns . LEVEL OF EVIDENCE : III ."
+    },
+    {
+      "source_collection": "held_out",
+      "source_index_zero_based": 131379,
+      "categories": {
+        "HYBRID70_30": "requires_manual_review",
+        "P2_v2": "requires_manual_review"
+      },
+      "p3_p2_decoded_identical": true,
+      "first_difference_p3": {
+        "offset": 521,
+        "source_excerpt": "'We demonstrate that fluorescent ligand BodipyFL-SKF83566 binding to dopamine D1 receptors expressed in budded \\ufeff \\ufeff \\ufeff \\ufeff \\ufeff \\ufeff baculovirus particles can be characterized with fluorescent anisotropy ( FA ) based assay and that'",
+        "decoded_excerpt": "'We demonstrate that fluorescent ligand BodipyFL-SKF83566 binding to dopamine D1 receptors expressed in budded baculovirus particles can be characterized with fluorescent anisotropy ( FA ) based assay and that this is a v'",
+        "source_character": {
+          "char": "﻿",
+          "codepoint": "U+FEFF",
+          "name": "ZERO WIDTH NO-BREAK SPACE"
+        },
+        "decoded_character": {
+          "char": "b",
+          "codepoint": "U+0062",
+          "name": "LATIN SMALL LETTER B"
+        }
+      },
+      "changed_spans_p3": [
+        {
+          "operation": "delete",
+          "source_offset": [
+            520,
+            532
+          ],
+          "decoded_offset": [
+            520,
+            520
+          ],
+          "source": "' \\ufeff \\ufeff \\ufeff \\ufeff \\ufeff \\ufeff'",
+          "decoded": "''"
+        },
+        {
+          "operation": "delete",
+          "source_offset": [
+            1546,
+            1558
+          ],
+          "decoded_offset": [
+            1534,
+            1534
+          ],
+          "source": "'\\ufeff \\ufeff \\ufeff \\ufeff \\ufeff \\ufeff '",
+          "decoded": "''"
+        }
+      ],
+      "source_text": "Implementation of fluorescence anisotropy-based assay for the characterization of ligand binding to dopamine D1 receptors . Dopamine receptors , which belong to the family of G protein-coupled receptors , are very substantial regulators in the brain and therefore important targets in drug discovery . Radioligand binding assay has been the method of choice for screening novel dopaminergic drugs for decades . We demonstrate that fluorescent ligand BodipyFL-SKF83566 binding to dopamine D1 receptors expressed in budded ﻿ ﻿ ﻿ ﻿ ﻿ ﻿ baculovirus particles can be characterized with fluorescent anisotropy ( FA ) based assay and that this is a valuable alternative to the radioligand binding assay . High binding affinity ( KD = 5.2 nM ) and fast association and dissociation kinetics ( half-lives 40 s and 70 s , respectively ) make BodipyFL-SKF83566 a suitable fluorescent ligand for this type of experiments . Good correlation between pKi values of 11 different dopaminergic ligands determined in competition binding experiments with radioligand [ 3H ] SCH23390 or BodipyFL-SKF83566 ( R2 = 0.96 , slope not significantly different from unity ) further validates the FA assay . In addition to competitor 's affinity , the method also enables to quantify the apparent pIC50 values in time and hence kinetic properties of an unlabeled ligand can be estimated from the same competition binding experiment . Due to the homogenous nature of the FA assay reactions can be monitored in real time without any risk of precipitation of receptors in budded ﻿ ﻿ ﻿ ﻿ ﻿ ﻿ baculovirus particles . Despite the lack of coupled G proteins , the proposed novel assay system allows on-line monitoring of ligand binding to dopamine D1 receptors that could be easily applicable in early drug screening .",
+      "p3_decoded_text": "Implementation of fluorescence anisotropy-based assay for the characterization of ligand binding to dopamine D1 receptors . Dopamine receptors , which belong to the family of G protein-coupled receptors , are very substantial regulators in the brain and therefore important targets in drug discovery . Radioligand binding assay has been the method of choice for screening novel dopaminergic drugs for decades . We demonstrate that fluorescent ligand BodipyFL-SKF83566 binding to dopamine D1 receptors expressed in budded baculovirus particles can be characterized with fluorescent anisotropy ( FA ) based assay and that this is a valuable alternative to the radioligand binding assay . High binding affinity ( KD = 5.2 nM ) and fast association and dissociation kinetics ( half-lives 40 s and 70 s , respectively ) make BodipyFL-SKF83566 a suitable fluorescent ligand for this type of experiments . Good correlation between pKi values of 11 different dopaminergic ligands determined in competition binding experiments with radioligand [ 3H ] SCH23390 or BodipyFL-SKF83566 ( R2 = 0.96 , slope not significantly different from unity ) further validates the FA assay . In addition to competitor 's affinity , the method also enables to quantify the apparent pIC50 values in time and hence kinetic properties of an unlabeled ligand can be estimated from the same competition binding experiment . Due to the homogenous nature of the FA assay reactions can be monitored in real time without any risk of precipitation of receptors in budded baculovirus particles . Despite the lack of coupled G proteins , the proposed novel assay system allows on-line monitoring of ligand binding to dopamine D1 receptors that could be easily applicable in early drug screening .",
+      "p2_decoded_text": "Implementation of fluorescence anisotropy-based assay for the characterization of ligand binding to dopamine D1 receptors . Dopamine receptors , which belong to the family of G protein-coupled receptors , are very substantial regulators in the brain and therefore important targets in drug discovery . Radioligand binding assay has been the method of choice for screening novel dopaminergic drugs for decades . We demonstrate that fluorescent ligand BodipyFL-SKF83566 binding to dopamine D1 receptors expressed in budded baculovirus particles can be characterized with fluorescent anisotropy ( FA ) based assay and that this is a valuable alternative to the radioligand binding assay . High binding affinity ( KD = 5.2 nM ) and fast association and dissociation kinetics ( half-lives 40 s and 70 s , respectively ) make BodipyFL-SKF83566 a suitable fluorescent ligand for this type of experiments . Good correlation between pKi values of 11 different dopaminergic ligands determined in competition binding experiments with radioligand [ 3H ] SCH23390 or BodipyFL-SKF83566 ( R2 = 0.96 , slope not significantly different from unity ) further validates the FA assay . In addition to competitor 's affinity , the method also enables to quantify the apparent pIC50 values in time and hence kinetic properties of an unlabeled ligand can be estimated from the same competition binding experiment . Due to the homogenous nature of the FA assay reactions can be monitored in real time without any risk of precipitation of receptors in budded baculovirus particles . Despite the lack of coupled G proteins , the proposed novel assay system allows on-line monitoring of ligand binding to dopamine D1 receptors that could be easily applicable in early drug screening ."
+    },
+    {
+      "source_collection": "held_out",
+      "source_index_zero_based": 185965,
+      "categories": {
+        "HYBRID70_30": "requires_manual_review",
+        "P2_v2": "requires_manual_review"
+      },
+      "p3_p2_decoded_identical": true,
+      "first_difference_p3": {
+        "offset": 1533,
+        "source_excerpt": "'ive results and other very severe respiratory confirmed cases versus MR analysis of CVD in the population ( p \\u200b > \\u200b 0.05 ) ; COVID-19 infection to CVD ( p \\u200b = \\u200b 0.033 , OR \\u200b = \\u200b 1.001 , 95 % CI : 1.000-1.001 ) ; and the '",
+        "decoded_excerpt": "'ive results and other very severe respiratory confirmed cases versus MR analysis of CVD in the population ( p > 0.05 ) ; COVID-19 infection to CVD ( p = 0.033 , OR = 1.001 , 95 % CI : 1.000-1.001 ) ; and the MR-Egger res'",
+        "source_character": {
+          "char": "​",
+          "codepoint": "U+200B",
+          "name": "ZERO WIDTH SPACE"
+        },
+        "decoded_character": {
+          "char": ">",
+          "codepoint": "U+003E",
+          "name": "GREATER-THAN SIGN"
+        }
+      },
+      "changed_spans_p3": [
+        {
+          "operation": "delete",
+          "source_offset": [
+            1533,
+            1535
+          ],
+          "decoded_offset": [
+            1533,
+            1533
+          ],
+          "source": "'\\u200b '",
+          "decoded": "''"
+        },
+        {
+          "operation": "delete",
+          "source_offset": [
+            1536,
+            1538
+          ],
+          "decoded_offset": [
+            1534,
+            1534
+          ],
+          "source": "' \\u200b'",
+          "decoded": "''"
+        },
+        {
+          "operation": "delete",
+          "source_offset": [
+            1578,
+            1580
+          ],
+          "decoded_offset": [
+            1574,
+            1574
+          ],
+          "source": "'\\u200b '",
+          "decoded": "''"
+        },
+        {
+          "operation": "delete",
+          "source_offset": [
+            1581,
+            1583
+          ],
+          "decoded_offset": [
+            1575,
+            1575
+          ],
+          "source": "' \\u200b'",
+          "decoded": "''"
+        },
+        {
+          "operation": "delete",
+          "source_offset": [
+            1595,
+            1597
+          ],
+          "decoded_offset": [
+            1587,
+            1587
+          ],
+          "source": "'\\u200b '",
+          "decoded": "''"
+        },
+        {
+          "operation": "delete",
+          "source_offset": [
+            1598,
+            1600
+          ],
+          "decoded_offset": [
+            1588,
+            1588
+          ],
+          "source": "' \\u200b'",
+          "decoded": "''"
+        }
+      ],
+      "source_text": "Effects of COVID-19 on the cardiovascular system : A mendelian randomization study . Infections with the coronavirus disease 2019 ( COVID-19 ) and disorders of the heart and blood vessels are causally related . To ascertain the causal relationship between COVID-19 and cardiovascular disease ( CVD ) , we carried out a Mendelian randomization ( MR ) study through a method known as inverse variance weighting ( IVW ) . When analyzing multiple SNPs , MR can meta-aggregate the effects of multiple loci by using IVW meta-pooling method . The weighted median ( WM ) is the median of the distribution function obtained by ranking all individual SNP effect values according to their weights . WM yields robust estimates when at least 50 % of the information originates from valid instrumental variables ( IVs ) . Directed gene pleiotropy in the included IVs is permitted because MR-Egger does not require a regression straight line through the origin . For MR estimation , IVW , WM and MR-Egger were employed . Sensitivity analysis was conducted using funnel plots , Cochran 's Q test , MR-Egger intercept test , MR-PRESSO , and leave-one-out analysis . SNPs related to exposure to COVID-19 and CVD were compiled . CVD for COVID-19 infection , COVID-19 laboratory / self-reported negative , and other very severe respiratory diagnosis and population were randomly assigned using MR. The COVID-19 laboratory / self-reported negative results and other very severe respiratory confirmed cases versus MR analysis of CVD in the population ( p ​ > ​ 0.05 ) ; COVID-19 infection to CVD ( p ​ = ​ 0.033 , OR ​ = ​ 1.001 , 95 % CI : 1.000-1.001 ) ; and the MR-Egger results indicated that COVID-19 infection was associated with CVD risk . This MR study provides preliminary evidence for the validity of the causal link between COVID-19 infection and CVD .",
+      "p3_decoded_text": "Effects of COVID-19 on the cardiovascular system : A mendelian randomization study . Infections with the coronavirus disease 2019 ( COVID-19 ) and disorders of the heart and blood vessels are causally related . To ascertain the causal relationship between COVID-19 and cardiovascular disease ( CVD ) , we carried out a Mendelian randomization ( MR ) study through a method known as inverse variance weighting ( IVW ) . When analyzing multiple SNPs , MR can meta-aggregate the effects of multiple loci by using IVW meta-pooling method . The weighted median ( WM ) is the median of the distribution function obtained by ranking all individual SNP effect values according to their weights . WM yields robust estimates when at least 50 % of the information originates from valid instrumental variables ( IVs ) . Directed gene pleiotropy in the included IVs is permitted because MR-Egger does not require a regression straight line through the origin . For MR estimation , IVW , WM and MR-Egger were employed . Sensitivity analysis was conducted using funnel plots , Cochran 's Q test , MR-Egger intercept test , MR-PRESSO , and leave-one-out analysis . SNPs related to exposure to COVID-19 and CVD were compiled . CVD for COVID-19 infection , COVID-19 laboratory / self-reported negative , and other very severe respiratory diagnosis and population were randomly assigned using MR. The COVID-19 laboratory / self-reported negative results and other very severe respiratory confirmed cases versus MR analysis of CVD in the population ( p > 0.05 ) ; COVID-19 infection to CVD ( p = 0.033 , OR = 1.001 , 95 % CI : 1.000-1.001 ) ; and the MR-Egger results indicated that COVID-19 infection was associated with CVD risk . This MR study provides preliminary evidence for the validity of the causal link between COVID-19 infection and CVD .",
+      "p2_decoded_text": "Effects of COVID-19 on the cardiovascular system : A mendelian randomization study . Infections with the coronavirus disease 2019 ( COVID-19 ) and disorders of the heart and blood vessels are causally related . To ascertain the causal relationship between COVID-19 and cardiovascular disease ( CVD ) , we carried out a Mendelian randomization ( MR ) study through a method known as inverse variance weighting ( IVW ) . When analyzing multiple SNPs , MR can meta-aggregate the effects of multiple loci by using IVW meta-pooling method . The weighted median ( WM ) is the median of the distribution function obtained by ranking all individual SNP effect values according to their weights . WM yields robust estimates when at least 50 % of the information originates from valid instrumental variables ( IVs ) . Directed gene pleiotropy in the included IVs is permitted because MR-Egger does not require a regression straight line through the origin . For MR estimation , IVW , WM and MR-Egger were employed . Sensitivity analysis was conducted using funnel plots , Cochran 's Q test , MR-Egger intercept test , MR-PRESSO , and leave-one-out analysis . SNPs related to exposure to COVID-19 and CVD were compiled . CVD for COVID-19 infection , COVID-19 laboratory / self-reported negative , and other very severe respiratory diagnosis and population were randomly assigned using MR. The COVID-19 laboratory / self-reported negative results and other very severe respiratory confirmed cases versus MR analysis of CVD in the population ( p > 0.05 ) ; COVID-19 infection to CVD ( p = 0.033 , OR = 1.001 , 95 % CI : 1.000-1.001 ) ; and the MR-Egger results indicated that COVID-19 infection was associated with CVD risk . This MR study provides preliminary evidence for the validity of the causal link between COVID-19 infection and CVD ."
+    },
+    {
+      "source_collection": "held_out",
+      "source_index_zero_based": 152510,
+      "categories": {
+        "HYBRID70_30": "requires_manual_review",
+        "P2_v2": "requires_manual_review"
+      },
+      "p3_p2_decoded_identical": true,
+      "first_difference_p3": {
+        "offset": 13,
+        "source_excerpt": "'The combined \\ufeff laterally closed , coronally advanced tunnel for the treatment of mandibular multiple adjacent gingival rece'",
+        "decoded_excerpt": "'The combined laterally closed , coronally advanced tunnel for the treatment of mandibular multiple adjacent gingival recess'",
+        "source_character": {
+          "char": "﻿",
+          "codepoint": "U+FEFF",
+          "name": "ZERO WIDTH NO-BREAK SPACE"
+        },
+        "decoded_character": {
+          "char": "l",
+          "codepoint": "U+006C",
+          "name": "LATIN SMALL LETTER L"
+        }
+      },
+      "changed_spans_p3": [
+        {
+          "operation": "delete",
+          "source_offset": [
+            12,
+            14
+          ],
+          "decoded_offset": [
+            12,
+            12
+          ],
+          "source": "' \\ufeff'",
+          "decoded": "''"
+        },
+        {
+          "operation": "delete",
+          "source_offset": [
+            809,
+            811
+          ],
+          "decoded_offset": [
+            807,
+            807
+          ],
+          "source": "' \\ufeff'",
+          "decoded": "''"
+        },
+        {
+          "operation": "delete",
+          "source_offset": [
+            1742,
+            1744
+          ],
+          "decoded_offset": [
+            1738,
+            1738
+          ],
+          "source": "'\\ufeff '",
+          "decoded": "''"
+        }
+      ],
+      "source_text": "The combined ﻿ laterally closed , coronally advanced tunnel for the treatment of mandibular multiple adjacent gingival recessions : surgical technique and a report of 11 cases . To describe the step-by-step procedure of a novel surgical technique consisting of a combination of the laterally closed tunnel ( LCT ) and the modified coronally advanced tunnel ( MCAT ) ( ie , LCT / MCAT ) , designed to treat multiple mandibular adjacent gingival recessions ( MAGR ) and to present the clinical outcomes obtained in 11 consecutively treated patients . METHOD AND MATERIALS : Eleven systemically and periodontally healthy patients ( 7 females , mean ± SD 33.62 ± 14.6 years , min . 19 years max . 67 years ) with a total of 40 adjacent mandibular RT1 ( ie , Miller Class 1 and 2 ) gingival recessions with a minim ﻿ um depth ≥ 3 mm , were consecutively treated with LCT / MCAT , in conjunction with an enamel matrix derivative ( EMD ) and subepithelial palatal connective tissue graft ( SCTG ) . Treatment outcomes were assessed at baseline and at 12 months postoperatively . Prior to surgery and at 12 months postoperatively , recession depth ( RD ) and recession width ( RW ) were evaluated . The primary outcome variable was complete root coverage ( CRC , ie 100 % root coverage ) , the secondary outcome was mean root coverage ( MRC ) . Postoperative pain and discomfort were low and the healing was uneventful in all cases without any complications . At 12 months , statistically significant ( P < .05 ) root coverage ( RC ) was obtained in all patients . CRC was obtained in five patients with a total of 21 recessions , while MRC measured 92.9 % ( ie , 3.75 mm ) . In seven patients ( ie , 63.6 % ) , RC amounted to > 93 % while the minim ﻿ um RC per patient measured 83.76 % . The results of the present case series suggest that the LCT / MCAT is a valuable technique for the treatment of mandibular RT1 MAGR .",
+      "p3_decoded_text": "The combined laterally closed , coronally advanced tunnel for the treatment of mandibular multiple adjacent gingival recessions : surgical technique and a report of 11 cases . To describe the step-by-step procedure of a novel surgical technique consisting of a combination of the laterally closed tunnel ( LCT ) and the modified coronally advanced tunnel ( MCAT ) ( ie , LCT / MCAT ) , designed to treat multiple mandibular adjacent gingival recessions ( MAGR ) and to present the clinical outcomes obtained in 11 consecutively treated patients . METHOD AND MATERIALS : Eleven systemically and periodontally healthy patients ( 7 females , mean ± SD 33.62 ± 14.6 years , min . 19 years max . 67 years ) with a total of 40 adjacent mandibular RT1 ( ie , Miller Class 1 and 2 ) gingival recessions with a minim um depth ≥ 3 mm , were consecutively treated with LCT / MCAT , in conjunction with an enamel matrix derivative ( EMD ) and subepithelial palatal connective tissue graft ( SCTG ) . Treatment outcomes were assessed at baseline and at 12 months postoperatively . Prior to surgery and at 12 months postoperatively , recession depth ( RD ) and recession width ( RW ) were evaluated . The primary outcome variable was complete root coverage ( CRC , ie 100 % root coverage ) , the secondary outcome was mean root coverage ( MRC ) . Postoperative pain and discomfort were low and the healing was uneventful in all cases without any complications . At 12 months , statistically significant ( P < .05 ) root coverage ( RC ) was obtained in all patients . CRC was obtained in five patients with a total of 21 recessions , while MRC measured 92.9 % ( ie , 3.75 mm ) . In seven patients ( ie , 63.6 % ) , RC amounted to > 93 % while the minim um RC per patient measured 83.76 % . The results of the present case series suggest that the LCT / MCAT is a valuable technique for the treatment of mandibular RT1 MAGR .",
+      "p2_decoded_text": "The combined laterally closed , coronally advanced tunnel for the treatment of mandibular multiple adjacent gingival recessions : surgical technique and a report of 11 cases . To describe the step-by-step procedure of a novel surgical technique consisting of a combination of the laterally closed tunnel ( LCT ) and the modified coronally advanced tunnel ( MCAT ) ( ie , LCT / MCAT ) , designed to treat multiple mandibular adjacent gingival recessions ( MAGR ) and to present the clinical outcomes obtained in 11 consecutively treated patients . METHOD AND MATERIALS : Eleven systemically and periodontally healthy patients ( 7 females , mean ± SD 33.62 ± 14.6 years , min . 19 years max . 67 years ) with a total of 40 adjacent mandibular RT1 ( ie , Miller Class 1 and 2 ) gingival recessions with a minim um depth ≥ 3 mm , were consecutively treated with LCT / MCAT , in conjunction with an enamel matrix derivative ( EMD ) and subepithelial palatal connective tissue graft ( SCTG ) . Treatment outcomes were assessed at baseline and at 12 months postoperatively . Prior to surgery and at 12 months postoperatively , recession depth ( RD ) and recession width ( RW ) were evaluated . The primary outcome variable was complete root coverage ( CRC , ie 100 % root coverage ) , the secondary outcome was mean root coverage ( MRC ) . Postoperative pain and discomfort were low and the healing was uneventful in all cases without any complications . At 12 months , statistically significant ( P < .05 ) root coverage ( RC ) was obtained in all patients . CRC was obtained in five patients with a total of 21 recessions , while MRC measured 92.9 % ( ie , 3.75 mm ) . In seven patients ( ie , 63.6 % ) , RC amounted to > 93 % while the minim um RC per patient measured 83.76 % . The results of the present case series suggest that the LCT / MCAT is a valuable technique for the treatment of mandibular RT1 MAGR ."
+    },
+    {
+      "source_collection": "held_out",
+      "source_index_zero_based": 141510,
+      "categories": {
+        "HYBRID70_30": "requires_manual_review",
+        "P2_v2": "requires_manual_review"
+      },
+      "p3_p2_decoded_identical": true,
+      "first_difference_p3": {
+        "offset": 1420,
+        "source_excerpt": "'00N , the maximum pelvic displacements in the finite element model were compared as follows : model E ( 0.070 \\u200b mm ) , model D ( 0.071 \\u200b mm ) , model A ( 0.080 \\u200b mm ) , model C ( 0.096 \\u200b mm ) , and model B ( 0.112 \\u200b mm )'",
+        "decoded_excerpt": "'00N , the maximum pelvic displacements in the finite element model were compared as follows : model E ( 0.070 mm ) , model D ( 0.071 mm ) , model A ( 0.080 mm ) , model C ( 0.096 mm ) , and model B ( 0.112 mm ) . The max'",
+        "source_character": {
+          "char": "​",
+          "codepoint": "U+200B",
+          "name": "ZERO WIDTH SPACE"
+        },
+        "decoded_character": {
+          "char": "m",
+          "codepoint": "U+006D",
+          "name": "LATIN SMALL LETTER M"
+        }
+      },
+      "changed_spans_p3": [
+        {
+          "operation": "delete",
+          "source_offset": [
+            1420,
+            1422
+          ],
+          "decoded_offset": [
+            1420,
+            1420
+          ],
+          "source": "'\\u200b '",
+          "decoded": "''"
+        },
+        {
+          "operation": "delete",
+          "source_offset": [
+            1444,
+            1446
+          ],
+          "decoded_offset": [
+            1442,
+            1442
+          ],
+          "source": "' \\u200b'",
+          "decoded": "''"
+        },
+        {
+          "operation": "delete",
+          "source_offset": [
+            1470,
+            1472
+          ],
+          "decoded_offset": [
+            1466,
+            1466
+          ],
+          "source": "'\\u200b '",
+          "decoded": "''"
+        },
+        {
+          "operation": "delete",
+          "source_offset": [
+            1494,
+            1496
+          ],
+          "decoded_offset": [
+            1488,
+            1488
+          ],
+          "source": "' \\u200b'",
+          "decoded": "''"
+        },
+        {
+          "operation": "delete",
+          "source_offset": [
+            1523,
+            1525
+          ],
+          "decoded_offset": [
+            1515,
+            1515
+          ],
+          "source": "' \\u200b'",
+          "decoded": "''"
+        },
+        {
+          "operation": "delete",
+          "source_offset": [
+            1623,
+            1625
+          ],
+          "decoded_offset": [
+            1613,
+            1613
+          ],
+          "source": "'\\u200b '",
+          "decoded": "''"
+        },
+        {
+          "operation": "delete",
+          "source_offset": [
+            1647,
+            1649
+          ],
+          "decoded_offset": [
+            1635,
+            1635
+          ],
+          "source": "' \\u200b'",
+          "decoded": "''"
+        },
+        {
+          "operation": "delete",
+          "source_offset": [
+            1673,
+            1675
+          ],
+          "decoded_offset": [
+            1659,
+            1659
+          ],
+          "source": "'\\u200b '",
+          "decoded": "''"
+        },
+        {
+          "operation": "delete",
+          "source_offset": [
+            1697,
+            1699
+          ],
+          "decoded_offset": [
+            1681,
+            1681
+          ],
+          "source": "' \\u200b'",
+          "decoded": "''"
+        },
+        {
+          "operation": "delete",
+          "source_offset": [
+            1726,
+            1728
+          ],
+          "decoded_offset": [
+            1708,
+            1708
+          ],
+          "source": "' \\u200b'",
+          "decoded": "''"
+        },
+        {
+          "operation": "delete",
+          "source_offset": [
+            1814,
+            1816
+          ],
+          "decoded_offset": [
+            1794,
+            1794
+          ],
+          "source": "'\\u200b '",
+          "decoded": "''"
+        },
+        {
+          "operation": "delete",
+          "source_offset": [
+            1839,
+            1841
+          ],
+          "decoded_offset": [
+            1817,
+            1817
+          ],
+          "source": "' \\u200b'",
+          "decoded": "''"
+        },
+        {
+          "operation": "delete",
+          "source_offset": [
+            1866,
+            1868
+          ],
+          "decoded_offset": [
+            1842,
+            1842
+          ],
+          "source": "'\\u200b '",
+          "decoded": "''"
+        },
+        {
+          "operation": "delete",
+          "source_offset": [
+            1892,
+            1894
+          ],
+          "decoded_offset": [
+            1866,
+            1866
+          ],
+          "source": "'\\u200b '",
+          "decoded": "''"
+        },
+        {
+          "operation": "delete",
+          "source_offset": [
+            1917,
+            1919
+          ],
+          "decoded_offset": [
+            1889,
+            1889
+          ],
+          "source": "' \\u200b'",
+          "decoded": "''"
+        }
+      ],
+      "source_text": "A novel percutaneous crossed screws fixation in treatment of Day type II crescent fracture-dislocation : A finite element analysis . Day type II crescent fracture-dislocation is a subtype of pelvic lateral compression injury . At present , there is still a controversy on the operative approach and fixation technique . We have put forward closed reduction and percutaneous crossed screws fixation for treating type-II crescent fracture-dislocation . Finite element analysis is used to compare the biomechanical properties between percutaneous crossed screws and other internal fixations . A three-dimensional finite element model of Day type-II crescent fracture-dislocation was simulated using 5 implants , including double anterior plates ( Model A ) , one posterior plate and one iliac screw ( Model B ) , one sacroiliac joint screw ( Model C ) , crossed one iliac screw and one sacroiliac joint screw ( Model D ) , and crossed two iliac screws and one sacroiliac joint screw ( Model E ) . 600-N stress was applied to S1 vertebral end-plate . To evaluate the biomechanical properties , the stress distribution and displacement distribution of the pelvis , stress distribution of the crescent fragment and stress distribution of plate and cannulated screw were recorded and analyzed . Under the loading of 600N , the maximum pelvic displacements in the finite element model were compared as follows : model E ( 0.070 ​ mm ) , model D ( 0.071 ​ mm ) , model A ( 0.080 ​ mm ) , model C ( 0.096 ​ mm ) , and model B ( 0.112 ​ mm ) . The maximum displacements of crescent fragment were compared as follows : model E ( 0.018 ​ mm ) , model B ( 0.022 ​ mm ) , model D ( 0.023 ​ mm ) , model A ( 0.030 ​ mm ) , and model C ( 0.043 ​ mm ) . The maximum stress of all implants were compared as follows : model D ( 90.01 ​ Mpa ) , model E ( 81.60 ​ Mpa ) , model C ( 69.07 ​ Mpa ) , model A ( 56.51 ​ Mpa ) , model B ( 18.29 ​ Mpa ) . Model E and model D could provide better mechanical support for whole pelvic . With sufficient biomechanical stability and minimally invasive advantage , percutaneous crossed screw fixation is a recommended treatment for Day Type-II Crescent Fracture-dislocation . It is recommended to fix crescent fracture fragment and sacroiliac joint simultaneously during the operation . If it is difficult to fix the both position , the sacroiliac joint is preferentially fixed . THE TRANSLATIONAL POTENTIAL OF THIS ARTICLE : There is a controversy on the operative approach and fixation technique of Day type-II crescent fracture-dislocation . This article proves that percutaneous crossed screw fixation is a recommended treatment for Day type-II crescent fracture-dislocation by finite element analysis .",
+      "p3_decoded_text": "A novel percutaneous crossed screws fixation in treatment of Day type II crescent fracture-dislocation : A finite element analysis . Day type II crescent fracture-dislocation is a subtype of pelvic lateral compression injury . At present , there is still a controversy on the operative approach and fixation technique . We have put forward closed reduction and percutaneous crossed screws fixation for treating type-II crescent fracture-dislocation . Finite element analysis is used to compare the biomechanical properties between percutaneous crossed screws and other internal fixations . A three-dimensional finite element model of Day type-II crescent fracture-dislocation was simulated using 5 implants , including double anterior plates ( Model A ) , one posterior plate and one iliac screw ( Model B ) , one sacroiliac joint screw ( Model C ) , crossed one iliac screw and one sacroiliac joint screw ( Model D ) , and crossed two iliac screws and one sacroiliac joint screw ( Model E ) . 600-N stress was applied to S1 vertebral end-plate . To evaluate the biomechanical properties , the stress distribution and displacement distribution of the pelvis , stress distribution of the crescent fragment and stress distribution of plate and cannulated screw were recorded and analyzed . Under the loading of 600N , the maximum pelvic displacements in the finite element model were compared as follows : model E ( 0.070 mm ) , model D ( 0.071 mm ) , model A ( 0.080 mm ) , model C ( 0.096 mm ) , and model B ( 0.112 mm ) . The maximum displacements of crescent fragment were compared as follows : model E ( 0.018 mm ) , model B ( 0.022 mm ) , model D ( 0.023 mm ) , model A ( 0.030 mm ) , and model C ( 0.043 mm ) . The maximum stress of all implants were compared as follows : model D ( 90.01 Mpa ) , model E ( 81.60 Mpa ) , model C ( 69.07 Mpa ) , model A ( 56.51 Mpa ) , model B ( 18.29 Mpa ) . Model E and model D could provide better mechanical support for whole pelvic . With sufficient biomechanical stability and minimally invasive advantage , percutaneous crossed screw fixation is a recommended treatment for Day Type-II Crescent Fracture-dislocation . It is recommended to fix crescent fracture fragment and sacroiliac joint simultaneously during the operation . If it is difficult to fix the both position , the sacroiliac joint is preferentially fixed . THE TRANSLATIONAL POTENTIAL OF THIS ARTICLE : There is a controversy on the operative approach and fixation technique of Day type-II crescent fracture-dislocation . This article proves that percutaneous crossed screw fixation is a recommended treatment for Day type-II crescent fracture-dislocation by finite element analysis .",
+      "p2_decoded_text": "A novel percutaneous crossed screws fixation in treatment of Day type II crescent fracture-dislocation : A finite element analysis . Day type II crescent fracture-dislocation is a subtype of pelvic lateral compression injury . At present , there is still a controversy on the operative approach and fixation technique . We have put forward closed reduction and percutaneous crossed screws fixation for treating type-II crescent fracture-dislocation . Finite element analysis is used to compare the biomechanical properties between percutaneous crossed screws and other internal fixations . A three-dimensional finite element model of Day type-II crescent fracture-dislocation was simulated using 5 implants , including double anterior plates ( Model A ) , one posterior plate and one iliac screw ( Model B ) , one sacroiliac joint screw ( Model C ) , crossed one iliac screw and one sacroiliac joint screw ( Model D ) , and crossed two iliac screws and one sacroiliac joint screw ( Model E ) . 600-N stress was applied to S1 vertebral end-plate . To evaluate the biomechanical properties , the stress distribution and displacement distribution of the pelvis , stress distribution of the crescent fragment and stress distribution of plate and cannulated screw were recorded and analyzed . Under the loading of 600N , the maximum pelvic displacements in the finite element model were compared as follows : model E ( 0.070 mm ) , model D ( 0.071 mm ) , model A ( 0.080 mm ) , model C ( 0.096 mm ) , and model B ( 0.112 mm ) . The maximum displacements of crescent fragment were compared as follows : model E ( 0.018 mm ) , model B ( 0.022 mm ) , model D ( 0.023 mm ) , model A ( 0.030 mm ) , and model C ( 0.043 mm ) . The maximum stress of all implants were compared as follows : model D ( 90.01 Mpa ) , model E ( 81.60 Mpa ) , model C ( 69.07 Mpa ) , model A ( 56.51 Mpa ) , model B ( 18.29 Mpa ) . Model E and model D could provide better mechanical support for whole pelvic . With sufficient biomechanical stability and minimally invasive advantage , percutaneous crossed screw fixation is a recommended treatment for Day Type-II Crescent Fracture-dislocation . It is recommended to fix crescent fracture fragment and sacroiliac joint simultaneously during the operation . If it is difficult to fix the both position , the sacroiliac joint is preferentially fixed . THE TRANSLATIONAL POTENTIAL OF THIS ARTICLE : There is a controversy on the operative approach and fixation technique of Day type-II crescent fracture-dislocation . This article proves that percutaneous crossed screw fixation is a recommended treatment for Day type-II crescent fracture-dislocation by finite element analysis ."
+    },
+    {
+      "source_collection": "held_out",
+      "source_index_zero_based": 160611,
+      "categories": {
+        "HYBRID70_30": "requires_manual_review",
+        "P2_v2": "requires_manual_review"
+      },
+      "p3_p2_decoded_identical": true,
+      "first_difference_p3": {
+        "offset": 0,
+        "source_excerpt": "'\\ufeff A new subspecies of Stellariaalsine ( Caryophyllaceae ) from Yakushima , Japan . An unknown taxon of Stellar'",
+        "decoded_excerpt": "'A new subspecies of Stellariaalsine ( Caryophyllaceae ) from Yakushima , Japan . An unknown taxon of Stellaria'",
+        "source_character": {
+          "char": "﻿",
+          "codepoint": "U+FEFF",
+          "name": "ZERO WIDTH NO-BREAK SPACE"
+        },
+        "decoded_character": {
+          "char": "A",
+          "codepoint": "U+0041",
+          "name": "LATIN CAPITAL LETTER A"
+        }
+      },
+      "changed_spans_p3": [
+        {
+          "operation": "delete",
+          "source_offset": [
+            0,
+            2
+          ],
+          "decoded_offset": [
+            0,
+            0
+          ],
+          "source": "'\\ufeff '",
+          "decoded": "''"
+        }
+      ],
+      "source_text": "﻿ A new subspecies of Stellariaalsine ( Caryophyllaceae ) from Yakushima , Japan . An unknown taxon of Stellaria was discovered in Yakushima , a Japanese island known to harbor several endemic species . To determine the identity of this taxon , this study employed MIG-seq for the reconstruction of a finely resolved phylogenetic tree of the newly discovered taxon , along with some related species of Stellaria . The results showed that the newly discovered taxon is a relative of S.alsine. Based on this result , Stellariaalsinesubsp.nanasubsp. nov. was published .",
+      "p3_decoded_text": "A new subspecies of Stellariaalsine ( Caryophyllaceae ) from Yakushima , Japan . An unknown taxon of Stellaria was discovered in Yakushima , a Japanese island known to harbor several endemic species . To determine the identity of this taxon , this study employed MIG-seq for the reconstruction of a finely resolved phylogenetic tree of the newly discovered taxon , along with some related species of Stellaria . The results showed that the newly discovered taxon is a relative of S.alsine. Based on this result , Stellariaalsinesubsp.nanasubsp. nov. was published .",
+      "p2_decoded_text": "A new subspecies of Stellariaalsine ( Caryophyllaceae ) from Yakushima , Japan . An unknown taxon of Stellaria was discovered in Yakushima , a Japanese island known to harbor several endemic species . To determine the identity of this taxon , this study employed MIG-seq for the reconstruction of a finely resolved phylogenetic tree of the newly discovered taxon , along with some related species of Stellaria . The results showed that the newly discovered taxon is a relative of S.alsine. Based on this result , Stellariaalsinesubsp.nanasubsp. nov. was published ."
+    },
+    {
+      "source_collection": "held_out",
+      "source_index_zero_based": 163927,
+      "categories": {
+        "HYBRID70_30": "requires_manual_review",
+        "P2_v2": "requires_manual_review"
+      },
+      "p3_p2_decoded_identical": true,
+      "first_difference_p3": {
+        "offset": 52,
+        "source_excerpt": "'piRNAs and PIWI proteins as potential biomarkers in \\u200c Breast cancer . PIWI interacting RNAs ( piRNAs ) are another subgroup of small non-coding RNAs , that can pl'",
+        "decoded_excerpt": "'piRNAs and PIWI proteins as potential biomarkers in Breast cancer . PIWI interacting RNAs ( piRNAs ) are another subgroup of small non-coding RNAs , that can play'",
+        "source_character": {
+          "char": "‌",
+          "codepoint": "U+200C",
+          "name": "ZERO WIDTH NON-JOINER"
+        },
+        "decoded_character": {
+          "char": "B",
+          "codepoint": "U+0042",
+          "name": "LATIN CAPITAL LETTER B"
+        }
+      },
+      "changed_spans_p3": [
+        {
+          "operation": "delete",
+          "source_offset": [
+            51,
+            53
+          ],
+          "decoded_offset": [
+            51,
+            51
+          ],
+          "source": "' \\u200c'",
+          "decoded": "''"
+        }
+      ],
+      "source_text": "piRNAs and PIWI proteins as potential biomarkers in ‌ Breast cancer . PIWI interacting RNAs ( piRNAs ) are another subgroup of small non-coding RNAs , that can play different biological activity further to their capabilities in the germline such as regulating the gene and protein expression , epigenetic silencing of transposable elements , and regulating the spermatogenesis by interacting with PIWI proteins . We search online academic data bases including ( Google Scholar , Web of Science and Pub Med ) , the relevant literature was extracted from the databases by using search terms of piRNAs and breast cancer as free-text words and also with the combination with OR / AND by may 2022 . Recently , with the help of next-generation sequencing abnormal piRNA expression has been observed to associate with the occurrence and development of human cancers , such as breast cancer ( BC ) . Recent investigation proposing piRNA as a prognostic and diagnostic biomarker based on their cancer-related interaction in the treatment of BC . This review aims to focus on the role of piRNAs in the initiation , progression , and the occurrence of breast cancer in order to understand its function and provide a better therapeutic strategy .",
+      "p3_decoded_text": "piRNAs and PIWI proteins as potential biomarkers in Breast cancer . PIWI interacting RNAs ( piRNAs ) are another subgroup of small non-coding RNAs , that can play different biological activity further to their capabilities in the germline such as regulating the gene and protein expression , epigenetic silencing of transposable elements , and regulating the spermatogenesis by interacting with PIWI proteins . We search online academic data bases including ( Google Scholar , Web of Science and Pub Med ) , the relevant literature was extracted from the databases by using search terms of piRNAs and breast cancer as free-text words and also with the combination with OR / AND by may 2022 . Recently , with the help of next-generation sequencing abnormal piRNA expression has been observed to associate with the occurrence and development of human cancers , such as breast cancer ( BC ) . Recent investigation proposing piRNA as a prognostic and diagnostic biomarker based on their cancer-related interaction in the treatment of BC . This review aims to focus on the role of piRNAs in the initiation , progression , and the occurrence of breast cancer in order to understand its function and provide a better therapeutic strategy .",
+      "p2_decoded_text": "piRNAs and PIWI proteins as potential biomarkers in Breast cancer . PIWI interacting RNAs ( piRNAs ) are another subgroup of small non-coding RNAs , that can play different biological activity further to their capabilities in the germline such as regulating the gene and protein expression , epigenetic silencing of transposable elements , and regulating the spermatogenesis by interacting with PIWI proteins . We search online academic data bases including ( Google Scholar , Web of Science and Pub Med ) , the relevant literature was extracted from the databases by using search terms of piRNAs and breast cancer as free-text words and also with the combination with OR / AND by may 2022 . Recently , with the help of next-generation sequencing abnormal piRNA expression has been observed to associate with the occurrence and development of human cancers , such as breast cancer ( BC ) . Recent investigation proposing piRNA as a prognostic and diagnostic biomarker based on their cancer-related interaction in the treatment of BC . This review aims to focus on the role of piRNAs in the initiation , progression , and the occurrence of breast cancer in order to understand its function and provide a better therapeutic strategy ."
+    },
+    {
+      "source_collection": "held_out",
+      "source_index_zero_based": 177624,
+      "categories": {
+        "HYBRID70_30": "requires_manual_review",
+        "P2_v2": "requires_manual_review"
+      },
+      "p3_p2_decoded_identical": true,
+      "first_difference_p3": {
+        "offset": 775,
+        "source_excerpt": "'ntrahepatic cholangiocarcinoma ( IHCC ) , and gallbladder cancer ( GC ) . Data are presented as median ( mean \\u200b ± \\u200b standard deviation ) for illustrative purposes . Of the 210 consecutive patients who underwent robotic h'",
+        "decoded_excerpt": "'ntrahepatic cholangiocarcinoma ( IHCC ) , and gallbladder cancer ( GC ) . Data are presented as median ( mean ± standard deviation ) for illustrative purposes . Of the 210 consecutive patients who underwent robotic hepat'",
+        "source_character": {
+          "char": "​",
+          "codepoint": "U+200B",
+          "name": "ZERO WIDTH SPACE"
+        },
+        "decoded_character": {
+          "char": "±",
+          "codepoint": "U+00B1",
+          "name": "PLUS-MINUS SIGN"
+        }
+      },
+      "changed_spans_p3": [
+        {
+          "operation": "delete",
+          "source_offset": [
+            775,
+            777
+          ],
+          "decoded_offset": [
+            775,
+            775
+          ],
+          "source": "'\\u200b '",
+          "decoded": "''"
+        },
+        {
+          "operation": "delete",
+          "source_offset": [
+            778,
+            780
+          ],
+          "decoded_offset": [
+            776,
+            776
+          ],
+          "source": "' \\u200b'",
+          "decoded": "''"
+        },
+        {
+          "operation": "delete",
+          "source_offset": [
+            928,
+            930
+          ],
+          "decoded_offset": [
+            924,
+            924
+          ],
+          "source": "'\\u200b '",
+          "decoded": "''"
+        },
+        {
+          "operation": "delete",
+          "source_offset": [
+            952,
+            954
+          ],
+          "decoded_offset": [
+            946,
+            946
+          ],
+          "source": "'\\u200b '",
+          "decoded": "''"
+        },
+        {
+          "operation": "delete",
+          "source_offset": [
+            975,
+            977
+          ],
+          "decoded_offset": [
+            967,
+            967
+          ],
+          "source": "' \\u200b'",
+          "decoded": "''"
+        },
+        {
+          "operation": "delete",
+          "source_offset": [
+            1011,
+            1013
+          ],
+          "decoded_offset": [
+            1001,
+            1001
+          ],
+          "source": "'\\u200b '",
+          "decoded": "''"
+        },
+        {
+          "operation": "delete",
+          "source_offset": [
+            1038,
+            1040
+          ],
+          "decoded_offset": [
+            1026,
+            1026
+          ],
+          "source": "' \\u200b'",
+          "decoded": "''"
+        },
+        {
+          "operation": "delete",
+          "source_offset": [
+            1076,
+            1078
+          ],
+          "decoded_offset": [
+            1062,
+            1062
+          ],
+          "source": "'\\u200b '",
+          "decoded": "''"
+        },
+        {
+          "operation": "delete",
+          "source_offset": [
+            1079,
+            1081
+          ],
+          "decoded_offset": [
+            1063,
+            1063
+          ],
+          "source": "' \\u200b'",
+          "decoded": "''"
+        },
+        {
+          "operation": "delete",
+          "source_offset": [
+            1121,
+            1123
+          ],
+          "decoded_offset": [
+            1103,
+            1103
+          ],
+          "source": "'\\u200b '",
+          "decoded": "''"
+        },
+        {
+          "operation": "delete",
+          "source_offset": [
+            1124,
+            1126
+          ],
+          "decoded_offset": [
+            1104,
+            1104
+          ],
+          "source": "' \\u200b'",
+          "decoded": "''"
+        },
+        {
+          "operation": "delete",
+          "source_offset": [
+            1175,
+            1177
+          ],
+          "decoded_offset": [
+            1153,
+            1153
+          ],
+          "source": "'\\u200b '",
+          "decoded": "''"
+        },
+        {
+          "operation": "delete",
+          "source_offset": [
+            1187,
+            1189
+          ],
+          "decoded_offset": [
+            1163,
+            1163
+          ],
+          "source": "' \\u200b'",
+          "decoded": "''"
+        },
+        {
+          "operation": "delete",
+          "source_offset": [
+            1268,
+            1270
+          ],
+          "decoded_offset": [
+            1242,
+            1242
+          ],
+          "source": "'\\u200b '",
+          "decoded": "''"
+        },
+        {
+          "operation": "delete",
+          "source_offset": [
+            1302,
+            1304
+          ],
+          "decoded_offset": [
+            1274,
+            1274
+          ],
+          "source": "'\\u200b '",
+          "decoded": "''"
+        }
+      ],
+      "source_text": "Analysis of survival outcomes following robotic hepatectomy for malignant liver diseases . Despite increased adoption of the robotic platform for complex hepatobiliary resections for malignant disease , little is known about long-term survival outcomes . This is the first study to evaluate the postoperative outcomes , and short- and long-term survival rates after a robotic hepatectomy for five major malignant disease processes . A prospectively collected database of patients who underwent a robotic hepatectomy for malignant disease was reviewed . Pathologies included colorectal liver metastases ( CLM ) , hepatocellular carcinoma ( HCC ) , Klatskin tumor , intrahepatic cholangiocarcinoma ( IHCC ) , and gallbladder cancer ( GC ) . Data are presented as median ( mean ​ ± ​ standard deviation ) for illustrative purposes . Of the 210 consecutive patients who underwent robotic hepatectomy for malignant disease , 75 ( 35 ​ % ) had CLM , 69 ( 33 ​ % ) had HCC , 27 ( 13 ​ % ) had Klatskin tumor , 20 ( 10 ​ % ) had IHCC , and 19 ( 9 ​ % ) had GC . Patients were 66 ( 65 ​ ± ​ 12.4 ) years old with a BMI of 29 ( 29 ​ ± ​ 6.5 ) kg / m2 . R0 resection was achieved in 91 ​ % , and 65 ​ % underwent a major hepatectomy . Postoperative major complication rate was 6 ​ % , length of stay was four ( 5 ​ ± ​ 4.3 ) days , and 30-day readmission rate was 17 ​ % . Survival at 1 , 3 , and 5-years were 93 ​ % / 75 ​ % / 72 ​ % for CLM , 84 ​ % / 71 ​ % / 64 ​ % for HCC , 73 ​ % / 55 ​ % / 55 ​ % for Klatskin tumor , 80 ​ % / 69 ​ % / 69 ​ % for IHCC , 79 ​ % / 65 ​ % / 65 ​ % for GC . This study suggests a favorable 5-year overall survival benefit with use of the robotic platform in hepatic resection for colorectal metastases , hepatocellular carcinoma , intrahepatic cholangiocarcinoma , Klatskin tumor , and gallbladder cancer . The robotic platform facilitates fine dissection in complex hepatobiliary operations , with a high rate of R0 resections and excellent perioperative clinical outcomes .",
+      "p3_decoded_text": "Analysis of survival outcomes following robotic hepatectomy for malignant liver diseases . Despite increased adoption of the robotic platform for complex hepatobiliary resections for malignant disease , little is known about long-term survival outcomes . This is the first study to evaluate the postoperative outcomes , and short- and long-term survival rates after a robotic hepatectomy for five major malignant disease processes . A prospectively collected database of patients who underwent a robotic hepatectomy for malignant disease was reviewed . Pathologies included colorectal liver metastases ( CLM ) , hepatocellular carcinoma ( HCC ) , Klatskin tumor , intrahepatic cholangiocarcinoma ( IHCC ) , and gallbladder cancer ( GC ) . Data are presented as median ( mean ± standard deviation ) for illustrative purposes . Of the 210 consecutive patients who underwent robotic hepatectomy for malignant disease , 75 ( 35 % ) had CLM , 69 ( 33 % ) had HCC , 27 ( 13 % ) had Klatskin tumor , 20 ( 10 % ) had IHCC , and 19 ( 9 % ) had GC . Patients were 66 ( 65 ± 12.4 ) years old with a BMI of 29 ( 29 ± 6.5 ) kg / m2 . R0 resection was achieved in 91 % , and 65 % underwent a major hepatectomy . Postoperative major complication rate was 6 % , length of stay was four ( 5 ± 4.3 ) days , and 30-day readmission rate was 17 % . Survival at 1 , 3 , and 5-years were 93 % / 75 % / 72 % for CLM , 84 % / 71 % / 64 % for HCC , 73 % / 55 % / 55 % for Klatskin tumor , 80 % / 69 % / 69 % for IHCC , 79 % / 65 % / 65 % for GC . This study suggests a favorable 5-year overall survival benefit with use of the robotic platform in hepatic resection for colorectal metastases , hepatocellular carcinoma , intrahepatic cholangiocarcinoma , Klatskin tumor , and gallbladder cancer . The robotic platform facilitates fine dissection in complex hepatobiliary operations , with a high rate of R0 resections and excellent perioperative clinical outcomes .",
+      "p2_decoded_text": "Analysis of survival outcomes following robotic hepatectomy for malignant liver diseases . Despite increased adoption of the robotic platform for complex hepatobiliary resections for malignant disease , little is known about long-term survival outcomes . This is the first study to evaluate the postoperative outcomes , and short- and long-term survival rates after a robotic hepatectomy for five major malignant disease processes . A prospectively collected database of patients who underwent a robotic hepatectomy for malignant disease was reviewed . Pathologies included colorectal liver metastases ( CLM ) , hepatocellular carcinoma ( HCC ) , Klatskin tumor , intrahepatic cholangiocarcinoma ( IHCC ) , and gallbladder cancer ( GC ) . Data are presented as median ( mean ± standard deviation ) for illustrative purposes . Of the 210 consecutive patients who underwent robotic hepatectomy for malignant disease , 75 ( 35 % ) had CLM , 69 ( 33 % ) had HCC , 27 ( 13 % ) had Klatskin tumor , 20 ( 10 % ) had IHCC , and 19 ( 9 % ) had GC . Patients were 66 ( 65 ± 12.4 ) years old with a BMI of 29 ( 29 ± 6.5 ) kg / m2 . R0 resection was achieved in 91 % , and 65 % underwent a major hepatectomy . Postoperative major complication rate was 6 % , length of stay was four ( 5 ± 4.3 ) days , and 30-day readmission rate was 17 % . Survival at 1 , 3 , and 5-years were 93 % / 75 % / 72 % for CLM , 84 % / 71 % / 64 % for HCC , 73 % / 55 % / 55 % for Klatskin tumor , 80 % / 69 % / 69 % for IHCC , 79 % / 65 % / 65 % for GC . This study suggests a favorable 5-year overall survival benefit with use of the robotic platform in hepatic resection for colorectal metastases , hepatocellular carcinoma , intrahepatic cholangiocarcinoma , Klatskin tumor , and gallbladder cancer . The robotic platform facilitates fine dissection in complex hepatobiliary operations , with a high rate of R0 resections and excellent perioperative clinical outcomes ."
+    },
+    {
+      "source_collection": "held_out",
+      "source_index_zero_based": 130157,
+      "categories": {
+        "HYBRID70_30": "requires_manual_review",
+        "P2_v2": "requires_manual_review"
+      },
+      "p3_p2_decoded_identical": true,
+      "first_difference_p3": {
+        "offset": 387,
+        "source_excerpt": "' finding are common in FDG-PET / CT imaging and includes benign and malignant lesions . Among the rare tumors \\u200e , adrenal oncocytomas are uncommon findings and incidental findings of thyroid malignancies are not rare . O'",
+        "decoded_excerpt": "' finding are common in FDG-PET / CT imaging and includes benign and malignant lesions . Among the rare tumors , adrenal oncocytomas are uncommon findings and incidental findings of thyroid malignancies are not rare . Onc'",
+        "source_character": {
+          "char": "‎",
+          "codepoint": "U+200E",
+          "name": "LEFT-TO-RIGHT MARK"
+        },
+        "decoded_character": {
+          "char": ",",
+          "codepoint": "U+002C",
+          "name": "COMMA"
+        }
+      },
+      "changed_spans_p3": [
+        {
+          "operation": "delete",
+          "source_offset": [
+            386,
+            388
+          ],
+          "decoded_offset": [
+            386,
+            386
+          ],
+          "source": "' \\u200e'",
+          "decoded": "''"
+        }
+      ],
+      "source_text": "Adrenocortical Oncocytic Carcinoma and Papillary Thyroid Carcinoma Incidentally Detected in an Asymptomatic Patient by F-18 FDG PET / CT . F-18 FDG is the most widely used tracer in molecular imaging and it is applied for many purposes mainly in malignant diseases . Incidental finding are common in FDG-PET / CT imaging and includes benign and malignant lesions . Among the rare tumors ‎ , adrenal oncocytomas are uncommon findings and incidental findings of thyroid malignancies are not rare . Oncocytoma is a rare adrenocortical tumor and majority of bulky adrenal tumors are benign with uncertain incident of malignancy . In this study , we are reporting a 37-year-old man with two incidental malignancies detected by FDG-PET-CT . He has no symptoms has no blood and hormonal abnormalities . The scan demonstrated intense heterogeneous FDG uptake within the bulky oval shaped lesion in the left adrenal gland . Accordingly , open adrenalectomy was performed and diagnosis of adrenocortical carcinoma oncocytic type was established . Furthermore , a focal FDG uptake was identified in the right thyroid lobe and histopathology findings were consistent with well-differentiated papillary thyroid cancer . FDG plays a great role in identifying primary rare lesions and also detection of incidental findings at unexpected sites .",
+      "p3_decoded_text": "Adrenocortical Oncocytic Carcinoma and Papillary Thyroid Carcinoma Incidentally Detected in an Asymptomatic Patient by F-18 FDG PET / CT . F-18 FDG is the most widely used tracer in molecular imaging and it is applied for many purposes mainly in malignant diseases . Incidental finding are common in FDG-PET / CT imaging and includes benign and malignant lesions . Among the rare tumors , adrenal oncocytomas are uncommon findings and incidental findings of thyroid malignancies are not rare . Oncocytoma is a rare adrenocortical tumor and majority of bulky adrenal tumors are benign with uncertain incident of malignancy . In this study , we are reporting a 37-year-old man with two incidental malignancies detected by FDG-PET-CT . He has no symptoms has no blood and hormonal abnormalities . The scan demonstrated intense heterogeneous FDG uptake within the bulky oval shaped lesion in the left adrenal gland . Accordingly , open adrenalectomy was performed and diagnosis of adrenocortical carcinoma oncocytic type was established . Furthermore , a focal FDG uptake was identified in the right thyroid lobe and histopathology findings were consistent with well-differentiated papillary thyroid cancer . FDG plays a great role in identifying primary rare lesions and also detection of incidental findings at unexpected sites .",
+      "p2_decoded_text": "Adrenocortical Oncocytic Carcinoma and Papillary Thyroid Carcinoma Incidentally Detected in an Asymptomatic Patient by F-18 FDG PET / CT . F-18 FDG is the most widely used tracer in molecular imaging and it is applied for many purposes mainly in malignant diseases . Incidental finding are common in FDG-PET / CT imaging and includes benign and malignant lesions . Among the rare tumors , adrenal oncocytomas are uncommon findings and incidental findings of thyroid malignancies are not rare . Oncocytoma is a rare adrenocortical tumor and majority of bulky adrenal tumors are benign with uncertain incident of malignancy . In this study , we are reporting a 37-year-old man with two incidental malignancies detected by FDG-PET-CT . He has no symptoms has no blood and hormonal abnormalities . The scan demonstrated intense heterogeneous FDG uptake within the bulky oval shaped lesion in the left adrenal gland . Accordingly , open adrenalectomy was performed and diagnosis of adrenocortical carcinoma oncocytic type was established . Furthermore , a focal FDG uptake was identified in the right thyroid lobe and histopathology findings were consistent with well-differentiated papillary thyroid cancer . FDG plays a great role in identifying primary rare lesions and also detection of incidental findings at unexpected sites ."
+    },
+    {
+      "source_collection": "pubmed_2026",
+      "source_index_zero_based": 1001,
+      "categories": {
+        "HYBRID70_30": "requires_manual_review",
+        "P2_v2": "requires_manual_review"
+      },
+      "p3_p2_decoded_identical": true,
+      "first_difference_p3": {
+        "offset": 80,
+        "source_excerpt": "\"Voluntary movement initiation is associated with cardiac input in Libet 's task \\u200b \\u200b The relationship between motor intention and initiation of voluntary movement remains a fundamental topic \"",
+        "decoded_excerpt": "\"Voluntary movement initiation is associated with cardiac input in Libet 's task The relationship between motor intention and initiation of voluntary movement remains a fundamental topic in n\"",
+        "source_character": {
+          "char": "​",
+          "codepoint": "U+200B",
+          "name": "ZERO WIDTH SPACE"
+        },
+        "decoded_character": {
+          "char": "T",
+          "codepoint": "U+0054",
+          "name": "LATIN CAPITAL LETTER T"
+        }
+      },
+      "changed_spans_p3": [
+        {
+          "operation": "delete",
+          "source_offset": [
+            79,
+            83
+          ],
+          "decoded_offset": [
+            79,
+            79
+          ],
+          "source": "' \\u200b \\u200b'",
+          "decoded": "''"
+        }
+      ],
+      "source_text": "Voluntary movement initiation is associated with cardiac input in Libet 's task ​ ​ The relationship between motor intention and initiation of voluntary movement remains a fundamental topic in neuroscience , originating from the seminal framework of B. Libet , introduced in 1983 . Libet 's paradigm significantly influenced discussions on intentionality , motor control , and free will . However , methodological critiques continue to challenge its interpretations , specifically the accuracy and validity of the ' urge to move ' phenomenon . One understudied factor in this debate is the potential influence of interoceptive signals-such as cardiac activity-in shaping the experience of motor intention and movement initiation . In our study , we addressed this gap by examining whether cardiac signals modulate participants ' experience of the ' urge to move ' , using behavioural and electrophysiological measures in 39 healthy human participants ( 17 males and 22 females ) performing Libet 's task . Crucially , when participants were asked to follow the ' urge to move ' , their button press timings were predominantly aligned with the diastolic phase of the cardiac cycle , indicating cardiac modulation of movement initiation . However , analysing heart evoked potential ( HEP ) amplitudes as a measure of cardiac input perception , we observed no differences in HEP amplitudes associated with changes in introspective demands during the task in both source and sensor spaces . Our results suggest that implicit perception of cardiac signals biases voluntary action initiation in Libet 's task , independently of cortical interoceptive markers . These findings have implications for models of motor preparation , intentionality , and the bodily basis of voluntary action , challenging conventional interpretations of motor intention and informing debates on volition and interoception.Significance Statement Our study provides evidence that implicit perception of cardiac signals influences movement initiation in Libet 's task . We demonstrate , for the first time , that when attending to the ' urge to move ' , participants tended to initiate voluntary movements during the diastolic phase of the cardiac cycle . These findings challenge traditional views on factors affecting motor initiation in Libet 's task , suggesting the relevance of interoceptive processing . By highlighting the role of cardiac input in experiencing motor intention , our findings expand on existing debates on volition , agency , and free will , further underscoring the importance of integrating bodily signals into these theoretical frameworks .",
+      "p3_decoded_text": "Voluntary movement initiation is associated with cardiac input in Libet 's task The relationship between motor intention and initiation of voluntary movement remains a fundamental topic in neuroscience , originating from the seminal framework of B. Libet , introduced in 1983 . Libet 's paradigm significantly influenced discussions on intentionality , motor control , and free will . However , methodological critiques continue to challenge its interpretations , specifically the accuracy and validity of the ' urge to move ' phenomenon . One understudied factor in this debate is the potential influence of interoceptive signals-such as cardiac activity-in shaping the experience of motor intention and movement initiation . In our study , we addressed this gap by examining whether cardiac signals modulate participants ' experience of the ' urge to move ' , using behavioural and electrophysiological measures in 39 healthy human participants ( 17 males and 22 females ) performing Libet 's task . Crucially , when participants were asked to follow the ' urge to move ' , their button press timings were predominantly aligned with the diastolic phase of the cardiac cycle , indicating cardiac modulation of movement initiation . However , analysing heart evoked potential ( HEP ) amplitudes as a measure of cardiac input perception , we observed no differences in HEP amplitudes associated with changes in introspective demands during the task in both source and sensor spaces . Our results suggest that implicit perception of cardiac signals biases voluntary action initiation in Libet 's task , independently of cortical interoceptive markers . These findings have implications for models of motor preparation , intentionality , and the bodily basis of voluntary action , challenging conventional interpretations of motor intention and informing debates on volition and interoception.Significance Statement Our study provides evidence that implicit perception of cardiac signals influences movement initiation in Libet 's task . We demonstrate , for the first time , that when attending to the ' urge to move ' , participants tended to initiate voluntary movements during the diastolic phase of the cardiac cycle . These findings challenge traditional views on factors affecting motor initiation in Libet 's task , suggesting the relevance of interoceptive processing . By highlighting the role of cardiac input in experiencing motor intention , our findings expand on existing debates on volition , agency , and free will , further underscoring the importance of integrating bodily signals into these theoretical frameworks .",
+      "p2_decoded_text": "Voluntary movement initiation is associated with cardiac input in Libet 's task The relationship between motor intention and initiation of voluntary movement remains a fundamental topic in neuroscience , originating from the seminal framework of B. Libet , introduced in 1983 . Libet 's paradigm significantly influenced discussions on intentionality , motor control , and free will . However , methodological critiques continue to challenge its interpretations , specifically the accuracy and validity of the ' urge to move ' phenomenon . One understudied factor in this debate is the potential influence of interoceptive signals-such as cardiac activity-in shaping the experience of motor intention and movement initiation . In our study , we addressed this gap by examining whether cardiac signals modulate participants ' experience of the ' urge to move ' , using behavioural and electrophysiological measures in 39 healthy human participants ( 17 males and 22 females ) performing Libet 's task . Crucially , when participants were asked to follow the ' urge to move ' , their button press timings were predominantly aligned with the diastolic phase of the cardiac cycle , indicating cardiac modulation of movement initiation . However , analysing heart evoked potential ( HEP ) amplitudes as a measure of cardiac input perception , we observed no differences in HEP amplitudes associated with changes in introspective demands during the task in both source and sensor spaces . Our results suggest that implicit perception of cardiac signals biases voluntary action initiation in Libet 's task , independently of cortical interoceptive markers . These findings have implications for models of motor preparation , intentionality , and the bodily basis of voluntary action , challenging conventional interpretations of motor intention and informing debates on volition and interoception.Significance Statement Our study provides evidence that implicit perception of cardiac signals influences movement initiation in Libet 's task . We demonstrate , for the first time , that when attending to the ' urge to move ' , participants tended to initiate voluntary movements during the diastolic phase of the cardiac cycle . These findings challenge traditional views on factors affecting motor initiation in Libet 's task , suggesting the relevance of interoceptive processing . By highlighting the role of cardiac input in experiencing motor intention , our findings expand on existing debates on volition , agency , and free will , further underscoring the importance of integrating bodily signals into these theoretical frameworks ."
+    },
+    {
+      "source_collection": "pubmed_2026",
+      "source_index_zero_based": 2990,
+      "categories": {
+        "HYBRID70_30": "requires_manual_review",
+        "P2_v2": "requires_manual_review"
+      },
+      "p3_p2_decoded_identical": true,
+      "first_difference_p3": {
+        "offset": 108,
+        "source_excerpt": "'Retinal Ganglion Cell Quantification for Evaluating Neurodegeneration in Mouse Models of Multiple Sclerosis \\u200b Quantification of retinal ganglion cell ( RGC ) loss provides a sensitive and reproducible measure of neurod'",
+        "decoded_excerpt": "'Retinal Ganglion Cell Quantification for Evaluating Neurodegeneration in Mouse Models of Multiple Sclerosis Quantification of retinal ganglion cell ( RGC ) loss provides a sensitive and reproducible measure of neurodeg'",
+        "source_character": {
+          "char": "​",
+          "codepoint": "U+200B",
+          "name": "ZERO WIDTH SPACE"
+        },
+        "decoded_character": {
+          "char": "Q",
+          "codepoint": "U+0051",
+          "name": "LATIN CAPITAL LETTER Q"
+        }
+      },
+      "changed_spans_p3": [
+        {
+          "operation": "delete",
+          "source_offset": [
+            107,
+            109
+          ],
+          "decoded_offset": [
+            107,
+            107
+          ],
+          "source": "' \\u200b'",
+          "decoded": "''"
+        }
+      ],
+      "source_text": "Retinal Ganglion Cell Quantification for Evaluating Neurodegeneration in Mouse Models of Multiple Sclerosis ​ Quantification of retinal ganglion cell ( RGC ) loss provides a sensitive and reproducible measure of neurodegeneration in mouse models of neurological disease and injury . In experimental autoimmune encephalomyelitis ( EAE ) , a widely used mouse model of multiple sclerosis , inflammation of the optic nerve can lead to optic neuritis , axonal injury , and progressive RGC loss . Therefore , quantification of RGC survival provides a valuable readout of inflammation-mediated neurodegeneration and can be used to evaluate disease severity and neuroprotective interventions . Here , we describe a protocol for retinal dissection , flatmount preparation , immunostaining , and quantification of RGCs in the mouse retina . Using whole-mount preparations , this method preserves the structure and spatial organization of the retina , which allows visualization and quantification of RGCs using markers such as Brn3a . This protocol enables reliable identification and quantification of Brn3a-positive RGCs . When combined with complementary neuronal and stress markers , changes in labeling intensity and cellular morphology can help identify stressed or injured RGCs and distinguish reduced marker expression from overt cell loss . Representative results demonstrate that the protocol detects both early RGC stress and overt RGC loss in EAE mice . This approach provides a robust and scalable framework for evaluating inflammation-driven neuronal injury and assessing neuroprotective strategies in preclinical studies .",
+      "p3_decoded_text": "Retinal Ganglion Cell Quantification for Evaluating Neurodegeneration in Mouse Models of Multiple Sclerosis Quantification of retinal ganglion cell ( RGC ) loss provides a sensitive and reproducible measure of neurodegeneration in mouse models of neurological disease and injury . In experimental autoimmune encephalomyelitis ( EAE ) , a widely used mouse model of multiple sclerosis , inflammation of the optic nerve can lead to optic neuritis , axonal injury , and progressive RGC loss . Therefore , quantification of RGC survival provides a valuable readout of inflammation-mediated neurodegeneration and can be used to evaluate disease severity and neuroprotective interventions . Here , we describe a protocol for retinal dissection , flatmount preparation , immunostaining , and quantification of RGCs in the mouse retina . Using whole-mount preparations , this method preserves the structure and spatial organization of the retina , which allows visualization and quantification of RGCs using markers such as Brn3a . This protocol enables reliable identification and quantification of Brn3a-positive RGCs . When combined with complementary neuronal and stress markers , changes in labeling intensity and cellular morphology can help identify stressed or injured RGCs and distinguish reduced marker expression from overt cell loss . Representative results demonstrate that the protocol detects both early RGC stress and overt RGC loss in EAE mice . This approach provides a robust and scalable framework for evaluating inflammation-driven neuronal injury and assessing neuroprotective strategies in preclinical studies .",
+      "p2_decoded_text": "Retinal Ganglion Cell Quantification for Evaluating Neurodegeneration in Mouse Models of Multiple Sclerosis Quantification of retinal ganglion cell ( RGC ) loss provides a sensitive and reproducible measure of neurodegeneration in mouse models of neurological disease and injury . In experimental autoimmune encephalomyelitis ( EAE ) , a widely used mouse model of multiple sclerosis , inflammation of the optic nerve can lead to optic neuritis , axonal injury , and progressive RGC loss . Therefore , quantification of RGC survival provides a valuable readout of inflammation-mediated neurodegeneration and can be used to evaluate disease severity and neuroprotective interventions . Here , we describe a protocol for retinal dissection , flatmount preparation , immunostaining , and quantification of RGCs in the mouse retina . Using whole-mount preparations , this method preserves the structure and spatial organization of the retina , which allows visualization and quantification of RGCs using markers such as Brn3a . This protocol enables reliable identification and quantification of Brn3a-positive RGCs . When combined with complementary neuronal and stress markers , changes in labeling intensity and cellular morphology can help identify stressed or injured RGCs and distinguish reduced marker expression from overt cell loss . Representative results demonstrate that the protocol detects both early RGC stress and overt RGC loss in EAE mice . This approach provides a robust and scalable framework for evaluating inflammation-driven neuronal injury and assessing neuroprotective strategies in preclinical studies ."
+    }
+  ],
+  "total_manual_review_cases": 11,
+  "mismatch_counts": {
+    "HYBRID70_30": 423,
+    "P2_v2": 423
+  },
+  "warning": "Manual interpretation required; NFKC or tokenizer normalization can alter scientific notation."
+}

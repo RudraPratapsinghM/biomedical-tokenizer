@@ -1,0 +1,200 @@
+{
+  "cautions": [
+    "Retrospective 20-26 October window overlaps period of P3 final experimental work; do NOT call strictly post-lock.",
+    "No tokenizer scores were viewed before freezing; selection is based on fixed creation dates and a seeded random PMID order. V3 XML date correction performed before scoring.",
+    "Only exact normalized text overlap against accessible training sample and earlier evaluations was checked, NOT full 38GB corpus.",
+    "NCBI records may be updated between PMID snapshot and EFetch; creation date is verified in PubMedPubDate PubStatus=entrez.",
+    "Moses preprocessing approximates but does not perfectly replicate historical preprocessing."
+  ],
+  "counts_csv_sha256": "da42ec498562f49baf7b2d9b284ffa313f4ebc1b73f20a1d714ef8fde4cdd670",
+  "created_utc": "2026-10-27T16:56:27.641255+00:00",
+  "dataset_sha256": "38d692aff2cbd8a57acd789c1a6b19280efdef1ed234e3de01db54ad38382952",
+  "formats": {
+    "moses_style": {
+      "n_documents": 2000,
+      "n_utf8_bytes": 3742677,
+      "n_words": 575378,
+      "pairwise_vs_P3": {
+        "BioGPT_published": {
+          "bootstrap_95pct_CI_gain_pct": [
+            0.7156356281915305,
+            1.0011018172738222
+          ],
+          "documents_P3_better": 1274,
+          "documents_P3_worse": 645,
+          "documents_equal": 81,
+          "gain_pct_P3_fewer_tokens": 0.8587206110655332,
+          "tokens_saved_by_P3": 5819
+        },
+        "P2_v2_42K": {
+          "bootstrap_95pct_CI_gain_pct": [
+            0.9294920606748578,
+            1.0387006822433742
+          ],
+          "documents_P3_better": 1567,
+          "documents_P3_worse": 257,
+          "documents_equal": 176,
+          "gain_pct_P3_fewer_tokens": 0.98423717197621,
+          "tokens_saved_by_P3": 6678
+        }
+      },
+      "scores": {
+        "BioGPT_published": {
+          "fertility": 1.1777231663358696,
+          "standalone_space_ids": 0,
+          "tokens": 677636,
+          "unknown_ids": 22,
+          "utf8_bytes_per_token": 5.523137790790336
+        },
+        "P2_v2_42K": {
+          "fertility": 1.179216097939094,
+          "standalone_space_ids": 3587,
+          "tokens": 678495,
+          "unknown_ids": 0,
+          "utf8_bytes_per_token": 5.516145292153959
+        },
+        "P3_42K": {
+          "fertility": 1.16760981476525,
+          "standalone_space_ids": 5449,
+          "tokens": 671817,
+          "unknown_ids": 0,
+          "utf8_bytes_per_token": 5.570976917821371
+        }
+      },
+      "unicode_subgroups": {
+        "A_ASCII": {
+          "fertility": {
+            "BioGPT_published": 1.1691118463481285,
+            "P2_v2_42K": 1.1623117371624316,
+            "P3_42K": 1.149842370649445
+          },
+          "n_docs": 1230,
+          "n_words": 333377
+        },
+        "B_nonASCII_no_nonLatin_letters": {
+          "fertility": {
+            "BioGPT_published": 1.1739014370671372,
+            "P2_v2_42K": 1.179077251627638,
+            "P3_42K": 1.1688294354061308
+          },
+          "n_docs": 402,
+          "n_words": 134858
+        },
+        "C_nonASCII_with_nonLatin_letters": {
+          "fertility": {
+            "BioGPT_published": 1.2093277208963722,
+            "P2_v2_42K": 1.2319890240146347,
+            "P3_42K": 1.2213583715221712
+          },
+          "n_docs": 368,
+          "n_words": 107143
+        }
+      }
+    },
+    "raw_whitespace_collapsed": {
+      "n_documents": 2000,
+      "n_utf8_bytes": 3650299,
+      "n_words": 483000,
+      "pairwise_vs_P3": {
+        "BioGPT_published": {
+          "bootstrap_95pct_CI_gain_pct": [
+            0.13587928489395357,
+            0.4122282362748615
+          ],
+          "documents_P3_better": 1086,
+          "documents_P3_worse": 820,
+          "documents_equal": 94,
+          "gain_pct_P3_fewer_tokens": 0.27127604589689547,
+          "tokens_saved_by_P3": 1837
+        },
+        "P2_v2_42K": {
+          "bootstrap_95pct_CI_gain_pct": [
+            0.9317789856749947,
+            1.0354587437562377
+          ],
+          "documents_P3_better": 1584,
+          "documents_P3_worse": 231,
+          "documents_equal": 185,
+          "gain_pct_P3_fewer_tokens": 0.9814860701995665,
+          "tokens_saved_by_P3": 6694
+        }
+      },
+      "scores": {
+        "BioGPT_published": {
+          "fertility": 1.4020082815734989,
+          "standalone_space_ids": 0,
+          "tokens": 677170,
+          "unknown_ids": 22,
+          "utf8_bytes_per_token": 5.390520844101186
+        },
+        "P2_v2_42K": {
+          "fertility": 1.412064182194617,
+          "standalone_space_ids": 2546,
+          "tokens": 682027,
+          "unknown_ids": 0,
+          "utf8_bytes_per_token": 5.352132686829114
+        },
+        "P3_42K": {
+          "fertility": 1.3982049689440994,
+          "standalone_space_ids": 4142,
+          "tokens": 675333,
+          "unknown_ids": 0,
+          "utf8_bytes_per_token": 5.405183813022613
+        }
+      },
+      "unicode_subgroups": {
+        "A_ASCII": {
+          "fertility": {
+            "BioGPT_published": 1.372748739999295,
+            "P2_v2_42K": 1.3729038170091283,
+            "P3_42K": 1.3583477249497762
+          },
+          "n_docs": 1230,
+          "n_words": 283730
+        },
+        "B_nonASCII_no_nonLatin_letters": {
+          "fertility": {
+            "BioGPT_published": 1.4306825478651726,
+            "P2_v2_42K": 1.4469345488419205,
+            "P3_42K": 1.4338841106619276
+          },
+          "n_docs": 402,
+          "n_words": 110571
+        },
+        "C_nonASCII_with_nonLatin_letters": {
+          "fertility": {
+            "BioGPT_published": 1.4598586229833481,
+            "P2_v2_42K": 1.4938612611190656,
+            "P3_42K": 1.4812230126607966
+          },
+          "n_docs": 368,
+          "n_words": 88699
+        }
+      }
+    }
+  },
+  "frozen_manifest_sha256": "8ccfb0c157e36bbf5f78a3e3c1f29fe2ac1c1e58949a27b0b8b5ff1c0040f9d6",
+  "model_sha256": {
+    "P2_v2": "4ebfedde689b566e18d3a5f64f6111c59f54d842203caf35f28d76d8d3eb1885",
+    "P3": "2d9f9bebe27fc812cb2f22fb576ce23d9576e2c70512274c9dd035f132cd12c5"
+  },
+  "ncbi_query": "(2026/10/20:2026/10/26[crdt]) AND hasabstract[filter]",
+  "sample_n": 2000,
+  "scoring_spec": {
+    "CI": "2000 paired document bootstrap resamples, relative percent token savings",
+    "fertility": "sum token counts / sum whitespace-separated words",
+    "formats": [
+      "raw_whitespace_collapsed",
+      "moses_style"
+    ],
+    "models": [
+      "P3_42K",
+      "P2_v2_42K",
+      "BioGPT_published"
+    ],
+    "primary": "raw_whitespace_collapsed",
+    "secondary": "moses_style as legacy-corpus comparison",
+    "token_count": "every emitted ID counted including standalone ▁; no added model special tokens"
+  },
+  "version": "P3_FIXED_RETROSPECTIVE_CRDT_XML_FIXED_v4"
+}

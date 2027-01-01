@@ -1,0 +1,4485 @@
+{
+  "created_utc": "2026-10-27T08:52:15.308844+00:00",
+  "study_type": "Engineering quality audit on PREVIOUSLY EXAMINED data; NOT an independent test",
+  "root": "/content/drive/MyDrive/TRANSFER/tokenizer_ready",
+  "terms_sha256": "788760ab3b4bfb6d1cbe9982336f86146bb5929369304cb7e1034dfc22c87d93",
+  "model_sha256": {
+    "HYBRID70_30": "2d9f9bebe27fc812cb2f22fb576ce23d9576e2c70512274c9dd035f132cd12c5",
+    "P2_v2": "4ebfedde689b566e18d3a5f64f6111c59f54d842203caf35f28d76d8d3eb1885"
+  },
+  "source_sha256": {
+    "held": "736ac2c81c8acf5b2a320310012824b81cd131b07c960023c9ff77dc2db75ca4",
+    "pubmed_2026": "c8703f1c19433024176ab395989e9593c6b487d334ac967acdc9e38f1d3aaeb6"
+  },
+  "sample_method": {
+    "reservoir_n": 10000,
+    "seed": 20261026,
+    "fresh_n": 4985,
+    "documents_checked": 14985
+  },
+  "categories": {
+    "HYBRID70_30": {
+      "exact": 14562,
+      "NFKC_equivalent": 396,
+      "whitespace_only": 0,
+      "NFKC_plus_whitespace": 16,
+      "requires_manual_review": 11,
+      "unknown_ids": 0
+    },
+    "P2_v2": {
+      "exact": 14562,
+      "NFKC_equivalent": 396,
+      "whitespace_only": 0,
+      "NFKC_plus_whitespace": 16,
+      "requires_manual_review": 11,
+      "unknown_ids": 0
+    }
+  },
+  "mismatch_overlap": {
+    "failed_hybrid": 423,
+    "failed_p2": 423,
+    "failed_in_both": 423,
+    "failed_only_hybrid": 0,
+    "failed_only_p2": 0,
+    "different_decoded_texts": 0
+  },
+  "examples": {
+    "HYBRID70_30": [
+      {
+        "source": "held_out",
+        "index": 99857,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 301,
+          "original": "' ovarian syndrome ( PCOS ) ( 41 lean , BMI < 25 kg / m ² and 40 overweight or obese , BMI > 25 kg / m ² ) and 61 healthy subjects ( 31 lean , BMI'",
+          "decoded": "' ovarian syndrome ( PCOS ) ( 41 lean , BMI < 25 kg / m 2 and 40 overweight or obese , BMI > 25 kg / m 2 ) and 61 healthy subjects ( 31 lean , BMI'",
+          "original_char": {
+            "char": "²",
+            "codepoint": "U+00B2",
+            "name": "SUPERSCRIPT TWO"
+          },
+          "decoded_char": {
+            "char": "2",
+            "codepoint": "U+0032",
+            "name": "DIGIT TWO"
+          }
+        },
+        "original_length": 1419,
+        "decoded_length": 1419
+      },
+      {
+        "source": "held_out",
+        "index": 118589,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 643,
+          "original": "' Stroke Scale ( NIHSS ) score at admission and the modiﬁed Rankin Scale ( mRS ) score at discharge , as well as procedural data including the Thr'",
+          "decoded": "' Stroke Scale ( NIHSS ) score at admission and the modified Rankin Scale ( mRS ) score at discharge , as well as procedural data including the Th'",
+          "original_char": {
+            "char": "ﬁ",
+            "codepoint": "U+FB01",
+            "name": "LATIN SMALL LIGATURE FI"
+          },
+          "decoded_char": {
+            "char": "f",
+            "codepoint": "U+0066",
+            "name": "LATIN SMALL LETTER F"
+          }
+        },
+        "original_length": 2111,
+        "decoded_length": 2112
+      },
+      {
+        "source": "held_out",
+        "index": 114114,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 1010,
+          "original": "'y embedding CTGF- or TGFβ3-encapsulated microspheres ( µS ) to reconstruct the regionally variant fibrocartilaginous matrix in the native TMJ dis'",
+          "decoded": "'y embedding CTGF- or TGFβ3-encapsulated microspheres ( μS ) to reconstruct the regionally variant fibrocartilaginous matrix in the native TMJ dis'",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 2415,
+        "decoded_length": 2415
+      },
+      {
+        "source": "held_out",
+        "index": 167996,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 690,
+          "original": "'ortex of individual bovine ovaries was sliced into 500 µm cubes using a tissue chopper and homogenized for 6 min at 9,000-11,000 rpm using a 10 m'",
+          "decoded": "'ortex of individual bovine ovaries was sliced into 500 μm cubes using a tissue chopper and homogenized for 6 min at 9,000-11,000 rpm using a 10 m'",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 1624,
+        "decoded_length": 1624
+      },
+      {
+        "source": "held_out",
+        "index": 180899,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 1504,
+          "original": "'D ) of 0.203 nM and a higher sensitivity value of 10.0 µA mL ng-1 cm-2 . The energetic particle irradiation at a modest fluence can offer benefic'",
+          "decoded": "'D ) of 0.203 nM and a higher sensitivity value of 10.0 μA mL ng-1 cm-2 . The energetic particle irradiation at a modest fluence can offer benefic'",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 1709,
+        "decoded_length": 1709
+      },
+      {
+        "source": "held_out",
+        "index": 193796,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 1524,
+          "original": "'BLLs was higher , particularly in the range of 3.5-5.0 µg / dL . Leveraging statewide HIE data , we found that significant deficiencies in BLL sc'",
+          "decoded": "'BLLs was higher , particularly in the range of 3.5-5.0 μg / dL . Leveraging statewide HIE data , we found that significant deficiencies in BLL sc'",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 1826,
+        "decoded_length": 1826
+      },
+      {
+        "source": "held_out",
+        "index": 103069,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 509,
+          "original": "'arios are constructed to simulate energy demand and CO ₂ emission trends in China up to 2050 by using the Long-range Energy Alternatives Planning'",
+          "decoded": "'arios are constructed to simulate energy demand and CO 2 emission trends in China up to 2050 by using the Long-range Energy Alternatives Planning'",
+          "original_char": {
+            "char": "₂",
+            "codepoint": "U+2082",
+            "name": "SUBSCRIPT TWO"
+          },
+          "decoded_char": {
+            "char": "2",
+            "codepoint": "U+0032",
+            "name": "DIGIT TWO"
+          }
+        },
+        "original_length": 1720,
+        "decoded_length": 1720
+      },
+      {
+        "source": "held_out",
+        "index": 140368,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 88,
+          "original": "' accumulation in a geochemical matrix determined using µ-XRF , µ-XANES and spatial statistics . Soils regulate the environmental impacts of trace'",
+          "decoded": "' accumulation in a geochemical matrix determined using μ-XRF , μ-XANES and spatial statistics . Soils regulate the environmental impacts of trace'",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 2036,
+        "decoded_length": 2036
+      },
+      {
+        "source": "held_out",
+        "index": 94894,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 567,
+          "original": "'ion of peptides that mediate positive selection of CD8 ⁺ T cells . Similar to major histocompatibility complex molecules and T / B-cell receptors'",
+          "decoded": "'ion of peptides that mediate positive selection of CD8 + T cells . Similar to major histocompatibility complex molecules and T / B-cell receptors'",
+          "original_char": {
+            "char": "⁺",
+            "codepoint": "U+207A",
+            "name": "SUPERSCRIPT PLUS SIGN"
+          },
+          "decoded_char": {
+            "char": "+",
+            "codepoint": "U+002B",
+            "name": "PLUS SIGN"
+          }
+        },
+        "original_length": 1029,
+        "decoded_length": 1029
+      },
+      {
+        "source": "held_out",
+        "index": 96860,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 575,
+          "original": "'nces of interest in addition to a 15 amino acid AviTag ™ , were cloned into a vector expressing an N-terminal maltose binding protein . The const'",
+          "decoded": "'nces of interest in addition to a 15 amino acid AviTag TM , were cloned into a vector expressing an N-terminal maltose binding protein . The cons'",
+          "original_char": {
+            "char": "™",
+            "codepoint": "U+2122",
+            "name": "TRADE MARK SIGN"
+          },
+          "decoded_char": {
+            "char": "T",
+            "codepoint": "U+0054",
+            "name": "LATIN CAPITAL LETTER T"
+          }
+        },
+        "original_length": 1682,
+        "decoded_length": 1683
+      },
+      {
+        "source": "held_out",
+        "index": 160065,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 357,
+          "original": "\" ) ( L2-κ-N2O ) ] ( 2 ) [ where trpy = 2,2 ' : 6 ' , 2 ″ -terpyridine , HL1 = 2- ( 2-pyridyl ) benzimidazole , H2L2 = 2- ( pyridin-2-yl ) -1H-ben\"",
+          "decoded": "\" ) ( L2-κ-N2O ) ] ( 2 ) [ where trpy = 2,2 ' : 6 ' , 2 ′′ -terpyridine , HL1 = 2- ( 2-pyridyl ) benzimidazole , H2L2 = 2- ( pyridin-2-yl ) -1H-be\"",
+          "original_char": {
+            "char": "″",
+            "codepoint": "U+2033",
+            "name": "DOUBLE PRIME"
+          },
+          "decoded_char": {
+            "char": "′",
+            "codepoint": "U+2032",
+            "name": "PRIME"
+          }
+        },
+        "original_length": 2067,
+        "decoded_length": 2068
+      },
+      {
+        "source": "held_out",
+        "index": 174034,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 704,
+          "original": "'othesize that the use of the comprehensive iTransplant ™ platform increases the number of eyes procured and transplanted . The platform is a mode'",
+          "decoded": "'othesize that the use of the comprehensive iTransplant TM platform increases the number of eyes procured and transplanted . The platform is a mod'",
+          "original_char": {
+            "char": "™",
+            "codepoint": "U+2122",
+            "name": "TRADE MARK SIGN"
+          },
+          "decoded_char": {
+            "char": "T",
+            "codepoint": "U+0054",
+            "name": "LATIN CAPITAL LETTER T"
+          }
+        },
+        "original_length": 2288,
+        "decoded_length": 2292
+      },
+      {
+        "source": "held_out",
+        "index": 127454,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 362,
+          "original": "'lth Organization states that KMC \" should be initiated … as soon as newborns are clinically stable \" [ 12 ] . However , the majority of deaths oc'",
+          "decoded": "'lth Organization states that KMC \" should be initiated ... as soon as newborns are clinically stable \" [ 12 ] . However , the majority of deaths '",
+          "original_char": {
+            "char": "…",
+            "codepoint": "U+2026",
+            "name": "HORIZONTAL ELLIPSIS"
+          },
+          "decoded_char": {
+            "char": ".",
+            "codepoint": "U+002E",
+            "name": "FULL STOP"
+          }
+        },
+        "original_length": 2598,
+        "decoded_length": 2600
+      },
+      {
+        "source": "held_out",
+        "index": 140491,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 791,
+          "original": "'evels in patient and control groups were 60.4 and 78.7 µg / dL respectively . Mean erythrocyte GSH-Px levels in patient and control groups were 7'",
+          "decoded": "'evels in patient and control groups were 60.4 and 78.7 μg / dL respectively . Mean erythrocyte GSH-Px levels in patient and control groups were 7'",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 1351,
+        "decoded_length": 1351
+      },
+      {
+        "source": "held_out",
+        "index": 108246,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 31,
+          "original": "'Causal relationship between CO ₂ emissions , real GDP , energy consumption , financial development , trade openness , and'",
+          "decoded": "'Causal relationship between CO 2 emissions , real GDP , energy consumption , financial development , trade openness , and'",
+          "original_char": {
+            "char": "₂",
+            "codepoint": "U+2082",
+            "name": "SUBSCRIPT TWO"
+          },
+          "decoded_char": {
+            "char": "2",
+            "codepoint": "U+0032",
+            "name": "DIGIT TWO"
+          }
+        },
+        "original_length": 1149,
+        "decoded_length": 1149
+      },
+      {
+        "source": "held_out",
+        "index": 186898,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 442,
+          "original": "'( Brassica rapa L. ) to withstand low temperatures ( 4 ℃ ) , we used a strong cold-resistant variety Longyou 7 ( L7 ) and a weak cold-resistant v'",
+          "decoded": "'( Brassica rapa L. ) to withstand low temperatures ( 4 °C ) , we used a strong cold-resistant variety Longyou 7 ( L7 ) and a weak cold-resistant '",
+          "original_char": {
+            "char": "℃",
+            "codepoint": "U+2103",
+            "name": "DEGREE CELSIUS"
+          },
+          "decoded_char": {
+            "char": "°",
+            "codepoint": "U+00B0",
+            "name": "DEGREE SIGN"
+          }
+        },
+        "original_length": 2190,
+        "decoded_length": 2193
+      },
+      {
+        "source": "held_out",
+        "index": 116541,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 637,
+          "original": "\"raded when the. concentration of nZVI / Cu was 2 g · L ⁻ ' and the concentration of Cr ( VI ) in contaminated soil was 88 mg · kg ⁻ ¹ . nZVI / Cu\"",
+          "decoded": "\"raded when the. concentration of nZVI / Cu was 2 g · L − ' and the concentration of Cr ( VI ) in contaminated soil was 88 mg · kg − 1 . nZVI / Cu\"",
+          "original_char": {
+            "char": "⁻",
+            "codepoint": "U+207B",
+            "name": "SUPERSCRIPT MINUS"
+          },
+          "decoded_char": {
+            "char": "−",
+            "codepoint": "U+2212",
+            "name": "MINUS SIGN"
+          }
+        },
+        "original_length": 1312,
+        "decoded_length": 1312
+      },
+      {
+        "source": "held_out",
+        "index": 130671,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 46,
+          "original": "'COGNITIVE AND SOCIOEMOTIONAL FUNCTIONING AT 4 ½ YEARS IN CHILDREN BORN TO MOTHERS WHO HAVE RECEIVED TREATMENT FOR SUBSTANCE-ABUSE PROBLE'",
+          "decoded": "'COGNITIVE AND SOCIOEMOTIONAL FUNCTIONING AT 4 1⁄2 YEARS IN CHILDREN BORN TO MOTHERS WHO HAVE RECEIVED TREATMENT FOR SUBSTANCE-ABUSE PROB'",
+          "original_char": {
+            "char": "½",
+            "codepoint": "U+00BD",
+            "name": "VULGAR FRACTION ONE HALF"
+          },
+          "decoded_char": {
+            "char": "1",
+            "codepoint": "U+0031",
+            "name": "DIGIT ONE"
+          }
+        },
+        "original_length": 1575,
+        "decoded_length": 1583
+      },
+      {
+        "source": "held_out",
+        "index": 178376,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 909,
+          "original": "'d larger masses of adsorbed protein ( up to 0.4 ± 0.06 µg · cm-2 BSA , 0.42 ± 0.09 µg · cm-2 IgG , 0.72 ± 0.04 µg · cm-2 FN ) . A higher content '",
+          "decoded": "'d larger masses of adsorbed protein ( up to 0.4 ± 0.06 μg · cm-2 BSA , 0.42 ± 0.09 μg · cm-2 IgG , 0.72 ± 0.04 μg · cm-2 FN ) . A higher content '",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 1596,
+        "decoded_length": 1596
+      },
+      {
+        "source": "held_out",
+        "index": 140951,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 1253,
+          "original": "'n ceria nanocubes exhibited higher specific activity ( µmol CO2 · m-2 · s-1 ) compared to samples of rod-like shape , disclosing the significant '",
+          "decoded": "'n ceria nanocubes exhibited higher specific activity ( μmol CO2 · m-2 · s-1 ) compared to samples of rod-like shape , disclosing the significant '",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 1617,
+        "decoded_length": 1617
+      },
+      {
+        "source": "held_out",
+        "index": 167775,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 445,
+          "original": "'o underwent primary CR-TKA with a standardized PTS of 5º regardless of the native PTS . Patients were classified postoperatively in two ways . Fi'",
+          "decoded": "'o underwent primary CR-TKA with a standardized PTS of 5o regardless of the native PTS . Patients were classified postoperatively in two ways . Fi'",
+          "original_char": {
+            "char": "º",
+            "codepoint": "U+00BA",
+            "name": "MASCULINE ORDINAL INDICATOR"
+          },
+          "decoded_char": {
+            "char": "o",
+            "codepoint": "U+006F",
+            "name": "LATIN SMALL LETTER O"
+          }
+        },
+        "original_length": 1711,
+        "decoded_length": 1711
+      },
+      {
+        "source": "held_out",
+        "index": 105282,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 298,
+          "original": "'tiotropium administered via Respimat ( ® ) Soft Mist ( ™ ) Inhaler , may induce cardiac arrhythmias in a vulnerable subpopulation with cardiovasc'",
+          "decoded": "'tiotropium administered via Respimat ( ® ) Soft Mist ( TM ) Inhaler , may induce cardiac arrhythmias in a vulnerable subpopulation with cardiovas'",
+          "original_char": {
+            "char": "™",
+            "codepoint": "U+2122",
+            "name": "TRADE MARK SIGN"
+          },
+          "decoded_char": {
+            "char": "T",
+            "codepoint": "U+0054",
+            "name": "LATIN CAPITAL LETTER T"
+          }
+        },
+        "original_length": 1944,
+        "decoded_length": 1945
+      },
+      {
+        "source": "held_out",
+        "index": 186567,
+        "category": "requires_manual_review",
+        "first_difference": {
+          "offset": 1437,
+          "original": "'ere males . The median length of hospital stay was 2.1 \\u200b ± \\u200b 2.3 days . Each year in Italy , this surgery costs an average of 2,133,401 € ± 342,1'",
+          "decoded": "'ere males . The median length of hospital stay was 2.1 ± 2.3 days . Each year in Italy , this surgery costs an average of 2,133,401 € ± 342,143 €'",
+          "original_char": {
+            "char": "​",
+            "codepoint": "U+200B",
+            "name": "ZERO WIDTH SPACE"
+          },
+          "decoded_char": {
+            "char": "±",
+            "codepoint": "U+00B1",
+            "name": "PLUS-MINUS SIGN"
+          }
+        },
+        "original_length": 2252,
+        "decoded_length": 2240
+      },
+      {
+        "source": "held_out",
+        "index": 120227,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 1467,
+          "original": "' administration of drug ( 64.86 ± 3.00 vs 58.76 ± 1.67 µmol / L ) and was with statistical difference ( P < 0.05 ) , but did not show significant'",
+          "decoded": "' administration of drug ( 64.86 ± 3.00 vs 58.76 ± 1.67 μmol / L ) and was with statistical difference ( P < 0.05 ) , but did not show significant'",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 1839,
+        "decoded_length": 1839
+      },
+      {
+        "source": "held_out",
+        "index": 162923,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 864,
+          "original": "'centration is 100 mg L-1 ) . Under the condition of 25 ℃ and pH = 4 , the maximum adsorption capacity of h-MnPO4-200 for uranium was 751.88 mg g-'",
+          "decoded": "'centration is 100 mg L-1 ) . Under the condition of 25 °C and pH = 4 , the maximum adsorption capacity of h-MnPO4-200 for uranium was 751.88 mg g'",
+          "original_char": {
+            "char": "℃",
+            "codepoint": "U+2103",
+            "name": "DEGREE CELSIUS"
+          },
+          "decoded_char": {
+            "char": "°",
+            "codepoint": "U+00B0",
+            "name": "DEGREE SIGN"
+          }
+        },
+        "original_length": 1464,
+        "decoded_length": 1465
+      },
+      {
+        "source": "held_out",
+        "index": 172239,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 169,
+          "original": "'gate the compliance of patients with allergic rhinitis （ AR ） receiving sublingual immunotherapy and its influencing factors . The clinical data '",
+          "decoded": "'gate the compliance of patients with allergic rhinitis ( AR ) receiving sublingual immunotherapy and its influencing factors . The clinical data '",
+          "original_char": {
+            "char": "（",
+            "codepoint": "U+FF08",
+            "name": "FULLWIDTH LEFT PARENTHESIS"
+          },
+          "decoded_char": {
+            "char": "(",
+            "codepoint": "U+0028",
+            "name": "LEFT PARENTHESIS"
+          }
+        },
+        "original_length": 2167,
+        "decoded_length": 2167
+      },
+      {
+        "source": "held_out",
+        "index": 152890,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 1241,
+          "original": "'ants . Murashige and Skoog ( MS ) supplemented with 10 µM of zeatin was the suitable medium for shoot multiplication , which resulted in the high'",
+          "decoded": "'ants . Murashige and Skoog ( MS ) supplemented with 10 μM of zeatin was the suitable medium for shoot multiplication , which resulted in the high'",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 2003,
+        "decoded_length": 2003
+      },
+      {
+        "source": "held_out",
+        "index": 83273,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 827,
+          "original": "'othelial electrical resistance ( TEER ) about 230 Ω cm ² and low permeability of propidium iodide ( PI ) about 4 × 10 ⁻ ⁶ cm / s . The order in T'",
+          "decoded": "'othelial electrical resistance ( TEER ) about 230 Ω cm 2 and low permeability of propidium iodide ( PI ) about 4 × 10 − 6 cm / s . The order in T'",
+          "original_char": {
+            "char": "²",
+            "codepoint": "U+00B2",
+            "name": "SUPERSCRIPT TWO"
+          },
+          "decoded_char": {
+            "char": "2",
+            "codepoint": "U+0032",
+            "name": "DIGIT TWO"
+          }
+        },
+        "original_length": 1284,
+        "decoded_length": 1284
+      },
+      {
+        "source": "held_out",
+        "index": 121630,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 57,
+          "original": "\"teroleptic silver ( I ) complexes with 2,2 ' : 6 ' , 2 ″ -terpyridines and naproxen : DNA interaction , EGFR / VEGFR2 kinase , growth inhibition \"",
+          "decoded": "\"teroleptic silver ( I ) complexes with 2,2 ' : 6 ' , 2 ′′ -terpyridines and naproxen : DNA interaction , EGFR / VEGFR2 kinase , growth inhibition\"",
+          "original_char": {
+            "char": "″",
+            "codepoint": "U+2033",
+            "name": "DOUBLE PRIME"
+          },
+          "decoded_char": {
+            "char": "′",
+            "codepoint": "U+2032",
+            "name": "PRIME"
+          }
+        },
+        "original_length": 1811,
+        "decoded_length": 1813
+      },
+      {
+        "source": "held_out",
+        "index": 94802,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 55,
+          "original": "'A modified technique for implantation of the HeartWare ™ left ventricular assist device when using bivalirudin anticoagulation in patients with a'",
+          "decoded": "'A modified technique for implantation of the HeartWare TM left ventricular assist device when using bivalirudin anticoagulation in patients with '",
+          "original_char": {
+            "char": "™",
+            "codepoint": "U+2122",
+            "name": "TRADE MARK SIGN"
+          },
+          "decoded_char": {
+            "char": "T",
+            "codepoint": "U+0054",
+            "name": "LATIN CAPITAL LETTER T"
+          }
+        },
+        "original_length": 940,
+        "decoded_length": 942
+      },
+      {
+        "source": "held_out",
+        "index": 141692,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 463,
+          "original": "'inal article has been corrected . We apologize for the … .'",
+          "decoded": "'inal article has been corrected . We apologize for the ... .'",
+          "original_char": {
+            "char": "…",
+            "codepoint": "U+2026",
+            "name": "HORIZONTAL ELLIPSIS"
+          },
+          "decoded_char": {
+            "char": ".",
+            "codepoint": "U+002E",
+            "name": "FULL STOP"
+          }
+        },
+        "original_length": 466,
+        "decoded_length": 468
+      },
+      {
+        "source": "held_out",
+        "index": 157635,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 1289,
+          "original": "'oxic dinoflagellate and accumulated an average of 51.6 µg STXeq 100 g-1 after one week of exposure . After seven weeks of depuration , about half'",
+          "decoded": "'oxic dinoflagellate and accumulated an average of 51.6 μg STXeq 100 g-1 after one week of exposure . After seven weeks of depuration , about half'",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 2550,
+        "decoded_length": 2550
+      },
+      {
+        "source": "held_out",
+        "index": 97373,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 531,
+          "original": "'ed . The least amount of linear shrinkage ( 33.0 ± 2.9 µm ) and polymerization force ( 4.1 ± 0.3 kg ) was observed in Tetric . UDMA leaching ( % '",
+          "decoded": "'ed . The least amount of linear shrinkage ( 33.0 ± 2.9 μm ) and polymerization force ( 4.1 ± 0.3 kg ) was observed in Tetric . UDMA leaching ( % '",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 1053,
+        "decoded_length": 1053
+      },
+      {
+        "source": "held_out",
+        "index": 198095,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 2,
+          "original": "'[ ¹ ⁸ F ] Fluspidine PET / CT imaging to assess postoperative pain-associated σ1 receptor ex'",
+          "decoded": "'[ 1 8 F ] Fluspidine PET / CT imaging to assess postoperative pain-associated σ1 receptor ex'",
+          "original_char": {
+            "char": "¹",
+            "codepoint": "U+00B9",
+            "name": "SUPERSCRIPT ONE"
+          },
+          "decoded_char": {
+            "char": "1",
+            "codepoint": "U+0031",
+            "name": "DIGIT ONE"
+          }
+        },
+        "original_length": 2814,
+        "decoded_length": 2814
+      },
+      {
+        "source": "held_out",
+        "index": 178265,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 1319,
+          "original": "' and its sensitivities of DA and 5-HT were 99.3 and 86 µA / µMcm2 . Furthermore , it demonstrated high selectivity , reproducibility , stability '",
+          "decoded": "' and its sensitivities of DA and 5-HT were 99.3 and 86 μA / μMcm2 . Furthermore , it demonstrated high selectivity , reproducibility , stability '",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 1509,
+        "decoded_length": 1509
+      },
+      {
+        "source": "held_out",
+        "index": 198407,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 227,
+          "original": "'the associations among alveolar bone thickness , labio ‑ palatal tooth inclination , anterior dental arch form , and vertical skeletal pattern in'",
+          "decoded": "'the associations among alveolar bone thickness , labio ‐ palatal tooth inclination , anterior dental arch form , and vertical skeletal pattern in'",
+          "original_char": {
+            "char": "‑",
+            "codepoint": "U+2011",
+            "name": "NON-BREAKING HYPHEN"
+          },
+          "decoded_char": {
+            "char": "‐",
+            "codepoint": "U+2010",
+            "name": "HYPHEN"
+          }
+        },
+        "original_length": 2443,
+        "decoded_length": 2443
+      },
+      {
+        "source": "held_out",
+        "index": 107004,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 29,
+          "original": "'Administration of ViperSlide ™ for treating severe radial artery spasm : case report and systematic review of the liter'",
+          "decoded": "'Administration of ViperSlide TM for treating severe radial artery spasm : case report and systematic review of the lite'",
+          "original_char": {
+            "char": "™",
+            "codepoint": "U+2122",
+            "name": "TRADE MARK SIGN"
+          },
+          "decoded_char": {
+            "char": "T",
+            "codepoint": "U+0054",
+            "name": "LATIN CAPITAL LETTER T"
+          }
+        },
+        "original_length": 823,
+        "decoded_length": 825
+      },
+      {
+        "source": "held_out",
+        "index": 197931,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 689,
+          "original": "' one of four nicotine source descriptors : \" Made with … \" synthetic nicotine \" ; \" tobacco-free nicotine \" ; \" non-tobacco nicotine \" ; \" nicoti'",
+          "decoded": "' one of four nicotine source descriptors : \" Made with ... \" synthetic nicotine \" ; \" tobacco-free nicotine \" ; \" non-tobacco nicotine \" ; \" nico'",
+          "original_char": {
+            "char": "…",
+            "codepoint": "U+2026",
+            "name": "HORIZONTAL ELLIPSIS"
+          },
+          "decoded_char": {
+            "char": ".",
+            "codepoint": "U+002E",
+            "name": "FULL STOP"
+          }
+        },
+        "original_length": 2120,
+        "decoded_length": 2122
+      },
+      {
+        "source": "held_out",
+        "index": 142790,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 456,
+          "original": "'y activity against AChE ranged between 0.103 and 5.781 µM , whereas for BuChE , activities ranged between 8.619 and 18.789 µM . The results show '",
+          "decoded": "'y activity against AChE ranged between 0.103 and 5.781 μM , whereas for BuChE , activities ranged between 8.619 and 18.789 μM . The results show '",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 1707,
+        "decoded_length": 1707
+      },
+      {
+        "source": "held_out",
+        "index": 85899,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 1365,
+          "original": "'-dependent . The IC ( 50 ) of quercetin was 18.9 ± 1.2 µM in oocytes expressing adult muscle-type nicotinic acetylcholine receptor . The inhibiti'",
+          "decoded": "'-dependent . The IC ( 50 ) of quercetin was 18.9 ± 1.2 μM in oocytes expressing adult muscle-type nicotinic acetylcholine receptor . The inhibiti'",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 1805,
+        "decoded_length": 1805
+      },
+      {
+        "source": "held_out",
+        "index": 142388,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 63,
+          "original": "' data and Pediatric Quality of Life Inventory ( PedsQL ™ ) scores for children with duodenal atresia . This article presents raw data obtained fr'",
+          "decoded": "' data and Pediatric Quality of Life Inventory ( PedsQL TM ) scores for children with duodenal atresia . This article presents raw data obtained f'",
+          "original_char": {
+            "char": "™",
+            "codepoint": "U+2122",
+            "name": "TRADE MARK SIGN"
+          },
+          "decoded_char": {
+            "char": "T",
+            "codepoint": "U+0054",
+            "name": "LATIN CAPITAL LETTER T"
+          }
+        },
+        "original_length": 1061,
+        "decoded_length": 1063
+      },
+      {
+        "source": "held_out",
+        "index": 103218,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 600,
+          "original": "'s ) and stored in 10 % or 15 % NaCl brine at 10 and 21 ºC for 28 d . NaCl concentration , water activity ( a ( w ) ) , pH , and numbers of E. col'",
+          "decoded": "'s ) and stored in 10 % or 15 % NaCl brine at 10 and 21 oC for 28 d . NaCl concentration , water activity ( a ( w ) ) , pH , and numbers of E. col'",
+          "original_char": {
+            "char": "º",
+            "codepoint": "U+00BA",
+            "name": "MASCULINE ORDINAL INDICATOR"
+          },
+          "decoded_char": {
+            "char": "o",
+            "codepoint": "U+006F",
+            "name": "LATIN SMALL LETTER O"
+          }
+        },
+        "original_length": 1650,
+        "decoded_length": 1650
+      },
+      {
+        "source": "held_out",
+        "index": 171081,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 1163,
+          "original": "' , after treatment of Pseudomonas aeruginosa with 5000 µg / mL nanogel , bacterial growth was completely ( ∼ 100 % ) inhibited . In addition , th'",
+          "decoded": "' , after treatment of Pseudomonas aeruginosa with 5000 μg / mL nanogel , bacterial growth was completely ( ∼ 100 % ) inhibited . In addition , th'",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 1661,
+        "decoded_length": 1661
+      },
+      {
+        "source": "held_out",
+        "index": 148574,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 1349,
+          "original": "' ( n = 253 ; SMD : -0.61 , 95 % CI : -0.91 to 0.31 , I ² = 0 % , p < 0.0001 ) . There was no significant difference in Mini-Mental State Examinat'",
+          "decoded": "' ( n = 253 ; SMD : -0.61 , 95 % CI : -0.91 to 0.31 , I 2 = 0 % , p < 0.0001 ) . There was no significant difference in Mini-Mental State Examinat'",
+          "original_char": {
+            "char": "²",
+            "codepoint": "U+00B2",
+            "name": "SUPERSCRIPT TWO"
+          },
+          "decoded_char": {
+            "char": "2",
+            "codepoint": "U+0032",
+            "name": "DIGIT TWO"
+          }
+        },
+        "original_length": 2447,
+        "decoded_length": 2447
+      },
+      {
+        "source": "held_out",
+        "index": 168489,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 715,
+          "original": "'of each match was registered with the Suunto Team Pack ™ heart rate monitors . The RPE values were obtained once the match ended , completing the'",
+          "decoded": "'of each match was registered with the Suunto Team Pack TM heart rate monitors . The RPE values were obtained once the match ended , completing th'",
+          "original_char": {
+            "char": "™",
+            "codepoint": "U+2122",
+            "name": "TRADE MARK SIGN"
+          },
+          "decoded_char": {
+            "char": "T",
+            "codepoint": "U+0054",
+            "name": "LATIN CAPITAL LETTER T"
+          }
+        },
+        "original_length": 1598,
+        "decoded_length": 1599
+      },
+      {
+        "source": "held_out",
+        "index": 100062,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 881,
+          "original": "'ture , and performed urine LAM testing using Determine ™ TB LAM in the clinic . The presence of a band regardless of intensity on the urine LAM t'",
+          "decoded": "'ture , and performed urine LAM testing using Determine TM TB LAM in the clinic . The presence of a band regardless of intensity on the urine LAM '",
+          "original_char": {
+            "char": "™",
+            "codepoint": "U+2122",
+            "name": "TRADE MARK SIGN"
+          },
+          "decoded_char": {
+            "char": "T",
+            "codepoint": "U+0054",
+            "name": "LATIN CAPITAL LETTER T"
+          }
+        },
+        "original_length": 2354,
+        "decoded_length": 2355
+      },
+      {
+        "source": "held_out",
+        "index": 173201,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 41,
+          "original": "\"'All my co-workers are good people , but … ' : collaboration dynamics between frontline workers in rural Uttar Pradesh , India . Mu\"",
+          "decoded": "\"'All my co-workers are good people , but ... ' : collaboration dynamics between frontline workers in rural Uttar Pradesh , India . \"",
+          "original_char": {
+            "char": "…",
+            "codepoint": "U+2026",
+            "name": "HORIZONTAL ELLIPSIS"
+          },
+          "decoded_char": {
+            "char": ".",
+            "codepoint": "U+002E",
+            "name": "FULL STOP"
+          }
+        },
+        "original_length": 2891,
+        "decoded_length": 2893
+      },
+      {
+        "source": "held_out",
+        "index": 82244,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 1168,
+          "original": "' one ( p < 0.001 ) , but the two did not correlate ( r ² = 0.018 , p = 0.095 ) . DFL location was independent of age , energy of the fall , and f'",
+          "decoded": "' one ( p < 0.001 ) , but the two did not correlate ( r 2 = 0.018 , p = 0.095 ) . DFL location was independent of age , energy of the fall , and f'",
+          "original_char": {
+            "char": "²",
+            "codepoint": "U+00B2",
+            "name": "SUPERSCRIPT TWO"
+          },
+          "decoded_char": {
+            "char": "2",
+            "codepoint": "U+0032",
+            "name": "DIGIT TWO"
+          }
+        },
+        "original_length": 1278,
+        "decoded_length": 1278
+      },
+      {
+        "source": "held_out",
+        "index": 197231,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 1184,
+          "original": "'ow minimum inhibitory concentration ( MIC ) of just 16 µg / mL against various bacterial strains . This heightened activity is attributed to the '",
+          "decoded": "'ow minimum inhibitory concentration ( MIC ) of just 16 μg / mL against various bacterial strains . This heightened activity is attributed to the '",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 1737,
+        "decoded_length": 1737
+      },
+      {
+        "source": "held_out",
+        "index": 131379,
+        "category": "requires_manual_review",
+        "first_difference": {
+          "offset": 521,
+          "original": "'6 binding to dopamine D1 receptors expressed in budded \\ufeff \\ufeff \\ufeff \\ufeff \\ufeff \\ufeff baculovirus particles can be characterized with fluorescent anisotropy ( FA ) '",
+          "decoded": "'6 binding to dopamine D1 receptors expressed in budded baculovirus particles can be characterized with fluorescent anisotropy ( FA ) based assay '",
+          "original_char": {
+            "char": "﻿",
+            "codepoint": "U+FEFF",
+            "name": "ZERO WIDTH NO-BREAK SPACE"
+          },
+          "decoded_char": {
+            "char": "b",
+            "codepoint": "U+0062",
+            "name": "LATIN SMALL LETTER B"
+          }
+        },
+        "original_length": 1781,
+        "decoded_length": 1757
+      },
+      {
+        "source": "held_out",
+        "index": 90692,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 2191,
+          "original": "'ed mild haemolysis over the concentration range ( 5-20 µg / mL ) compared to free ITZ , indicating better safety profile of ITZ-NPs . ITZ-loaded '",
+          "decoded": "'ed mild haemolysis over the concentration range ( 5-20 μg / mL ) compared to free ITZ , indicating better safety profile of ITZ-NPs . ITZ-loaded '",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 2589,
+        "decoded_length": 2589
+      },
+      {
+        "source": "held_out",
+        "index": 108250,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 20,
+          "original": "'Polymorphism in the µ-opioid receptor gene ( OPRM1 ) modulates neural processing of physical pain , social rej'",
+          "decoded": "'Polymorphism in the μ-opioid receptor gene ( OPRM1 ) modulates neural processing of physical pain , social rej'",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 1848,
+        "decoded_length": 1848
+      },
+      {
+        "source": "held_out",
+        "index": 151171,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 476,
+          "original": "\"control . Storage modulus ( G ' ) and loss modulus ( G ″ ) of reduced-fat duck meat emulsions treated with corn , grape seed , soy , and olive oi\"",
+          "decoded": "\"control . Storage modulus ( G ' ) and loss modulus ( G ′′ ) of reduced-fat duck meat emulsions treated with corn , grape seed , soy , and olive o\"",
+          "original_char": {
+            "char": "″",
+            "codepoint": "U+2033",
+            "name": "DOUBLE PRIME"
+          },
+          "decoded_char": {
+            "char": "′",
+            "codepoint": "U+2032",
+            "name": "PRIME"
+          }
+        },
+        "original_length": 1131,
+        "decoded_length": 1133
+      },
+      {
+        "source": "held_out",
+        "index": 103509,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 53,
+          "original": "'Determination of the source of bioavailable Sr using ⁸ ⁷ Sr / ⁸ ⁶ Sr tracers : a case study of hot pepper and rice . The geographical origin of'",
+          "decoded": "'Determination of the source of bioavailable Sr using 8 7 Sr / 8 6 Sr tracers : a case study of hot pepper and rice . The geographical origin of'",
+          "original_char": {
+            "char": "⁸",
+            "codepoint": "U+2078",
+            "name": "SUPERSCRIPT EIGHT"
+          },
+          "decoded_char": {
+            "char": "8",
+            "codepoint": "U+0038",
+            "name": "DIGIT EIGHT"
+          }
+        },
+        "original_length": 1189,
+        "decoded_length": 1189
+      },
+      {
+        "source": "held_out",
+        "index": 165453,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 612,
+          "original": "'tion 2000 ) proportions ( age groups : 25-29 , 30-34 , … , 80-84 , and older than 85 years ) were used to calculate age-standardized incidence ra'",
+          "decoded": "'tion 2000 ) proportions ( age groups : 25-29 , 30-34 , ... , 80-84 , and older than 85 years ) were used to calculate age-standardized incidence '",
+          "original_char": {
+            "char": "…",
+            "codepoint": "U+2026",
+            "name": "HORIZONTAL ELLIPSIS"
+          },
+          "decoded_char": {
+            "char": ".",
+            "codepoint": "U+002E",
+            "name": "FULL STOP"
+          }
+        },
+        "original_length": 1672,
+        "decoded_length": 1674
+      },
+      {
+        "source": "held_out",
+        "index": 188064,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 1257,
+          "original": "'ip ( AOR = 11.26 , 95 % CI : 9.70-13.03 ) , husbandâ € ™ s attitude towards ANC ( AOR = 6.71 , 95 % CI : 1.60-28.10 ) , awareness on pregnancy co'",
+          "decoded": "'ip ( AOR = 11.26 , 95 % CI : 9.70-13.03 ) , husbandâ € TM s attitude towards ANC ( AOR = 6.71 , 95 % CI : 1.60-28.10 ) , awareness on pregnancy c'",
+          "original_char": {
+            "char": "™",
+            "codepoint": "U+2122",
+            "name": "TRADE MARK SIGN"
+          },
+          "decoded_char": {
+            "char": "T",
+            "codepoint": "U+0054",
+            "name": "LATIN CAPITAL LETTER T"
+          }
+        },
+        "original_length": 1936,
+        "decoded_length": 1937
+      },
+      {
+        "source": "held_out",
+        "index": 197706,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 2535,
+          "original": "'1 ) , and reduced eGFR ( 63.8 ± 42.7 mL / min / 1.73 m ² vs. 83.81 ± 38.25 mL / min / 1.73 m ² , p = 0.009 ) but preserved serum albumin ( 34.3 ±'",
+          "decoded": "'1 ) , and reduced eGFR ( 63.8 ± 42.7 mL / min / 1.73 m 2 vs. 83.81 ± 38.25 mL / min / 1.73 m 2 , p = 0.009 ) but preserved serum albumin ( 34.3 ±'",
+          "original_char": {
+            "char": "²",
+            "codepoint": "U+00B2",
+            "name": "SUPERSCRIPT TWO"
+          },
+          "decoded_char": {
+            "char": "2",
+            "codepoint": "U+0032",
+            "name": "DIGIT TWO"
+          }
+        },
+        "original_length": 3233,
+        "decoded_length": 3233
+      },
+      {
+        "source": "held_out",
+        "index": 118545,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 666,
+          "original": "' were treated with different concentrations ( 0.24-9.5 µM ) of bromelain or cisplatin alone , as well as four different combinations of these two'",
+          "decoded": "' were treated with different concentrations ( 0.24-9.5 μM ) of bromelain or cisplatin alone , as well as four different combinations of these two'",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 2320,
+        "decoded_length": 2320
+      },
+      {
+        "source": "held_out",
+        "index": 90456,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 732,
+          "original": "'e effect was dose-dependent , with an EC ( 50 ) of 2.8 µM . Its onset was slow , with a lag period larger than 1 h and time to maximum of 24-48 h'",
+          "decoded": "'e effect was dose-dependent , with an EC ( 50 ) of 2.8 μM . Its onset was slow , with a lag period larger than 1 h and time to maximum of 24-48 h'",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 2008,
+        "decoded_length": 2008
+      },
+      {
+        "source": "held_out",
+        "index": 185965,
+        "category": "requires_manual_review",
+        "first_difference": {
+          "offset": 1533,
+          "original": "' cases versus MR analysis of CVD in the population ( p \\u200b > \\u200b 0.05 ) ; COVID-19 infection to CVD ( p \\u200b = \\u200b 0.033 , OR \\u200b = \\u200b 1.001 , 95 % CI : 1.00'",
+          "decoded": "' cases versus MR analysis of CVD in the population ( p > 0.05 ) ; COVID-19 infection to CVD ( p = 0.033 , OR = 1.001 , 95 % CI : 1.000-1.001 ) ; '",
+          "original_char": {
+            "char": "​",
+            "codepoint": "U+200B",
+            "name": "ZERO WIDTH SPACE"
+          },
+          "decoded_char": {
+            "char": ">",
+            "codepoint": "U+003E",
+            "name": "GREATER-THAN SIGN"
+          }
+        },
+        "original_length": 1841,
+        "decoded_length": 1829
+      },
+      {
+        "source": "held_out",
+        "index": 167265,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 99,
+          "original": "' cells injected into the liver under the guidance of B ‑ ultrasound in the treatment of HBV ‑ related decompensated liver cirrhosis . The 5-year '",
+          "decoded": "' cells injected into the liver under the guidance of B ‐ ultrasound in the treatment of HBV ‐ related decompensated liver cirrhosis . The 5-year '",
+          "original_char": {
+            "char": "‑",
+            "codepoint": "U+2011",
+            "name": "NON-BREAKING HYPHEN"
+          },
+          "decoded_char": {
+            "char": "‐",
+            "codepoint": "U+2010",
+            "name": "HYPHEN"
+          }
+        },
+        "original_length": 2142,
+        "decoded_length": 2142
+      },
+      {
+        "source": "held_out",
+        "index": 197458,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 540,
+          "original": "'nyl-β-D-glucoside ) ( C3MG ) were predominant . The IC ₅ ₀ values for α-glucosidase and pancreatic lipase inhibition of A. mongolicum flower phen'",
+          "decoded": "'nyl-β-D-glucoside ) ( C3MG ) were predominant . The IC 5 0 values for α-glucosidase and pancreatic lipase inhibition of A. mongolicum flower phen'",
+          "original_char": {
+            "char": "₅",
+            "codepoint": "U+2085",
+            "name": "SUBSCRIPT FIVE"
+          },
+          "decoded_char": {
+            "char": "5",
+            "codepoint": "U+0035",
+            "name": "DIGIT FIVE"
+          }
+        },
+        "original_length": 1997,
+        "decoded_length": 1997
+      },
+      {
+        "source": "held_out",
+        "index": 117604,
+        "category": "NFKC_plus_whitespace",
+        "first_difference": {
+          "offset": 205,
+          "original": "' ( CL ) probe for selective and sensitive detecting of ˙ OH has been developed . The radiative recombination of ˙ OH-injected holes and electrons'",
+          "decoded": "' ( CL ) probe for selective and sensitive detecting of ̇ OH has been developed . The radiative recombination of ̇ OH-injected holes and electrons'",
+          "original_char": {
+            "char": "˙",
+            "codepoint": "U+02D9",
+            "name": "DOT ABOVE"
+          },
+          "decoded_char": {
+            "char": "̇",
+            "codepoint": "U+0307",
+            "name": "COMBINING DOT ABOVE"
+          }
+        },
+        "original_length": 438,
+        "decoded_length": 438
+      },
+      {
+        "source": "held_out",
+        "index": 193556,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 1072,
+          "original": "' solubility-enhancing fusion partners with the iCapTag ™ self-removing affinity tag , where the entire purification process takes place in the pr'",
+          "decoded": "' solubility-enhancing fusion partners with the iCapTag TM self-removing affinity tag , where the entire purification process takes place in the p'",
+          "original_char": {
+            "char": "™",
+            "codepoint": "U+2122",
+            "name": "TRADE MARK SIGN"
+          },
+          "decoded_char": {
+            "char": "T",
+            "codepoint": "U+0054",
+            "name": "LATIN CAPITAL LETTER T"
+          }
+        },
+        "original_length": 1955,
+        "decoded_length": 1956
+      },
+      {
+        "source": "held_out",
+        "index": 95937,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 467,
+          "original": "'lection tool was Occupational Stress Inventory-Revised ™ ( OSI-R ™ ) . The most important job stress aspects in female nurses were range of roles'",
+          "decoded": "'lection tool was Occupational Stress Inventory-Revised TM ( OSI-R TM ) . The most important job stress aspects in female nurses were range of rol'",
+          "original_char": {
+            "char": "™",
+            "codepoint": "U+2122",
+            "name": "TRADE MARK SIGN"
+          },
+          "decoded_char": {
+            "char": "T",
+            "codepoint": "U+0054",
+            "name": "LATIN CAPITAL LETTER T"
+          }
+        },
+        "original_length": 1077,
+        "decoded_length": 1079
+      },
+      {
+        "source": "held_out",
+        "index": 126936,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 1097,
+          "original": "'n was done with a Locking Cuboid Plate ( DePuy Synthes ™ ) . Associated lesions in the foot were treated during the same procedure . The patients'",
+          "decoded": "'n was done with a Locking Cuboid Plate ( DePuy Synthes TM ) . Associated lesions in the foot were treated during the same procedure . The patient'",
+          "original_char": {
+            "char": "™",
+            "codepoint": "U+2122",
+            "name": "TRADE MARK SIGN"
+          },
+          "decoded_char": {
+            "char": "T",
+            "codepoint": "U+0054",
+            "name": "LATIN CAPITAL LETTER T"
+          }
+        },
+        "original_length": 2079,
+        "decoded_length": 2080
+      },
+      {
+        "source": "held_out",
+        "index": 103572,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 333,
+          "original": "'red etherisation in Australia , \" Belisario and Pugh , … were charged by the authorities with possession of an illicit still . \" This paper exami'",
+          "decoded": "'red etherisation in Australia , \" Belisario and Pugh , ... were charged by the authorities with possession of an illicit still . \" This paper exa'",
+          "original_char": {
+            "char": "…",
+            "codepoint": "U+2026",
+            "name": "HORIZONTAL ELLIPSIS"
+          },
+          "decoded_char": {
+            "char": ".",
+            "codepoint": "U+002E",
+            "name": "FULL STOP"
+          }
+        },
+        "original_length": 511,
+        "decoded_length": 513
+      },
+      {
+        "source": "held_out",
+        "index": 112949,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 1109,
+          "original": "' higher than that of low diagnostic level patients ( χ ² = 43.283 , P < 0.05 ) . For the non-bulbar onset patients whose diagnostic delay time wa'",
+          "decoded": "' higher than that of low diagnostic level patients ( χ 2 = 43.283 , P < 0.05 ) . For the non-bulbar onset patients whose diagnostic delay time wa'",
+          "original_char": {
+            "char": "²",
+            "codepoint": "U+00B2",
+            "name": "SUPERSCRIPT TWO"
+          },
+          "decoded_char": {
+            "char": "2",
+            "codepoint": "U+0032",
+            "name": "DIGIT TWO"
+          }
+        },
+        "original_length": 1518,
+        "decoded_length": 1518
+      },
+      {
+        "source": "held_out",
+        "index": 121493,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 176,
+          "original": "'n : A Systematic Review and Meta-Analysis . Objectives ： We conducted a systematic review and meta-analysis to compare the clinical outcomes of p'",
+          "decoded": "'n : A Systematic Review and Meta-Analysis . Objectives : We conducted a systematic review and meta-analysis to compare the clinical outcomes of p'",
+          "original_char": {
+            "char": "：",
+            "codepoint": "U+FF1A",
+            "name": "FULLWIDTH COLON"
+          },
+          "decoded_char": {
+            "char": ":",
+            "codepoint": "U+003A",
+            "name": "COLON"
+          }
+        },
+        "original_length": 1925,
+        "decoded_length": 1925
+      },
+      {
+        "source": "held_out",
+        "index": 170195,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 812,
+          "original": "'ter delivery . The Child Behavior Checklist for Ages 1 ½ -5 was used to assess emotional / behavioral problems , and its subscales were used to a'",
+          "decoded": "'ter delivery . The Child Behavior Checklist for Ages 1 1⁄2 -5 was used to assess emotional / behavioral problems , and its subscales were used to'",
+          "original_char": {
+            "char": "½",
+            "codepoint": "U+00BD",
+            "name": "VULGAR FRACTION ONE HALF"
+          },
+          "decoded_char": {
+            "char": "1",
+            "codepoint": "U+0031",
+            "name": "DIGIT ONE"
+          }
+        },
+        "original_length": 2022,
+        "decoded_length": 2024
+      },
+      {
+        "source": "held_out",
+        "index": 152510,
+        "category": "requires_manual_review",
+        "first_difference": {
+          "offset": 13,
+          "original": "'The combined \\ufeff laterally closed , coronally advanced tunnel for the treatment of mandibular multiple ad'",
+          "decoded": "'The combined laterally closed , coronally advanced tunnel for the treatment of mandibular multiple adja'",
+          "original_char": {
+            "char": "﻿",
+            "codepoint": "U+FEFF",
+            "name": "ZERO WIDTH NO-BREAK SPACE"
+          },
+          "decoded_char": {
+            "char": "l",
+            "codepoint": "U+006C",
+            "name": "LATIN SMALL LETTER L"
+          }
+        },
+        "original_length": 1914,
+        "decoded_length": 1908
+      },
+      {
+        "source": "held_out",
+        "index": 178466,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 1325,
+          "original": "'shold lasing and optical bistability ( 156 nW and 18.1 µW , respectively ) . This heterogeneous integration of an active III-V material with sili'",
+          "decoded": "'shold lasing and optical bistability ( 156 nW and 18.1 μW , respectively ) . This heterogeneous integration of an active III-V material with sili'",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 1550,
+        "decoded_length": 1550
+      },
+      {
+        "source": "held_out",
+        "index": 197883,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 651,
+          "original": "'assays revealed that both extracts were safe up to 100 µg / mL , although RH exhibited a slight reduction in viability ( ≈ 20 % ) at 63 µg / mL .'",
+          "decoded": "'assays revealed that both extracts were safe up to 100 μg / mL , although RH exhibited a slight reduction in viability ( ≈ 20 % ) at 63 μg / mL .'",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 1690,
+        "decoded_length": 1690
+      },
+      {
+        "source": "held_out",
+        "index": 97180,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 1306,
+          "original": "'imits of detection ( LODs ) were ranged from 0.04-0.11 µg kg ( -1 ) and the relative standard deviations ( RSDs ) of the extraction method were l'",
+          "decoded": "'imits of detection ( LODs ) were ranged from 0.04-0.11 μg kg ( -1 ) and the relative standard deviations ( RSDs ) of the extraction method were l'",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 1697,
+        "decoded_length": 1697
+      },
+      {
+        "source": "held_out",
+        "index": 195916,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 993,
+          "original": "'e AUC values were 0.682 ( apnea-hypopnea index [ AHI ] ³ 5 / h ) , 0.680 ( AHI ³ 15 / h ) , and 0.694 ( AHI v30 / h ) . For men , with a cutoff v'",
+          "decoded": "'e AUC values were 0.682 ( apnea-hypopnea index [ AHI ] 3 5 / h ) , 0.680 ( AHI 3 15 / h ) , and 0.694 ( AHI v30 / h ) . For men , with a cutoff v'",
+          "original_char": {
+            "char": "³",
+            "codepoint": "U+00B3",
+            "name": "SUPERSCRIPT THREE"
+          },
+          "decoded_char": {
+            "char": "3",
+            "codepoint": "U+0033",
+            "name": "DIGIT THREE"
+          }
+        },
+        "original_length": 1739,
+        "decoded_length": 1739
+      },
+      {
+        "source": "held_out",
+        "index": 168883,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 877,
+          "original": "'Later , they were submitted to a series of baths : 500 µl PBS with 5 % bovine foetal serum solution ( PBS + BFS ) for 1 min ; zona pellucida perm'",
+          "decoded": "'Later , they were submitted to a series of baths : 500 μl PBS with 5 % bovine foetal serum solution ( PBS + BFS ) for 1 min ; zona pellucida perm'",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 1566,
+        "decoded_length": 1566
+      },
+      {
+        "source": "held_out",
+        "index": 191777,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 375,
+          "original": "'h confirmed entry of Porphyromonas gingivalis . TaqMan ™ Mouse AD arrays were performed on orally infected ApoE- / - mice with confirmed P. gingi'",
+          "decoded": "'h confirmed entry of Porphyromonas gingivalis . TaqMan TM Mouse AD arrays were performed on orally infected ApoE- / - mice with confirmed P. ging'",
+          "original_char": {
+            "char": "™",
+            "codepoint": "U+2122",
+            "name": "TRADE MARK SIGN"
+          },
+          "decoded_char": {
+            "char": "T",
+            "codepoint": "U+0054",
+            "name": "LATIN CAPITAL LETTER T"
+          }
+        },
+        "original_length": 1739,
+        "decoded_length": 1740
+      },
+      {
+        "source": "held_out",
+        "index": 198155,
+        "category": "NFKC_plus_whitespace",
+        "first_difference": {
+          "offset": 862,
+          "original": "' at telecom wavelengths and an incidence angle of ± 30 ˚ . This method offers several inherent advantages over moth-eye-like approaches as it all'",
+          "decoded": "' at telecom wavelengths and an incidence angle of ± 30 ̊ . This method offers several inherent advantages over moth-eye-like approaches as it all'",
+          "original_char": {
+            "char": "˚",
+            "codepoint": "U+02DA",
+            "name": "RING ABOVE"
+          },
+          "decoded_char": {
+            "char": "̊",
+            "codepoint": "U+030A",
+            "name": "COMBINING RING ABOVE"
+          }
+        },
+        "original_length": 1219,
+        "decoded_length": 1219
+      },
+      {
+        "source": "held_out",
+        "index": 93085,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 1131,
+          "original": "' . Cells were treated with 0 , 5 , 10 , 20 , 40 and 80 µg / cm ( 2 ) of different silica powders for 4 and 24 h . The intracellular localisation '",
+          "decoded": "' . Cells were treated with 0 , 5 , 10 , 20 , 40 and 80 μg / cm ( 2 ) of different silica powders for 4 and 24 h . The intracellular localisation '",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 1997,
+        "decoded_length": 1997
+      },
+      {
+        "source": "held_out",
+        "index": 148087,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 485,
+          "original": "'ature adipocytes were treated with doses from 1 to 100 µm of lugol for 0.5 , 6 , and 24 h . The results showed that mature adipocytes exposed to '",
+          "decoded": "'ature adipocytes were treated with doses from 1 to 100 μm of lugol for 0.5 , 6 , and 24 h . The results showed that mature adipocytes exposed to '",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 1314,
+        "decoded_length": 1314
+      },
+      {
+        "source": "held_out",
+        "index": 90026,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 1138,
+          "original": "'del ( log ( e ) mean MPI = 0.0477 × GA - 0.002565 × GA ² + 0.000043 × GA ³ -1.22 , with GA measured in weeks ) was selected to fit our data . The'",
+          "decoded": "'del ( log ( e ) mean MPI = 0.0477 × GA - 0.002565 × GA 2 + 0.000043 × GA 3 -1.22 , with GA measured in weeks ) was selected to fit our data . The'",
+          "original_char": {
+            "char": "²",
+            "codepoint": "U+00B2",
+            "name": "SUPERSCRIPT TWO"
+          },
+          "decoded_char": {
+            "char": "2",
+            "codepoint": "U+0032",
+            "name": "DIGIT TWO"
+          }
+        },
+        "original_length": 1749,
+        "decoded_length": 1749
+      },
+      {
+        "source": "held_out",
+        "index": 106635,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 17,
+          "original": "'Engineering a Ca ⁺ ⁺ ⁺ -sensitive ( bio ) sensor from the pore-module of a potassium channel . Signals reco'",
+          "decoded": "'Engineering a Ca + + + -sensitive ( bio ) sensor from the pore-module of a potassium channel . Signals reco'",
+          "original_char": {
+            "char": "⁺",
+            "codepoint": "U+207A",
+            "name": "SUPERSCRIPT PLUS SIGN"
+          },
+          "decoded_char": {
+            "char": "+",
+            "codepoint": "U+002B",
+            "name": "PLUS SIGN"
+          }
+        },
+        "original_length": 633,
+        "decoded_length": 633
+      },
+      {
+        "source": "held_out",
+        "index": 162601,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 1019,
+          "original": "'y disease ( EMD ) , high-risk genetics , and ISS stage Ⅲ were 5 , 15 and 8 , and the effective number was 3 , 11 and 6 , respectively . The treat'",
+          "decoded": "'y disease ( EMD ) , high-risk genetics , and ISS stage III were 5 , 15 and 8 , and the effective number was 3 , 11 and 6 , respectively . The tre'",
+          "original_char": {
+            "char": "Ⅲ",
+            "codepoint": "U+2162",
+            "name": "ROMAN NUMERAL THREE"
+          },
+          "decoded_char": {
+            "char": "I",
+            "codepoint": "U+0049",
+            "name": "LATIN CAPITAL LETTER I"
+          }
+        },
+        "original_length": 2011,
+        "decoded_length": 2015
+      },
+      {
+        "source": "held_out",
+        "index": 135948,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 56,
+          "original": "'xperimental Chemistry and Structural Stability of AlNb ₃ Enabled by Antisite Defects Formation . First-principles evolutionary algorithms are emp'",
+          "decoded": "'xperimental Chemistry and Structural Stability of AlNb 3 Enabled by Antisite Defects Formation . First-principles evolutionary algorithms are emp'",
+          "original_char": {
+            "char": "₃",
+            "codepoint": "U+2083",
+            "name": "SUBSCRIPT THREE"
+          },
+          "decoded_char": {
+            "char": "3",
+            "codepoint": "U+0033",
+            "name": "DIGIT THREE"
+          }
+        },
+        "original_length": 1033,
+        "decoded_length": 1033
+      },
+      {
+        "source": "held_out",
+        "index": 113426,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 104,
+          "original": "'e case of metalorganic chemical vapor deposition of In ₂ O ₃ from In ( tmhd ) ₃ as a solid precursor . A solid delivery system consisting of a so'",
+          "decoded": "'e case of metalorganic chemical vapor deposition of In 2 O 3 from In ( tmhd ) 3 as a solid precursor . A solid delivery system consisting of a so'",
+          "original_char": {
+            "char": "₂",
+            "codepoint": "U+2082",
+            "name": "SUBSCRIPT TWO"
+          },
+          "decoded_char": {
+            "char": "2",
+            "codepoint": "U+0032",
+            "name": "DIGIT TWO"
+          }
+        },
+        "original_length": 1412,
+        "decoded_length": 1412
+      },
+      {
+        "source": "held_out",
+        "index": 141510,
+        "category": "requires_manual_review",
+        "first_difference": {
+          "offset": 1420,
+          "original": "'ement model were compared as follows : model E ( 0.070 \\u200b mm ) , model D ( 0.071 \\u200b mm ) , model A ( 0.080 \\u200b mm ) , model C ( 0.096 \\u200b mm ) , and mo'",
+          "decoded": "'ement model were compared as follows : model E ( 0.070 mm ) , model D ( 0.071 mm ) , model A ( 0.080 mm ) , model C ( 0.096 mm ) , and model B ( '",
+          "original_char": {
+            "char": "​",
+            "codepoint": "U+200B",
+            "name": "ZERO WIDTH SPACE"
+          },
+          "decoded_char": {
+            "char": "m",
+            "codepoint": "U+006D",
+            "name": "LATIN SMALL LETTER M"
+          }
+        },
+        "original_length": 2724,
+        "decoded_length": 2694
+      },
+      {
+        "source": "held_out",
+        "index": 87001,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 530,
+          "original": "'ltek Z350 composite . After light curing ( 600 mW / cm ² ) , the teeth were stored in distilled water at 37 ºC for 24 h and were sectioned in the'",
+          "decoded": "'ltek Z350 composite . After light curing ( 600 mW / cm 2 ) , the teeth were stored in distilled water at 37 oC for 24 h and were sectioned in the'",
+          "original_char": {
+            "char": "²",
+            "codepoint": "U+00B2",
+            "name": "SUPERSCRIPT TWO"
+          },
+          "decoded_char": {
+            "char": "2",
+            "codepoint": "U+0032",
+            "name": "DIGIT TWO"
+          }
+        },
+        "original_length": 1470,
+        "decoded_length": 1470
+      },
+      {
+        "source": "held_out",
+        "index": 148289,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 783,
+          "original": "' / immune cells expressed PD-L1 when using the VENTANA ™ PD-L1 ( SP263 ) assay . The primary endpoint was objective response rate by independent '",
+          "decoded": "' / immune cells expressed PD-L1 when using the VENTANA TM PD-L1 ( SP263 ) assay . The primary endpoint was objective response rate by independent'",
+          "original_char": {
+            "char": "™",
+            "codepoint": "U+2122",
+            "name": "TRADE MARK SIGN"
+          },
+          "decoded_char": {
+            "char": "T",
+            "codepoint": "U+0054",
+            "name": "LATIN CAPITAL LETTER T"
+          }
+        },
+        "original_length": 2038,
+        "decoded_length": 2039
+      },
+      {
+        "source": "held_out",
+        "index": 104476,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 533,
+          "original": "'sed gratings with groove widths ranging from 0.5 to 50 µm , grating pitch twice the groove width , and groove depth of 1.3 µm . These specific ma'",
+          "decoded": "'sed gratings with groove widths ranging from 0.5 to 50 μm , grating pitch twice the groove width , and groove depth of 1.3 μm . These specific ma'",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 1473,
+        "decoded_length": 1473
+      },
+      {
+        "source": "held_out",
+        "index": 86811,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 383,
+          "original": "'r pH recovery rate ( pHirr ) via NHE1 ( basolateral Na ⁺ / H ⁺ exchanger isoform ) , after the acid load induced by NH ₄ Cl , and on the cytosoli'",
+          "decoded": "'r pH recovery rate ( pHirr ) via NHE1 ( basolateral Na + / H + exchanger isoform ) , after the acid load induced by NH 4 Cl , and on the cytosoli'",
+          "original_char": {
+            "char": "⁺",
+            "codepoint": "U+207A",
+            "name": "SUPERSCRIPT PLUS SIGN"
+          },
+          "decoded_char": {
+            "char": "+",
+            "codepoint": "U+002B",
+            "name": "PLUS SIGN"
+          }
+        },
+        "original_length": 1975,
+        "decoded_length": 1975
+      },
+      {
+        "source": "held_out",
+        "index": 127026,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 905,
+          "original": "'ysis ( CoMSIA ) models . The CoMFA model predicted a q ² value of 0.613 and an r ² value of 0.997 . The best CoMSIA model predicted a q ² value o'",
+          "decoded": "'ysis ( CoMSIA ) models . The CoMFA model predicted a q 2 value of 0.613 and an r 2 value of 0.997 . The best CoMSIA model predicted a q 2 value o'",
+          "original_char": {
+            "char": "²",
+            "codepoint": "U+00B2",
+            "name": "SUPERSCRIPT TWO"
+          },
+          "decoded_char": {
+            "char": "2",
+            "codepoint": "U+0032",
+            "name": "DIGIT TWO"
+          }
+        },
+        "original_length": 1255,
+        "decoded_length": 1255
+      },
+      {
+        "source": "held_out",
+        "index": 117278,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 858,
+          "original": "'s of quantified MCYSTs congeners were ( 489.25 , 50.95 µg toxin / g DW ) , ( 98.92 , 9.11 µg toxin / g DW ) , ( 140.25 , 12.07 µg toxin / g DW ) '",
+          "decoded": "'s of quantified MCYSTs congeners were ( 489.25 , 50.95 μg toxin / g DW ) , ( 98.92 , 9.11 μg toxin / g DW ) , ( 140.25 , 12.07 μg toxin / g DW ) '",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 1252,
+        "decoded_length": 1252
+      },
+      {
+        "source": "held_out",
+        "index": 101420,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 25,
+          "original": "'Alternative chelator for ⁸ ⁹ Zr radiopharmaceuticals : radiolabeling and evaluation of 3,4,3- ( LI-1,2-HOPO ) . Zir'",
+          "decoded": "'Alternative chelator for 8 9 Zr radiopharmaceuticals : radiolabeling and evaluation of 3,4,3- ( LI-1,2-HOPO ) . Zir'",
+          "original_char": {
+            "char": "⁸",
+            "codepoint": "U+2078",
+            "name": "SUPERSCRIPT EIGHT"
+          },
+          "decoded_char": {
+            "char": "8",
+            "codepoint": "U+0038",
+            "name": "DIGIT EIGHT"
+          }
+        },
+        "original_length": 1225,
+        "decoded_length": 1225
+      },
+      {
+        "source": "held_out",
+        "index": 189172,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 387,
+          "original": "' . These RVVs are administered in either two ( Rotarix ™ ; 2D-RV ) or three ( RotaTeq ® ; 3D-RV ) doses . We aimed to assess the global coverage '",
+          "decoded": "' . These RVVs are administered in either two ( Rotarix TM ; 2D-RV ) or three ( RotaTeq ® ; 3D-RV ) doses . We aimed to assess the global coverage'",
+          "original_char": {
+            "char": "™",
+            "codepoint": "U+2122",
+            "name": "TRADE MARK SIGN"
+          },
+          "decoded_char": {
+            "char": "T",
+            "codepoint": "U+0054",
+            "name": "LATIN CAPITAL LETTER T"
+          }
+        },
+        "original_length": 1107,
+        "decoded_length": 1108
+      },
+      {
+        "source": "held_out",
+        "index": 154634,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 765,
+          "original": "'tigated . Showing IC50 values ranging from 16.4 ± 0.36 µM to 297.0 ± 1.2 µM confirmed their excellent potency to inhibit α-glucosidase which enco'",
+          "decoded": "'tigated . Showing IC50 values ranging from 16.4 ± 0.36 μM to 297.0 ± 1.2 μM confirmed their excellent potency to inhibit α-glucosidase which enco'",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 1503,
+        "decoded_length": 1503
+      },
+      {
+        "source": "held_out",
+        "index": 141932,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 944,
+          "original": "'ility of the porous media formed by the fringe layer ( ϕ ) and the width ratio of the anteroposterior canal within the mouth along the tongue ( A'",
+          "decoded": "'ility of the porous media formed by the fringe layer ( φ ) and the width ratio of the anteroposterior canal within the mouth along the tongue ( A'",
+          "original_char": {
+            "char": "ϕ",
+            "codepoint": "U+03D5",
+            "name": "GREEK PHI SYMBOL"
+          },
+          "decoded_char": {
+            "char": "φ",
+            "codepoint": "U+03C6",
+            "name": "GREEK SMALL LETTER PHI"
+          }
+        },
+        "original_length": 1749,
+        "decoded_length": 1749
+      },
+      {
+        "source": "held_out",
+        "index": 200611,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 1491,
+          "original": "'tween CLE and PET / CT in diagnosing early CRC ( stage Ⅰ CRC and advanced adenoma ) was 100 % . The level of agreement of CLE images with histopa'",
+          "decoded": "'tween CLE and PET / CT in diagnosing early CRC ( stage I CRC and advanced adenoma ) was 100 % . The level of agreement of CLE images with histopa'",
+          "original_char": {
+            "char": "Ⅰ",
+            "codepoint": "U+2160",
+            "name": "ROMAN NUMERAL ONE"
+          },
+          "decoded_char": {
+            "char": "I",
+            "codepoint": "U+0049",
+            "name": "LATIN CAPITAL LETTER I"
+          }
+        },
+        "original_length": 2208,
+        "decoded_length": 2208
+      },
+      {
+        "source": "held_out",
+        "index": 163427,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 1193,
+          "original": "'a size of 342 nm , a charge of + 4.39 and released 100 µg / mL of the drug after four days . The antimicrobial activity of TOB-CS NPs was lower t'",
+          "decoded": "'a size of 342 nm , a charge of + 4.39 and released 100 μg / mL of the drug after four days . The antimicrobial activity of TOB-CS NPs was lower t'",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 1535,
+        "decoded_length": 1535
+      },
+      {
+        "source": "held_out",
+        "index": 158050,
+        "category": "NFKC_plus_whitespace",
+        "first_difference": {
+          "offset": 294,
+          "original": "'rom the Atlantic Rainforest ( ARF ) , one of the world ´ s leading biodiversity hotspot , which may represent a risk for environmental and human '",
+          "decoded": "'rom the Atlantic Rainforest ( ARF ) , one of the world ́ s leading biodiversity hotspot , which may represent a risk for environmental and human '",
+          "original_char": {
+            "char": "´",
+            "codepoint": "U+00B4",
+            "name": "ACUTE ACCENT"
+          },
+          "decoded_char": {
+            "char": "́",
+            "codepoint": "U+0301",
+            "name": "COMBINING ACUTE ACCENT"
+          }
+        },
+        "original_length": 2181,
+        "decoded_length": 2181
+      },
+      {
+        "source": "held_out",
+        "index": 189091,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 831,
+          "original": "'formed . Recipients were treated with alemtuzumab ( 10 µg , IP ) on days -2 , -1 , 2 , and 4 and anti-CD25mAb ( PC61 , 100 µg , IP ) on day 7 to '",
+          "decoded": "'formed . Recipients were treated with alemtuzumab ( 10 μg , IP ) on days -2 , -1 , 2 , and 4 and anti-CD25mAb ( PC61 , 100 μg , IP ) on day 7 to '",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 1946,
+        "decoded_length": 1946
+      }
+    ],
+    "P2_v2": [
+      {
+        "source": "held_out",
+        "index": 99857,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 301,
+          "original": "' ovarian syndrome ( PCOS ) ( 41 lean , BMI < 25 kg / m ² and 40 overweight or obese , BMI > 25 kg / m ² ) and 61 healthy subjects ( 31 lean , BMI'",
+          "decoded": "' ovarian syndrome ( PCOS ) ( 41 lean , BMI < 25 kg / m 2 and 40 overweight or obese , BMI > 25 kg / m 2 ) and 61 healthy subjects ( 31 lean , BMI'",
+          "original_char": {
+            "char": "²",
+            "codepoint": "U+00B2",
+            "name": "SUPERSCRIPT TWO"
+          },
+          "decoded_char": {
+            "char": "2",
+            "codepoint": "U+0032",
+            "name": "DIGIT TWO"
+          }
+        },
+        "original_length": 1419,
+        "decoded_length": 1419
+      },
+      {
+        "source": "held_out",
+        "index": 118589,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 643,
+          "original": "' Stroke Scale ( NIHSS ) score at admission and the modiﬁed Rankin Scale ( mRS ) score at discharge , as well as procedural data including the Thr'",
+          "decoded": "' Stroke Scale ( NIHSS ) score at admission and the modified Rankin Scale ( mRS ) score at discharge , as well as procedural data including the Th'",
+          "original_char": {
+            "char": "ﬁ",
+            "codepoint": "U+FB01",
+            "name": "LATIN SMALL LIGATURE FI"
+          },
+          "decoded_char": {
+            "char": "f",
+            "codepoint": "U+0066",
+            "name": "LATIN SMALL LETTER F"
+          }
+        },
+        "original_length": 2111,
+        "decoded_length": 2112
+      },
+      {
+        "source": "held_out",
+        "index": 114114,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 1010,
+          "original": "'y embedding CTGF- or TGFβ3-encapsulated microspheres ( µS ) to reconstruct the regionally variant fibrocartilaginous matrix in the native TMJ dis'",
+          "decoded": "'y embedding CTGF- or TGFβ3-encapsulated microspheres ( μS ) to reconstruct the regionally variant fibrocartilaginous matrix in the native TMJ dis'",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 2415,
+        "decoded_length": 2415
+      },
+      {
+        "source": "held_out",
+        "index": 167996,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 690,
+          "original": "'ortex of individual bovine ovaries was sliced into 500 µm cubes using a tissue chopper and homogenized for 6 min at 9,000-11,000 rpm using a 10 m'",
+          "decoded": "'ortex of individual bovine ovaries was sliced into 500 μm cubes using a tissue chopper and homogenized for 6 min at 9,000-11,000 rpm using a 10 m'",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 1624,
+        "decoded_length": 1624
+      },
+      {
+        "source": "held_out",
+        "index": 180899,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 1504,
+          "original": "'D ) of 0.203 nM and a higher sensitivity value of 10.0 µA mL ng-1 cm-2 . The energetic particle irradiation at a modest fluence can offer benefic'",
+          "decoded": "'D ) of 0.203 nM and a higher sensitivity value of 10.0 μA mL ng-1 cm-2 . The energetic particle irradiation at a modest fluence can offer benefic'",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 1709,
+        "decoded_length": 1709
+      },
+      {
+        "source": "held_out",
+        "index": 193796,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 1524,
+          "original": "'BLLs was higher , particularly in the range of 3.5-5.0 µg / dL . Leveraging statewide HIE data , we found that significant deficiencies in BLL sc'",
+          "decoded": "'BLLs was higher , particularly in the range of 3.5-5.0 μg / dL . Leveraging statewide HIE data , we found that significant deficiencies in BLL sc'",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 1826,
+        "decoded_length": 1826
+      },
+      {
+        "source": "held_out",
+        "index": 103069,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 509,
+          "original": "'arios are constructed to simulate energy demand and CO ₂ emission trends in China up to 2050 by using the Long-range Energy Alternatives Planning'",
+          "decoded": "'arios are constructed to simulate energy demand and CO 2 emission trends in China up to 2050 by using the Long-range Energy Alternatives Planning'",
+          "original_char": {
+            "char": "₂",
+            "codepoint": "U+2082",
+            "name": "SUBSCRIPT TWO"
+          },
+          "decoded_char": {
+            "char": "2",
+            "codepoint": "U+0032",
+            "name": "DIGIT TWO"
+          }
+        },
+        "original_length": 1720,
+        "decoded_length": 1720
+      },
+      {
+        "source": "held_out",
+        "index": 140368,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 88,
+          "original": "' accumulation in a geochemical matrix determined using µ-XRF , µ-XANES and spatial statistics . Soils regulate the environmental impacts of trace'",
+          "decoded": "' accumulation in a geochemical matrix determined using μ-XRF , μ-XANES and spatial statistics . Soils regulate the environmental impacts of trace'",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 2036,
+        "decoded_length": 2036
+      },
+      {
+        "source": "held_out",
+        "index": 94894,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 567,
+          "original": "'ion of peptides that mediate positive selection of CD8 ⁺ T cells . Similar to major histocompatibility complex molecules and T / B-cell receptors'",
+          "decoded": "'ion of peptides that mediate positive selection of CD8 + T cells . Similar to major histocompatibility complex molecules and T / B-cell receptors'",
+          "original_char": {
+            "char": "⁺",
+            "codepoint": "U+207A",
+            "name": "SUPERSCRIPT PLUS SIGN"
+          },
+          "decoded_char": {
+            "char": "+",
+            "codepoint": "U+002B",
+            "name": "PLUS SIGN"
+          }
+        },
+        "original_length": 1029,
+        "decoded_length": 1029
+      },
+      {
+        "source": "held_out",
+        "index": 96860,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 575,
+          "original": "'nces of interest in addition to a 15 amino acid AviTag ™ , were cloned into a vector expressing an N-terminal maltose binding protein . The const'",
+          "decoded": "'nces of interest in addition to a 15 amino acid AviTag TM , were cloned into a vector expressing an N-terminal maltose binding protein . The cons'",
+          "original_char": {
+            "char": "™",
+            "codepoint": "U+2122",
+            "name": "TRADE MARK SIGN"
+          },
+          "decoded_char": {
+            "char": "T",
+            "codepoint": "U+0054",
+            "name": "LATIN CAPITAL LETTER T"
+          }
+        },
+        "original_length": 1682,
+        "decoded_length": 1683
+      },
+      {
+        "source": "held_out",
+        "index": 160065,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 357,
+          "original": "\" ) ( L2-κ-N2O ) ] ( 2 ) [ where trpy = 2,2 ' : 6 ' , 2 ″ -terpyridine , HL1 = 2- ( 2-pyridyl ) benzimidazole , H2L2 = 2- ( pyridin-2-yl ) -1H-ben\"",
+          "decoded": "\" ) ( L2-κ-N2O ) ] ( 2 ) [ where trpy = 2,2 ' : 6 ' , 2 ′′ -terpyridine , HL1 = 2- ( 2-pyridyl ) benzimidazole , H2L2 = 2- ( pyridin-2-yl ) -1H-be\"",
+          "original_char": {
+            "char": "″",
+            "codepoint": "U+2033",
+            "name": "DOUBLE PRIME"
+          },
+          "decoded_char": {
+            "char": "′",
+            "codepoint": "U+2032",
+            "name": "PRIME"
+          }
+        },
+        "original_length": 2067,
+        "decoded_length": 2068
+      },
+      {
+        "source": "held_out",
+        "index": 174034,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 704,
+          "original": "'othesize that the use of the comprehensive iTransplant ™ platform increases the number of eyes procured and transplanted . The platform is a mode'",
+          "decoded": "'othesize that the use of the comprehensive iTransplant TM platform increases the number of eyes procured and transplanted . The platform is a mod'",
+          "original_char": {
+            "char": "™",
+            "codepoint": "U+2122",
+            "name": "TRADE MARK SIGN"
+          },
+          "decoded_char": {
+            "char": "T",
+            "codepoint": "U+0054",
+            "name": "LATIN CAPITAL LETTER T"
+          }
+        },
+        "original_length": 2288,
+        "decoded_length": 2292
+      },
+      {
+        "source": "held_out",
+        "index": 127454,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 362,
+          "original": "'lth Organization states that KMC \" should be initiated … as soon as newborns are clinically stable \" [ 12 ] . However , the majority of deaths oc'",
+          "decoded": "'lth Organization states that KMC \" should be initiated ... as soon as newborns are clinically stable \" [ 12 ] . However , the majority of deaths '",
+          "original_char": {
+            "char": "…",
+            "codepoint": "U+2026",
+            "name": "HORIZONTAL ELLIPSIS"
+          },
+          "decoded_char": {
+            "char": ".",
+            "codepoint": "U+002E",
+            "name": "FULL STOP"
+          }
+        },
+        "original_length": 2598,
+        "decoded_length": 2600
+      },
+      {
+        "source": "held_out",
+        "index": 140491,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 791,
+          "original": "'evels in patient and control groups were 60.4 and 78.7 µg / dL respectively . Mean erythrocyte GSH-Px levels in patient and control groups were 7'",
+          "decoded": "'evels in patient and control groups were 60.4 and 78.7 μg / dL respectively . Mean erythrocyte GSH-Px levels in patient and control groups were 7'",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 1351,
+        "decoded_length": 1351
+      },
+      {
+        "source": "held_out",
+        "index": 108246,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 31,
+          "original": "'Causal relationship between CO ₂ emissions , real GDP , energy consumption , financial development , trade openness , and'",
+          "decoded": "'Causal relationship between CO 2 emissions , real GDP , energy consumption , financial development , trade openness , and'",
+          "original_char": {
+            "char": "₂",
+            "codepoint": "U+2082",
+            "name": "SUBSCRIPT TWO"
+          },
+          "decoded_char": {
+            "char": "2",
+            "codepoint": "U+0032",
+            "name": "DIGIT TWO"
+          }
+        },
+        "original_length": 1149,
+        "decoded_length": 1149
+      },
+      {
+        "source": "held_out",
+        "index": 186898,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 442,
+          "original": "'( Brassica rapa L. ) to withstand low temperatures ( 4 ℃ ) , we used a strong cold-resistant variety Longyou 7 ( L7 ) and a weak cold-resistant v'",
+          "decoded": "'( Brassica rapa L. ) to withstand low temperatures ( 4 °C ) , we used a strong cold-resistant variety Longyou 7 ( L7 ) and a weak cold-resistant '",
+          "original_char": {
+            "char": "℃",
+            "codepoint": "U+2103",
+            "name": "DEGREE CELSIUS"
+          },
+          "decoded_char": {
+            "char": "°",
+            "codepoint": "U+00B0",
+            "name": "DEGREE SIGN"
+          }
+        },
+        "original_length": 2190,
+        "decoded_length": 2193
+      },
+      {
+        "source": "held_out",
+        "index": 116541,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 637,
+          "original": "\"raded when the. concentration of nZVI / Cu was 2 g · L ⁻ ' and the concentration of Cr ( VI ) in contaminated soil was 88 mg · kg ⁻ ¹ . nZVI / Cu\"",
+          "decoded": "\"raded when the. concentration of nZVI / Cu was 2 g · L − ' and the concentration of Cr ( VI ) in contaminated soil was 88 mg · kg − 1 . nZVI / Cu\"",
+          "original_char": {
+            "char": "⁻",
+            "codepoint": "U+207B",
+            "name": "SUPERSCRIPT MINUS"
+          },
+          "decoded_char": {
+            "char": "−",
+            "codepoint": "U+2212",
+            "name": "MINUS SIGN"
+          }
+        },
+        "original_length": 1312,
+        "decoded_length": 1312
+      },
+      {
+        "source": "held_out",
+        "index": 130671,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 46,
+          "original": "'COGNITIVE AND SOCIOEMOTIONAL FUNCTIONING AT 4 ½ YEARS IN CHILDREN BORN TO MOTHERS WHO HAVE RECEIVED TREATMENT FOR SUBSTANCE-ABUSE PROBLE'",
+          "decoded": "'COGNITIVE AND SOCIOEMOTIONAL FUNCTIONING AT 4 1⁄2 YEARS IN CHILDREN BORN TO MOTHERS WHO HAVE RECEIVED TREATMENT FOR SUBSTANCE-ABUSE PROB'",
+          "original_char": {
+            "char": "½",
+            "codepoint": "U+00BD",
+            "name": "VULGAR FRACTION ONE HALF"
+          },
+          "decoded_char": {
+            "char": "1",
+            "codepoint": "U+0031",
+            "name": "DIGIT ONE"
+          }
+        },
+        "original_length": 1575,
+        "decoded_length": 1583
+      },
+      {
+        "source": "held_out",
+        "index": 178376,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 909,
+          "original": "'d larger masses of adsorbed protein ( up to 0.4 ± 0.06 µg · cm-2 BSA , 0.42 ± 0.09 µg · cm-2 IgG , 0.72 ± 0.04 µg · cm-2 FN ) . A higher content '",
+          "decoded": "'d larger masses of adsorbed protein ( up to 0.4 ± 0.06 μg · cm-2 BSA , 0.42 ± 0.09 μg · cm-2 IgG , 0.72 ± 0.04 μg · cm-2 FN ) . A higher content '",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 1596,
+        "decoded_length": 1596
+      },
+      {
+        "source": "held_out",
+        "index": 140951,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 1253,
+          "original": "'n ceria nanocubes exhibited higher specific activity ( µmol CO2 · m-2 · s-1 ) compared to samples of rod-like shape , disclosing the significant '",
+          "decoded": "'n ceria nanocubes exhibited higher specific activity ( μmol CO2 · m-2 · s-1 ) compared to samples of rod-like shape , disclosing the significant '",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 1617,
+        "decoded_length": 1617
+      },
+      {
+        "source": "held_out",
+        "index": 167775,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 445,
+          "original": "'o underwent primary CR-TKA with a standardized PTS of 5º regardless of the native PTS . Patients were classified postoperatively in two ways . Fi'",
+          "decoded": "'o underwent primary CR-TKA with a standardized PTS of 5o regardless of the native PTS . Patients were classified postoperatively in two ways . Fi'",
+          "original_char": {
+            "char": "º",
+            "codepoint": "U+00BA",
+            "name": "MASCULINE ORDINAL INDICATOR"
+          },
+          "decoded_char": {
+            "char": "o",
+            "codepoint": "U+006F",
+            "name": "LATIN SMALL LETTER O"
+          }
+        },
+        "original_length": 1711,
+        "decoded_length": 1711
+      },
+      {
+        "source": "held_out",
+        "index": 105282,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 298,
+          "original": "'tiotropium administered via Respimat ( ® ) Soft Mist ( ™ ) Inhaler , may induce cardiac arrhythmias in a vulnerable subpopulation with cardiovasc'",
+          "decoded": "'tiotropium administered via Respimat ( ® ) Soft Mist ( TM ) Inhaler , may induce cardiac arrhythmias in a vulnerable subpopulation with cardiovas'",
+          "original_char": {
+            "char": "™",
+            "codepoint": "U+2122",
+            "name": "TRADE MARK SIGN"
+          },
+          "decoded_char": {
+            "char": "T",
+            "codepoint": "U+0054",
+            "name": "LATIN CAPITAL LETTER T"
+          }
+        },
+        "original_length": 1944,
+        "decoded_length": 1945
+      },
+      {
+        "source": "held_out",
+        "index": 186567,
+        "category": "requires_manual_review",
+        "first_difference": {
+          "offset": 1437,
+          "original": "'ere males . The median length of hospital stay was 2.1 \\u200b ± \\u200b 2.3 days . Each year in Italy , this surgery costs an average of 2,133,401 € ± 342,1'",
+          "decoded": "'ere males . The median length of hospital stay was 2.1 ± 2.3 days . Each year in Italy , this surgery costs an average of 2,133,401 € ± 342,143 €'",
+          "original_char": {
+            "char": "​",
+            "codepoint": "U+200B",
+            "name": "ZERO WIDTH SPACE"
+          },
+          "decoded_char": {
+            "char": "±",
+            "codepoint": "U+00B1",
+            "name": "PLUS-MINUS SIGN"
+          }
+        },
+        "original_length": 2252,
+        "decoded_length": 2240
+      },
+      {
+        "source": "held_out",
+        "index": 120227,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 1467,
+          "original": "' administration of drug ( 64.86 ± 3.00 vs 58.76 ± 1.67 µmol / L ) and was with statistical difference ( P < 0.05 ) , but did not show significant'",
+          "decoded": "' administration of drug ( 64.86 ± 3.00 vs 58.76 ± 1.67 μmol / L ) and was with statistical difference ( P < 0.05 ) , but did not show significant'",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 1839,
+        "decoded_length": 1839
+      },
+      {
+        "source": "held_out",
+        "index": 162923,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 864,
+          "original": "'centration is 100 mg L-1 ) . Under the condition of 25 ℃ and pH = 4 , the maximum adsorption capacity of h-MnPO4-200 for uranium was 751.88 mg g-'",
+          "decoded": "'centration is 100 mg L-1 ) . Under the condition of 25 °C and pH = 4 , the maximum adsorption capacity of h-MnPO4-200 for uranium was 751.88 mg g'",
+          "original_char": {
+            "char": "℃",
+            "codepoint": "U+2103",
+            "name": "DEGREE CELSIUS"
+          },
+          "decoded_char": {
+            "char": "°",
+            "codepoint": "U+00B0",
+            "name": "DEGREE SIGN"
+          }
+        },
+        "original_length": 1464,
+        "decoded_length": 1465
+      },
+      {
+        "source": "held_out",
+        "index": 172239,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 169,
+          "original": "'gate the compliance of patients with allergic rhinitis （ AR ） receiving sublingual immunotherapy and its influencing factors . The clinical data '",
+          "decoded": "'gate the compliance of patients with allergic rhinitis ( AR ) receiving sublingual immunotherapy and its influencing factors . The clinical data '",
+          "original_char": {
+            "char": "（",
+            "codepoint": "U+FF08",
+            "name": "FULLWIDTH LEFT PARENTHESIS"
+          },
+          "decoded_char": {
+            "char": "(",
+            "codepoint": "U+0028",
+            "name": "LEFT PARENTHESIS"
+          }
+        },
+        "original_length": 2167,
+        "decoded_length": 2167
+      },
+      {
+        "source": "held_out",
+        "index": 152890,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 1241,
+          "original": "'ants . Murashige and Skoog ( MS ) supplemented with 10 µM of zeatin was the suitable medium for shoot multiplication , which resulted in the high'",
+          "decoded": "'ants . Murashige and Skoog ( MS ) supplemented with 10 μM of zeatin was the suitable medium for shoot multiplication , which resulted in the high'",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 2003,
+        "decoded_length": 2003
+      },
+      {
+        "source": "held_out",
+        "index": 83273,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 827,
+          "original": "'othelial electrical resistance ( TEER ) about 230 Ω cm ² and low permeability of propidium iodide ( PI ) about 4 × 10 ⁻ ⁶ cm / s . The order in T'",
+          "decoded": "'othelial electrical resistance ( TEER ) about 230 Ω cm 2 and low permeability of propidium iodide ( PI ) about 4 × 10 − 6 cm / s . The order in T'",
+          "original_char": {
+            "char": "²",
+            "codepoint": "U+00B2",
+            "name": "SUPERSCRIPT TWO"
+          },
+          "decoded_char": {
+            "char": "2",
+            "codepoint": "U+0032",
+            "name": "DIGIT TWO"
+          }
+        },
+        "original_length": 1284,
+        "decoded_length": 1284
+      },
+      {
+        "source": "held_out",
+        "index": 121630,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 57,
+          "original": "\"teroleptic silver ( I ) complexes with 2,2 ' : 6 ' , 2 ″ -terpyridines and naproxen : DNA interaction , EGFR / VEGFR2 kinase , growth inhibition \"",
+          "decoded": "\"teroleptic silver ( I ) complexes with 2,2 ' : 6 ' , 2 ′′ -terpyridines and naproxen : DNA interaction , EGFR / VEGFR2 kinase , growth inhibition\"",
+          "original_char": {
+            "char": "″",
+            "codepoint": "U+2033",
+            "name": "DOUBLE PRIME"
+          },
+          "decoded_char": {
+            "char": "′",
+            "codepoint": "U+2032",
+            "name": "PRIME"
+          }
+        },
+        "original_length": 1811,
+        "decoded_length": 1813
+      },
+      {
+        "source": "held_out",
+        "index": 94802,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 55,
+          "original": "'A modified technique for implantation of the HeartWare ™ left ventricular assist device when using bivalirudin anticoagulation in patients with a'",
+          "decoded": "'A modified technique for implantation of the HeartWare TM left ventricular assist device when using bivalirudin anticoagulation in patients with '",
+          "original_char": {
+            "char": "™",
+            "codepoint": "U+2122",
+            "name": "TRADE MARK SIGN"
+          },
+          "decoded_char": {
+            "char": "T",
+            "codepoint": "U+0054",
+            "name": "LATIN CAPITAL LETTER T"
+          }
+        },
+        "original_length": 940,
+        "decoded_length": 942
+      },
+      {
+        "source": "held_out",
+        "index": 141692,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 463,
+          "original": "'inal article has been corrected . We apologize for the … .'",
+          "decoded": "'inal article has been corrected . We apologize for the ... .'",
+          "original_char": {
+            "char": "…",
+            "codepoint": "U+2026",
+            "name": "HORIZONTAL ELLIPSIS"
+          },
+          "decoded_char": {
+            "char": ".",
+            "codepoint": "U+002E",
+            "name": "FULL STOP"
+          }
+        },
+        "original_length": 466,
+        "decoded_length": 468
+      },
+      {
+        "source": "held_out",
+        "index": 157635,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 1289,
+          "original": "'oxic dinoflagellate and accumulated an average of 51.6 µg STXeq 100 g-1 after one week of exposure . After seven weeks of depuration , about half'",
+          "decoded": "'oxic dinoflagellate and accumulated an average of 51.6 μg STXeq 100 g-1 after one week of exposure . After seven weeks of depuration , about half'",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 2550,
+        "decoded_length": 2550
+      },
+      {
+        "source": "held_out",
+        "index": 97373,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 531,
+          "original": "'ed . The least amount of linear shrinkage ( 33.0 ± 2.9 µm ) and polymerization force ( 4.1 ± 0.3 kg ) was observed in Tetric . UDMA leaching ( % '",
+          "decoded": "'ed . The least amount of linear shrinkage ( 33.0 ± 2.9 μm ) and polymerization force ( 4.1 ± 0.3 kg ) was observed in Tetric . UDMA leaching ( % '",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 1053,
+        "decoded_length": 1053
+      },
+      {
+        "source": "held_out",
+        "index": 198095,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 2,
+          "original": "'[ ¹ ⁸ F ] Fluspidine PET / CT imaging to assess postoperative pain-associated σ1 receptor ex'",
+          "decoded": "'[ 1 8 F ] Fluspidine PET / CT imaging to assess postoperative pain-associated σ1 receptor ex'",
+          "original_char": {
+            "char": "¹",
+            "codepoint": "U+00B9",
+            "name": "SUPERSCRIPT ONE"
+          },
+          "decoded_char": {
+            "char": "1",
+            "codepoint": "U+0031",
+            "name": "DIGIT ONE"
+          }
+        },
+        "original_length": 2814,
+        "decoded_length": 2814
+      },
+      {
+        "source": "held_out",
+        "index": 178265,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 1319,
+          "original": "' and its sensitivities of DA and 5-HT were 99.3 and 86 µA / µMcm2 . Furthermore , it demonstrated high selectivity , reproducibility , stability '",
+          "decoded": "' and its sensitivities of DA and 5-HT were 99.3 and 86 μA / μMcm2 . Furthermore , it demonstrated high selectivity , reproducibility , stability '",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 1509,
+        "decoded_length": 1509
+      },
+      {
+        "source": "held_out",
+        "index": 198407,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 227,
+          "original": "'the associations among alveolar bone thickness , labio ‑ palatal tooth inclination , anterior dental arch form , and vertical skeletal pattern in'",
+          "decoded": "'the associations among alveolar bone thickness , labio ‐ palatal tooth inclination , anterior dental arch form , and vertical skeletal pattern in'",
+          "original_char": {
+            "char": "‑",
+            "codepoint": "U+2011",
+            "name": "NON-BREAKING HYPHEN"
+          },
+          "decoded_char": {
+            "char": "‐",
+            "codepoint": "U+2010",
+            "name": "HYPHEN"
+          }
+        },
+        "original_length": 2443,
+        "decoded_length": 2443
+      },
+      {
+        "source": "held_out",
+        "index": 107004,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 29,
+          "original": "'Administration of ViperSlide ™ for treating severe radial artery spasm : case report and systematic review of the liter'",
+          "decoded": "'Administration of ViperSlide TM for treating severe radial artery spasm : case report and systematic review of the lite'",
+          "original_char": {
+            "char": "™",
+            "codepoint": "U+2122",
+            "name": "TRADE MARK SIGN"
+          },
+          "decoded_char": {
+            "char": "T",
+            "codepoint": "U+0054",
+            "name": "LATIN CAPITAL LETTER T"
+          }
+        },
+        "original_length": 823,
+        "decoded_length": 825
+      },
+      {
+        "source": "held_out",
+        "index": 197931,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 689,
+          "original": "' one of four nicotine source descriptors : \" Made with … \" synthetic nicotine \" ; \" tobacco-free nicotine \" ; \" non-tobacco nicotine \" ; \" nicoti'",
+          "decoded": "' one of four nicotine source descriptors : \" Made with ... \" synthetic nicotine \" ; \" tobacco-free nicotine \" ; \" non-tobacco nicotine \" ; \" nico'",
+          "original_char": {
+            "char": "…",
+            "codepoint": "U+2026",
+            "name": "HORIZONTAL ELLIPSIS"
+          },
+          "decoded_char": {
+            "char": ".",
+            "codepoint": "U+002E",
+            "name": "FULL STOP"
+          }
+        },
+        "original_length": 2120,
+        "decoded_length": 2122
+      },
+      {
+        "source": "held_out",
+        "index": 142790,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 456,
+          "original": "'y activity against AChE ranged between 0.103 and 5.781 µM , whereas for BuChE , activities ranged between 8.619 and 18.789 µM . The results show '",
+          "decoded": "'y activity against AChE ranged between 0.103 and 5.781 μM , whereas for BuChE , activities ranged between 8.619 and 18.789 μM . The results show '",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 1707,
+        "decoded_length": 1707
+      },
+      {
+        "source": "held_out",
+        "index": 85899,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 1365,
+          "original": "'-dependent . The IC ( 50 ) of quercetin was 18.9 ± 1.2 µM in oocytes expressing adult muscle-type nicotinic acetylcholine receptor . The inhibiti'",
+          "decoded": "'-dependent . The IC ( 50 ) of quercetin was 18.9 ± 1.2 μM in oocytes expressing adult muscle-type nicotinic acetylcholine receptor . The inhibiti'",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 1805,
+        "decoded_length": 1805
+      },
+      {
+        "source": "held_out",
+        "index": 142388,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 63,
+          "original": "' data and Pediatric Quality of Life Inventory ( PedsQL ™ ) scores for children with duodenal atresia . This article presents raw data obtained fr'",
+          "decoded": "' data and Pediatric Quality of Life Inventory ( PedsQL TM ) scores for children with duodenal atresia . This article presents raw data obtained f'",
+          "original_char": {
+            "char": "™",
+            "codepoint": "U+2122",
+            "name": "TRADE MARK SIGN"
+          },
+          "decoded_char": {
+            "char": "T",
+            "codepoint": "U+0054",
+            "name": "LATIN CAPITAL LETTER T"
+          }
+        },
+        "original_length": 1061,
+        "decoded_length": 1063
+      },
+      {
+        "source": "held_out",
+        "index": 103218,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 600,
+          "original": "'s ) and stored in 10 % or 15 % NaCl brine at 10 and 21 ºC for 28 d . NaCl concentration , water activity ( a ( w ) ) , pH , and numbers of E. col'",
+          "decoded": "'s ) and stored in 10 % or 15 % NaCl brine at 10 and 21 oC for 28 d . NaCl concentration , water activity ( a ( w ) ) , pH , and numbers of E. col'",
+          "original_char": {
+            "char": "º",
+            "codepoint": "U+00BA",
+            "name": "MASCULINE ORDINAL INDICATOR"
+          },
+          "decoded_char": {
+            "char": "o",
+            "codepoint": "U+006F",
+            "name": "LATIN SMALL LETTER O"
+          }
+        },
+        "original_length": 1650,
+        "decoded_length": 1650
+      },
+      {
+        "source": "held_out",
+        "index": 171081,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 1163,
+          "original": "' , after treatment of Pseudomonas aeruginosa with 5000 µg / mL nanogel , bacterial growth was completely ( ∼ 100 % ) inhibited . In addition , th'",
+          "decoded": "' , after treatment of Pseudomonas aeruginosa with 5000 μg / mL nanogel , bacterial growth was completely ( ∼ 100 % ) inhibited . In addition , th'",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 1661,
+        "decoded_length": 1661
+      },
+      {
+        "source": "held_out",
+        "index": 148574,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 1349,
+          "original": "' ( n = 253 ; SMD : -0.61 , 95 % CI : -0.91 to 0.31 , I ² = 0 % , p < 0.0001 ) . There was no significant difference in Mini-Mental State Examinat'",
+          "decoded": "' ( n = 253 ; SMD : -0.61 , 95 % CI : -0.91 to 0.31 , I 2 = 0 % , p < 0.0001 ) . There was no significant difference in Mini-Mental State Examinat'",
+          "original_char": {
+            "char": "²",
+            "codepoint": "U+00B2",
+            "name": "SUPERSCRIPT TWO"
+          },
+          "decoded_char": {
+            "char": "2",
+            "codepoint": "U+0032",
+            "name": "DIGIT TWO"
+          }
+        },
+        "original_length": 2447,
+        "decoded_length": 2447
+      },
+      {
+        "source": "held_out",
+        "index": 168489,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 715,
+          "original": "'of each match was registered with the Suunto Team Pack ™ heart rate monitors . The RPE values were obtained once the match ended , completing the'",
+          "decoded": "'of each match was registered with the Suunto Team Pack TM heart rate monitors . The RPE values were obtained once the match ended , completing th'",
+          "original_char": {
+            "char": "™",
+            "codepoint": "U+2122",
+            "name": "TRADE MARK SIGN"
+          },
+          "decoded_char": {
+            "char": "T",
+            "codepoint": "U+0054",
+            "name": "LATIN CAPITAL LETTER T"
+          }
+        },
+        "original_length": 1598,
+        "decoded_length": 1599
+      },
+      {
+        "source": "held_out",
+        "index": 100062,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 881,
+          "original": "'ture , and performed urine LAM testing using Determine ™ TB LAM in the clinic . The presence of a band regardless of intensity on the urine LAM t'",
+          "decoded": "'ture , and performed urine LAM testing using Determine TM TB LAM in the clinic . The presence of a band regardless of intensity on the urine LAM '",
+          "original_char": {
+            "char": "™",
+            "codepoint": "U+2122",
+            "name": "TRADE MARK SIGN"
+          },
+          "decoded_char": {
+            "char": "T",
+            "codepoint": "U+0054",
+            "name": "LATIN CAPITAL LETTER T"
+          }
+        },
+        "original_length": 2354,
+        "decoded_length": 2355
+      },
+      {
+        "source": "held_out",
+        "index": 173201,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 41,
+          "original": "\"'All my co-workers are good people , but … ' : collaboration dynamics between frontline workers in rural Uttar Pradesh , India . Mu\"",
+          "decoded": "\"'All my co-workers are good people , but ... ' : collaboration dynamics between frontline workers in rural Uttar Pradesh , India . \"",
+          "original_char": {
+            "char": "…",
+            "codepoint": "U+2026",
+            "name": "HORIZONTAL ELLIPSIS"
+          },
+          "decoded_char": {
+            "char": ".",
+            "codepoint": "U+002E",
+            "name": "FULL STOP"
+          }
+        },
+        "original_length": 2891,
+        "decoded_length": 2893
+      },
+      {
+        "source": "held_out",
+        "index": 82244,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 1168,
+          "original": "' one ( p < 0.001 ) , but the two did not correlate ( r ² = 0.018 , p = 0.095 ) . DFL location was independent of age , energy of the fall , and f'",
+          "decoded": "' one ( p < 0.001 ) , but the two did not correlate ( r 2 = 0.018 , p = 0.095 ) . DFL location was independent of age , energy of the fall , and f'",
+          "original_char": {
+            "char": "²",
+            "codepoint": "U+00B2",
+            "name": "SUPERSCRIPT TWO"
+          },
+          "decoded_char": {
+            "char": "2",
+            "codepoint": "U+0032",
+            "name": "DIGIT TWO"
+          }
+        },
+        "original_length": 1278,
+        "decoded_length": 1278
+      },
+      {
+        "source": "held_out",
+        "index": 197231,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 1184,
+          "original": "'ow minimum inhibitory concentration ( MIC ) of just 16 µg / mL against various bacterial strains . This heightened activity is attributed to the '",
+          "decoded": "'ow minimum inhibitory concentration ( MIC ) of just 16 μg / mL against various bacterial strains . This heightened activity is attributed to the '",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 1737,
+        "decoded_length": 1737
+      },
+      {
+        "source": "held_out",
+        "index": 131379,
+        "category": "requires_manual_review",
+        "first_difference": {
+          "offset": 521,
+          "original": "'6 binding to dopamine D1 receptors expressed in budded \\ufeff \\ufeff \\ufeff \\ufeff \\ufeff \\ufeff baculovirus particles can be characterized with fluorescent anisotropy ( FA ) '",
+          "decoded": "'6 binding to dopamine D1 receptors expressed in budded baculovirus particles can be characterized with fluorescent anisotropy ( FA ) based assay '",
+          "original_char": {
+            "char": "﻿",
+            "codepoint": "U+FEFF",
+            "name": "ZERO WIDTH NO-BREAK SPACE"
+          },
+          "decoded_char": {
+            "char": "b",
+            "codepoint": "U+0062",
+            "name": "LATIN SMALL LETTER B"
+          }
+        },
+        "original_length": 1781,
+        "decoded_length": 1757
+      },
+      {
+        "source": "held_out",
+        "index": 90692,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 2191,
+          "original": "'ed mild haemolysis over the concentration range ( 5-20 µg / mL ) compared to free ITZ , indicating better safety profile of ITZ-NPs . ITZ-loaded '",
+          "decoded": "'ed mild haemolysis over the concentration range ( 5-20 μg / mL ) compared to free ITZ , indicating better safety profile of ITZ-NPs . ITZ-loaded '",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 2589,
+        "decoded_length": 2589
+      },
+      {
+        "source": "held_out",
+        "index": 108250,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 20,
+          "original": "'Polymorphism in the µ-opioid receptor gene ( OPRM1 ) modulates neural processing of physical pain , social rej'",
+          "decoded": "'Polymorphism in the μ-opioid receptor gene ( OPRM1 ) modulates neural processing of physical pain , social rej'",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 1848,
+        "decoded_length": 1848
+      },
+      {
+        "source": "held_out",
+        "index": 151171,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 476,
+          "original": "\"control . Storage modulus ( G ' ) and loss modulus ( G ″ ) of reduced-fat duck meat emulsions treated with corn , grape seed , soy , and olive oi\"",
+          "decoded": "\"control . Storage modulus ( G ' ) and loss modulus ( G ′′ ) of reduced-fat duck meat emulsions treated with corn , grape seed , soy , and olive o\"",
+          "original_char": {
+            "char": "″",
+            "codepoint": "U+2033",
+            "name": "DOUBLE PRIME"
+          },
+          "decoded_char": {
+            "char": "′",
+            "codepoint": "U+2032",
+            "name": "PRIME"
+          }
+        },
+        "original_length": 1131,
+        "decoded_length": 1133
+      },
+      {
+        "source": "held_out",
+        "index": 103509,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 53,
+          "original": "'Determination of the source of bioavailable Sr using ⁸ ⁷ Sr / ⁸ ⁶ Sr tracers : a case study of hot pepper and rice . The geographical origin of'",
+          "decoded": "'Determination of the source of bioavailable Sr using 8 7 Sr / 8 6 Sr tracers : a case study of hot pepper and rice . The geographical origin of'",
+          "original_char": {
+            "char": "⁸",
+            "codepoint": "U+2078",
+            "name": "SUPERSCRIPT EIGHT"
+          },
+          "decoded_char": {
+            "char": "8",
+            "codepoint": "U+0038",
+            "name": "DIGIT EIGHT"
+          }
+        },
+        "original_length": 1189,
+        "decoded_length": 1189
+      },
+      {
+        "source": "held_out",
+        "index": 165453,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 612,
+          "original": "'tion 2000 ) proportions ( age groups : 25-29 , 30-34 , … , 80-84 , and older than 85 years ) were used to calculate age-standardized incidence ra'",
+          "decoded": "'tion 2000 ) proportions ( age groups : 25-29 , 30-34 , ... , 80-84 , and older than 85 years ) were used to calculate age-standardized incidence '",
+          "original_char": {
+            "char": "…",
+            "codepoint": "U+2026",
+            "name": "HORIZONTAL ELLIPSIS"
+          },
+          "decoded_char": {
+            "char": ".",
+            "codepoint": "U+002E",
+            "name": "FULL STOP"
+          }
+        },
+        "original_length": 1672,
+        "decoded_length": 1674
+      },
+      {
+        "source": "held_out",
+        "index": 188064,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 1257,
+          "original": "'ip ( AOR = 11.26 , 95 % CI : 9.70-13.03 ) , husbandâ € ™ s attitude towards ANC ( AOR = 6.71 , 95 % CI : 1.60-28.10 ) , awareness on pregnancy co'",
+          "decoded": "'ip ( AOR = 11.26 , 95 % CI : 9.70-13.03 ) , husbandâ € TM s attitude towards ANC ( AOR = 6.71 , 95 % CI : 1.60-28.10 ) , awareness on pregnancy c'",
+          "original_char": {
+            "char": "™",
+            "codepoint": "U+2122",
+            "name": "TRADE MARK SIGN"
+          },
+          "decoded_char": {
+            "char": "T",
+            "codepoint": "U+0054",
+            "name": "LATIN CAPITAL LETTER T"
+          }
+        },
+        "original_length": 1936,
+        "decoded_length": 1937
+      },
+      {
+        "source": "held_out",
+        "index": 197706,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 2535,
+          "original": "'1 ) , and reduced eGFR ( 63.8 ± 42.7 mL / min / 1.73 m ² vs. 83.81 ± 38.25 mL / min / 1.73 m ² , p = 0.009 ) but preserved serum albumin ( 34.3 ±'",
+          "decoded": "'1 ) , and reduced eGFR ( 63.8 ± 42.7 mL / min / 1.73 m 2 vs. 83.81 ± 38.25 mL / min / 1.73 m 2 , p = 0.009 ) but preserved serum albumin ( 34.3 ±'",
+          "original_char": {
+            "char": "²",
+            "codepoint": "U+00B2",
+            "name": "SUPERSCRIPT TWO"
+          },
+          "decoded_char": {
+            "char": "2",
+            "codepoint": "U+0032",
+            "name": "DIGIT TWO"
+          }
+        },
+        "original_length": 3233,
+        "decoded_length": 3233
+      },
+      {
+        "source": "held_out",
+        "index": 118545,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 666,
+          "original": "' were treated with different concentrations ( 0.24-9.5 µM ) of bromelain or cisplatin alone , as well as four different combinations of these two'",
+          "decoded": "' were treated with different concentrations ( 0.24-9.5 μM ) of bromelain or cisplatin alone , as well as four different combinations of these two'",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 2320,
+        "decoded_length": 2320
+      },
+      {
+        "source": "held_out",
+        "index": 90456,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 732,
+          "original": "'e effect was dose-dependent , with an EC ( 50 ) of 2.8 µM . Its onset was slow , with a lag period larger than 1 h and time to maximum of 24-48 h'",
+          "decoded": "'e effect was dose-dependent , with an EC ( 50 ) of 2.8 μM . Its onset was slow , with a lag period larger than 1 h and time to maximum of 24-48 h'",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 2008,
+        "decoded_length": 2008
+      },
+      {
+        "source": "held_out",
+        "index": 185965,
+        "category": "requires_manual_review",
+        "first_difference": {
+          "offset": 1533,
+          "original": "' cases versus MR analysis of CVD in the population ( p \\u200b > \\u200b 0.05 ) ; COVID-19 infection to CVD ( p \\u200b = \\u200b 0.033 , OR \\u200b = \\u200b 1.001 , 95 % CI : 1.00'",
+          "decoded": "' cases versus MR analysis of CVD in the population ( p > 0.05 ) ; COVID-19 infection to CVD ( p = 0.033 , OR = 1.001 , 95 % CI : 1.000-1.001 ) ; '",
+          "original_char": {
+            "char": "​",
+            "codepoint": "U+200B",
+            "name": "ZERO WIDTH SPACE"
+          },
+          "decoded_char": {
+            "char": ">",
+            "codepoint": "U+003E",
+            "name": "GREATER-THAN SIGN"
+          }
+        },
+        "original_length": 1841,
+        "decoded_length": 1829
+      },
+      {
+        "source": "held_out",
+        "index": 167265,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 99,
+          "original": "' cells injected into the liver under the guidance of B ‑ ultrasound in the treatment of HBV ‑ related decompensated liver cirrhosis . The 5-year '",
+          "decoded": "' cells injected into the liver under the guidance of B ‐ ultrasound in the treatment of HBV ‐ related decompensated liver cirrhosis . The 5-year '",
+          "original_char": {
+            "char": "‑",
+            "codepoint": "U+2011",
+            "name": "NON-BREAKING HYPHEN"
+          },
+          "decoded_char": {
+            "char": "‐",
+            "codepoint": "U+2010",
+            "name": "HYPHEN"
+          }
+        },
+        "original_length": 2142,
+        "decoded_length": 2142
+      },
+      {
+        "source": "held_out",
+        "index": 197458,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 540,
+          "original": "'nyl-β-D-glucoside ) ( C3MG ) were predominant . The IC ₅ ₀ values for α-glucosidase and pancreatic lipase inhibition of A. mongolicum flower phen'",
+          "decoded": "'nyl-β-D-glucoside ) ( C3MG ) were predominant . The IC 5 0 values for α-glucosidase and pancreatic lipase inhibition of A. mongolicum flower phen'",
+          "original_char": {
+            "char": "₅",
+            "codepoint": "U+2085",
+            "name": "SUBSCRIPT FIVE"
+          },
+          "decoded_char": {
+            "char": "5",
+            "codepoint": "U+0035",
+            "name": "DIGIT FIVE"
+          }
+        },
+        "original_length": 1997,
+        "decoded_length": 1997
+      },
+      {
+        "source": "held_out",
+        "index": 117604,
+        "category": "NFKC_plus_whitespace",
+        "first_difference": {
+          "offset": 205,
+          "original": "' ( CL ) probe for selective and sensitive detecting of ˙ OH has been developed . The radiative recombination of ˙ OH-injected holes and electrons'",
+          "decoded": "' ( CL ) probe for selective and sensitive detecting of ̇ OH has been developed . The radiative recombination of ̇ OH-injected holes and electrons'",
+          "original_char": {
+            "char": "˙",
+            "codepoint": "U+02D9",
+            "name": "DOT ABOVE"
+          },
+          "decoded_char": {
+            "char": "̇",
+            "codepoint": "U+0307",
+            "name": "COMBINING DOT ABOVE"
+          }
+        },
+        "original_length": 438,
+        "decoded_length": 438
+      },
+      {
+        "source": "held_out",
+        "index": 193556,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 1072,
+          "original": "' solubility-enhancing fusion partners with the iCapTag ™ self-removing affinity tag , where the entire purification process takes place in the pr'",
+          "decoded": "' solubility-enhancing fusion partners with the iCapTag TM self-removing affinity tag , where the entire purification process takes place in the p'",
+          "original_char": {
+            "char": "™",
+            "codepoint": "U+2122",
+            "name": "TRADE MARK SIGN"
+          },
+          "decoded_char": {
+            "char": "T",
+            "codepoint": "U+0054",
+            "name": "LATIN CAPITAL LETTER T"
+          }
+        },
+        "original_length": 1955,
+        "decoded_length": 1956
+      },
+      {
+        "source": "held_out",
+        "index": 95937,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 467,
+          "original": "'lection tool was Occupational Stress Inventory-Revised ™ ( OSI-R ™ ) . The most important job stress aspects in female nurses were range of roles'",
+          "decoded": "'lection tool was Occupational Stress Inventory-Revised TM ( OSI-R TM ) . The most important job stress aspects in female nurses were range of rol'",
+          "original_char": {
+            "char": "™",
+            "codepoint": "U+2122",
+            "name": "TRADE MARK SIGN"
+          },
+          "decoded_char": {
+            "char": "T",
+            "codepoint": "U+0054",
+            "name": "LATIN CAPITAL LETTER T"
+          }
+        },
+        "original_length": 1077,
+        "decoded_length": 1079
+      },
+      {
+        "source": "held_out",
+        "index": 126936,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 1097,
+          "original": "'n was done with a Locking Cuboid Plate ( DePuy Synthes ™ ) . Associated lesions in the foot were treated during the same procedure . The patients'",
+          "decoded": "'n was done with a Locking Cuboid Plate ( DePuy Synthes TM ) . Associated lesions in the foot were treated during the same procedure . The patient'",
+          "original_char": {
+            "char": "™",
+            "codepoint": "U+2122",
+            "name": "TRADE MARK SIGN"
+          },
+          "decoded_char": {
+            "char": "T",
+            "codepoint": "U+0054",
+            "name": "LATIN CAPITAL LETTER T"
+          }
+        },
+        "original_length": 2079,
+        "decoded_length": 2080
+      },
+      {
+        "source": "held_out",
+        "index": 103572,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 333,
+          "original": "'red etherisation in Australia , \" Belisario and Pugh , … were charged by the authorities with possession of an illicit still . \" This paper exami'",
+          "decoded": "'red etherisation in Australia , \" Belisario and Pugh , ... were charged by the authorities with possession of an illicit still . \" This paper exa'",
+          "original_char": {
+            "char": "…",
+            "codepoint": "U+2026",
+            "name": "HORIZONTAL ELLIPSIS"
+          },
+          "decoded_char": {
+            "char": ".",
+            "codepoint": "U+002E",
+            "name": "FULL STOP"
+          }
+        },
+        "original_length": 511,
+        "decoded_length": 513
+      },
+      {
+        "source": "held_out",
+        "index": 112949,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 1109,
+          "original": "' higher than that of low diagnostic level patients ( χ ² = 43.283 , P < 0.05 ) . For the non-bulbar onset patients whose diagnostic delay time wa'",
+          "decoded": "' higher than that of low diagnostic level patients ( χ 2 = 43.283 , P < 0.05 ) . For the non-bulbar onset patients whose diagnostic delay time wa'",
+          "original_char": {
+            "char": "²",
+            "codepoint": "U+00B2",
+            "name": "SUPERSCRIPT TWO"
+          },
+          "decoded_char": {
+            "char": "2",
+            "codepoint": "U+0032",
+            "name": "DIGIT TWO"
+          }
+        },
+        "original_length": 1518,
+        "decoded_length": 1518
+      },
+      {
+        "source": "held_out",
+        "index": 121493,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 176,
+          "original": "'n : A Systematic Review and Meta-Analysis . Objectives ： We conducted a systematic review and meta-analysis to compare the clinical outcomes of p'",
+          "decoded": "'n : A Systematic Review and Meta-Analysis . Objectives : We conducted a systematic review and meta-analysis to compare the clinical outcomes of p'",
+          "original_char": {
+            "char": "：",
+            "codepoint": "U+FF1A",
+            "name": "FULLWIDTH COLON"
+          },
+          "decoded_char": {
+            "char": ":",
+            "codepoint": "U+003A",
+            "name": "COLON"
+          }
+        },
+        "original_length": 1925,
+        "decoded_length": 1925
+      },
+      {
+        "source": "held_out",
+        "index": 170195,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 812,
+          "original": "'ter delivery . The Child Behavior Checklist for Ages 1 ½ -5 was used to assess emotional / behavioral problems , and its subscales were used to a'",
+          "decoded": "'ter delivery . The Child Behavior Checklist for Ages 1 1⁄2 -5 was used to assess emotional / behavioral problems , and its subscales were used to'",
+          "original_char": {
+            "char": "½",
+            "codepoint": "U+00BD",
+            "name": "VULGAR FRACTION ONE HALF"
+          },
+          "decoded_char": {
+            "char": "1",
+            "codepoint": "U+0031",
+            "name": "DIGIT ONE"
+          }
+        },
+        "original_length": 2022,
+        "decoded_length": 2024
+      },
+      {
+        "source": "held_out",
+        "index": 152510,
+        "category": "requires_manual_review",
+        "first_difference": {
+          "offset": 13,
+          "original": "'The combined \\ufeff laterally closed , coronally advanced tunnel for the treatment of mandibular multiple ad'",
+          "decoded": "'The combined laterally closed , coronally advanced tunnel for the treatment of mandibular multiple adja'",
+          "original_char": {
+            "char": "﻿",
+            "codepoint": "U+FEFF",
+            "name": "ZERO WIDTH NO-BREAK SPACE"
+          },
+          "decoded_char": {
+            "char": "l",
+            "codepoint": "U+006C",
+            "name": "LATIN SMALL LETTER L"
+          }
+        },
+        "original_length": 1914,
+        "decoded_length": 1908
+      },
+      {
+        "source": "held_out",
+        "index": 178466,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 1325,
+          "original": "'shold lasing and optical bistability ( 156 nW and 18.1 µW , respectively ) . This heterogeneous integration of an active III-V material with sili'",
+          "decoded": "'shold lasing and optical bistability ( 156 nW and 18.1 μW , respectively ) . This heterogeneous integration of an active III-V material with sili'",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 1550,
+        "decoded_length": 1550
+      },
+      {
+        "source": "held_out",
+        "index": 197883,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 651,
+          "original": "'assays revealed that both extracts were safe up to 100 µg / mL , although RH exhibited a slight reduction in viability ( ≈ 20 % ) at 63 µg / mL .'",
+          "decoded": "'assays revealed that both extracts were safe up to 100 μg / mL , although RH exhibited a slight reduction in viability ( ≈ 20 % ) at 63 μg / mL .'",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 1690,
+        "decoded_length": 1690
+      },
+      {
+        "source": "held_out",
+        "index": 97180,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 1306,
+          "original": "'imits of detection ( LODs ) were ranged from 0.04-0.11 µg kg ( -1 ) and the relative standard deviations ( RSDs ) of the extraction method were l'",
+          "decoded": "'imits of detection ( LODs ) were ranged from 0.04-0.11 μg kg ( -1 ) and the relative standard deviations ( RSDs ) of the extraction method were l'",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 1697,
+        "decoded_length": 1697
+      },
+      {
+        "source": "held_out",
+        "index": 195916,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 993,
+          "original": "'e AUC values were 0.682 ( apnea-hypopnea index [ AHI ] ³ 5 / h ) , 0.680 ( AHI ³ 15 / h ) , and 0.694 ( AHI v30 / h ) . For men , with a cutoff v'",
+          "decoded": "'e AUC values were 0.682 ( apnea-hypopnea index [ AHI ] 3 5 / h ) , 0.680 ( AHI 3 15 / h ) , and 0.694 ( AHI v30 / h ) . For men , with a cutoff v'",
+          "original_char": {
+            "char": "³",
+            "codepoint": "U+00B3",
+            "name": "SUPERSCRIPT THREE"
+          },
+          "decoded_char": {
+            "char": "3",
+            "codepoint": "U+0033",
+            "name": "DIGIT THREE"
+          }
+        },
+        "original_length": 1739,
+        "decoded_length": 1739
+      },
+      {
+        "source": "held_out",
+        "index": 168883,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 877,
+          "original": "'Later , they were submitted to a series of baths : 500 µl PBS with 5 % bovine foetal serum solution ( PBS + BFS ) for 1 min ; zona pellucida perm'",
+          "decoded": "'Later , they were submitted to a series of baths : 500 μl PBS with 5 % bovine foetal serum solution ( PBS + BFS ) for 1 min ; zona pellucida perm'",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 1566,
+        "decoded_length": 1566
+      },
+      {
+        "source": "held_out",
+        "index": 191777,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 375,
+          "original": "'h confirmed entry of Porphyromonas gingivalis . TaqMan ™ Mouse AD arrays were performed on orally infected ApoE- / - mice with confirmed P. gingi'",
+          "decoded": "'h confirmed entry of Porphyromonas gingivalis . TaqMan TM Mouse AD arrays were performed on orally infected ApoE- / - mice with confirmed P. ging'",
+          "original_char": {
+            "char": "™",
+            "codepoint": "U+2122",
+            "name": "TRADE MARK SIGN"
+          },
+          "decoded_char": {
+            "char": "T",
+            "codepoint": "U+0054",
+            "name": "LATIN CAPITAL LETTER T"
+          }
+        },
+        "original_length": 1739,
+        "decoded_length": 1740
+      },
+      {
+        "source": "held_out",
+        "index": 198155,
+        "category": "NFKC_plus_whitespace",
+        "first_difference": {
+          "offset": 862,
+          "original": "' at telecom wavelengths and an incidence angle of ± 30 ˚ . This method offers several inherent advantages over moth-eye-like approaches as it all'",
+          "decoded": "' at telecom wavelengths and an incidence angle of ± 30 ̊ . This method offers several inherent advantages over moth-eye-like approaches as it all'",
+          "original_char": {
+            "char": "˚",
+            "codepoint": "U+02DA",
+            "name": "RING ABOVE"
+          },
+          "decoded_char": {
+            "char": "̊",
+            "codepoint": "U+030A",
+            "name": "COMBINING RING ABOVE"
+          }
+        },
+        "original_length": 1219,
+        "decoded_length": 1219
+      },
+      {
+        "source": "held_out",
+        "index": 93085,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 1131,
+          "original": "' . Cells were treated with 0 , 5 , 10 , 20 , 40 and 80 µg / cm ( 2 ) of different silica powders for 4 and 24 h . The intracellular localisation '",
+          "decoded": "' . Cells were treated with 0 , 5 , 10 , 20 , 40 and 80 μg / cm ( 2 ) of different silica powders for 4 and 24 h . The intracellular localisation '",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 1997,
+        "decoded_length": 1997
+      },
+      {
+        "source": "held_out",
+        "index": 148087,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 485,
+          "original": "'ature adipocytes were treated with doses from 1 to 100 µm of lugol for 0.5 , 6 , and 24 h . The results showed that mature adipocytes exposed to '",
+          "decoded": "'ature adipocytes were treated with doses from 1 to 100 μm of lugol for 0.5 , 6 , and 24 h . The results showed that mature adipocytes exposed to '",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 1314,
+        "decoded_length": 1314
+      },
+      {
+        "source": "held_out",
+        "index": 90026,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 1138,
+          "original": "'del ( log ( e ) mean MPI = 0.0477 × GA - 0.002565 × GA ² + 0.000043 × GA ³ -1.22 , with GA measured in weeks ) was selected to fit our data . The'",
+          "decoded": "'del ( log ( e ) mean MPI = 0.0477 × GA - 0.002565 × GA 2 + 0.000043 × GA 3 -1.22 , with GA measured in weeks ) was selected to fit our data . The'",
+          "original_char": {
+            "char": "²",
+            "codepoint": "U+00B2",
+            "name": "SUPERSCRIPT TWO"
+          },
+          "decoded_char": {
+            "char": "2",
+            "codepoint": "U+0032",
+            "name": "DIGIT TWO"
+          }
+        },
+        "original_length": 1749,
+        "decoded_length": 1749
+      },
+      {
+        "source": "held_out",
+        "index": 106635,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 17,
+          "original": "'Engineering a Ca ⁺ ⁺ ⁺ -sensitive ( bio ) sensor from the pore-module of a potassium channel . Signals reco'",
+          "decoded": "'Engineering a Ca + + + -sensitive ( bio ) sensor from the pore-module of a potassium channel . Signals reco'",
+          "original_char": {
+            "char": "⁺",
+            "codepoint": "U+207A",
+            "name": "SUPERSCRIPT PLUS SIGN"
+          },
+          "decoded_char": {
+            "char": "+",
+            "codepoint": "U+002B",
+            "name": "PLUS SIGN"
+          }
+        },
+        "original_length": 633,
+        "decoded_length": 633
+      },
+      {
+        "source": "held_out",
+        "index": 162601,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 1019,
+          "original": "'y disease ( EMD ) , high-risk genetics , and ISS stage Ⅲ were 5 , 15 and 8 , and the effective number was 3 , 11 and 6 , respectively . The treat'",
+          "decoded": "'y disease ( EMD ) , high-risk genetics , and ISS stage III were 5 , 15 and 8 , and the effective number was 3 , 11 and 6 , respectively . The tre'",
+          "original_char": {
+            "char": "Ⅲ",
+            "codepoint": "U+2162",
+            "name": "ROMAN NUMERAL THREE"
+          },
+          "decoded_char": {
+            "char": "I",
+            "codepoint": "U+0049",
+            "name": "LATIN CAPITAL LETTER I"
+          }
+        },
+        "original_length": 2011,
+        "decoded_length": 2015
+      },
+      {
+        "source": "held_out",
+        "index": 135948,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 56,
+          "original": "'xperimental Chemistry and Structural Stability of AlNb ₃ Enabled by Antisite Defects Formation . First-principles evolutionary algorithms are emp'",
+          "decoded": "'xperimental Chemistry and Structural Stability of AlNb 3 Enabled by Antisite Defects Formation . First-principles evolutionary algorithms are emp'",
+          "original_char": {
+            "char": "₃",
+            "codepoint": "U+2083",
+            "name": "SUBSCRIPT THREE"
+          },
+          "decoded_char": {
+            "char": "3",
+            "codepoint": "U+0033",
+            "name": "DIGIT THREE"
+          }
+        },
+        "original_length": 1033,
+        "decoded_length": 1033
+      },
+      {
+        "source": "held_out",
+        "index": 113426,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 104,
+          "original": "'e case of metalorganic chemical vapor deposition of In ₂ O ₃ from In ( tmhd ) ₃ as a solid precursor . A solid delivery system consisting of a so'",
+          "decoded": "'e case of metalorganic chemical vapor deposition of In 2 O 3 from In ( tmhd ) 3 as a solid precursor . A solid delivery system consisting of a so'",
+          "original_char": {
+            "char": "₂",
+            "codepoint": "U+2082",
+            "name": "SUBSCRIPT TWO"
+          },
+          "decoded_char": {
+            "char": "2",
+            "codepoint": "U+0032",
+            "name": "DIGIT TWO"
+          }
+        },
+        "original_length": 1412,
+        "decoded_length": 1412
+      },
+      {
+        "source": "held_out",
+        "index": 141510,
+        "category": "requires_manual_review",
+        "first_difference": {
+          "offset": 1420,
+          "original": "'ement model were compared as follows : model E ( 0.070 \\u200b mm ) , model D ( 0.071 \\u200b mm ) , model A ( 0.080 \\u200b mm ) , model C ( 0.096 \\u200b mm ) , and mo'",
+          "decoded": "'ement model were compared as follows : model E ( 0.070 mm ) , model D ( 0.071 mm ) , model A ( 0.080 mm ) , model C ( 0.096 mm ) , and model B ( '",
+          "original_char": {
+            "char": "​",
+            "codepoint": "U+200B",
+            "name": "ZERO WIDTH SPACE"
+          },
+          "decoded_char": {
+            "char": "m",
+            "codepoint": "U+006D",
+            "name": "LATIN SMALL LETTER M"
+          }
+        },
+        "original_length": 2724,
+        "decoded_length": 2694
+      },
+      {
+        "source": "held_out",
+        "index": 87001,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 530,
+          "original": "'ltek Z350 composite . After light curing ( 600 mW / cm ² ) , the teeth were stored in distilled water at 37 ºC for 24 h and were sectioned in the'",
+          "decoded": "'ltek Z350 composite . After light curing ( 600 mW / cm 2 ) , the teeth were stored in distilled water at 37 oC for 24 h and were sectioned in the'",
+          "original_char": {
+            "char": "²",
+            "codepoint": "U+00B2",
+            "name": "SUPERSCRIPT TWO"
+          },
+          "decoded_char": {
+            "char": "2",
+            "codepoint": "U+0032",
+            "name": "DIGIT TWO"
+          }
+        },
+        "original_length": 1470,
+        "decoded_length": 1470
+      },
+      {
+        "source": "held_out",
+        "index": 148289,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 783,
+          "original": "' / immune cells expressed PD-L1 when using the VENTANA ™ PD-L1 ( SP263 ) assay . The primary endpoint was objective response rate by independent '",
+          "decoded": "' / immune cells expressed PD-L1 when using the VENTANA TM PD-L1 ( SP263 ) assay . The primary endpoint was objective response rate by independent'",
+          "original_char": {
+            "char": "™",
+            "codepoint": "U+2122",
+            "name": "TRADE MARK SIGN"
+          },
+          "decoded_char": {
+            "char": "T",
+            "codepoint": "U+0054",
+            "name": "LATIN CAPITAL LETTER T"
+          }
+        },
+        "original_length": 2038,
+        "decoded_length": 2039
+      },
+      {
+        "source": "held_out",
+        "index": 104476,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 533,
+          "original": "'sed gratings with groove widths ranging from 0.5 to 50 µm , grating pitch twice the groove width , and groove depth of 1.3 µm . These specific ma'",
+          "decoded": "'sed gratings with groove widths ranging from 0.5 to 50 μm , grating pitch twice the groove width , and groove depth of 1.3 μm . These specific ma'",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 1473,
+        "decoded_length": 1473
+      },
+      {
+        "source": "held_out",
+        "index": 86811,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 383,
+          "original": "'r pH recovery rate ( pHirr ) via NHE1 ( basolateral Na ⁺ / H ⁺ exchanger isoform ) , after the acid load induced by NH ₄ Cl , and on the cytosoli'",
+          "decoded": "'r pH recovery rate ( pHirr ) via NHE1 ( basolateral Na + / H + exchanger isoform ) , after the acid load induced by NH 4 Cl , and on the cytosoli'",
+          "original_char": {
+            "char": "⁺",
+            "codepoint": "U+207A",
+            "name": "SUPERSCRIPT PLUS SIGN"
+          },
+          "decoded_char": {
+            "char": "+",
+            "codepoint": "U+002B",
+            "name": "PLUS SIGN"
+          }
+        },
+        "original_length": 1975,
+        "decoded_length": 1975
+      },
+      {
+        "source": "held_out",
+        "index": 127026,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 905,
+          "original": "'ysis ( CoMSIA ) models . The CoMFA model predicted a q ² value of 0.613 and an r ² value of 0.997 . The best CoMSIA model predicted a q ² value o'",
+          "decoded": "'ysis ( CoMSIA ) models . The CoMFA model predicted a q 2 value of 0.613 and an r 2 value of 0.997 . The best CoMSIA model predicted a q 2 value o'",
+          "original_char": {
+            "char": "²",
+            "codepoint": "U+00B2",
+            "name": "SUPERSCRIPT TWO"
+          },
+          "decoded_char": {
+            "char": "2",
+            "codepoint": "U+0032",
+            "name": "DIGIT TWO"
+          }
+        },
+        "original_length": 1255,
+        "decoded_length": 1255
+      },
+      {
+        "source": "held_out",
+        "index": 117278,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 858,
+          "original": "'s of quantified MCYSTs congeners were ( 489.25 , 50.95 µg toxin / g DW ) , ( 98.92 , 9.11 µg toxin / g DW ) , ( 140.25 , 12.07 µg toxin / g DW ) '",
+          "decoded": "'s of quantified MCYSTs congeners were ( 489.25 , 50.95 μg toxin / g DW ) , ( 98.92 , 9.11 μg toxin / g DW ) , ( 140.25 , 12.07 μg toxin / g DW ) '",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 1252,
+        "decoded_length": 1252
+      },
+      {
+        "source": "held_out",
+        "index": 101420,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 25,
+          "original": "'Alternative chelator for ⁸ ⁹ Zr radiopharmaceuticals : radiolabeling and evaluation of 3,4,3- ( LI-1,2-HOPO ) . Zir'",
+          "decoded": "'Alternative chelator for 8 9 Zr radiopharmaceuticals : radiolabeling and evaluation of 3,4,3- ( LI-1,2-HOPO ) . Zir'",
+          "original_char": {
+            "char": "⁸",
+            "codepoint": "U+2078",
+            "name": "SUPERSCRIPT EIGHT"
+          },
+          "decoded_char": {
+            "char": "8",
+            "codepoint": "U+0038",
+            "name": "DIGIT EIGHT"
+          }
+        },
+        "original_length": 1225,
+        "decoded_length": 1225
+      },
+      {
+        "source": "held_out",
+        "index": 189172,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 387,
+          "original": "' . These RVVs are administered in either two ( Rotarix ™ ; 2D-RV ) or three ( RotaTeq ® ; 3D-RV ) doses . We aimed to assess the global coverage '",
+          "decoded": "' . These RVVs are administered in either two ( Rotarix TM ; 2D-RV ) or three ( RotaTeq ® ; 3D-RV ) doses . We aimed to assess the global coverage'",
+          "original_char": {
+            "char": "™",
+            "codepoint": "U+2122",
+            "name": "TRADE MARK SIGN"
+          },
+          "decoded_char": {
+            "char": "T",
+            "codepoint": "U+0054",
+            "name": "LATIN CAPITAL LETTER T"
+          }
+        },
+        "original_length": 1107,
+        "decoded_length": 1108
+      },
+      {
+        "source": "held_out",
+        "index": 154634,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 765,
+          "original": "'tigated . Showing IC50 values ranging from 16.4 ± 0.36 µM to 297.0 ± 1.2 µM confirmed their excellent potency to inhibit α-glucosidase which enco'",
+          "decoded": "'tigated . Showing IC50 values ranging from 16.4 ± 0.36 μM to 297.0 ± 1.2 μM confirmed their excellent potency to inhibit α-glucosidase which enco'",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 1503,
+        "decoded_length": 1503
+      },
+      {
+        "source": "held_out",
+        "index": 141932,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 944,
+          "original": "'ility of the porous media formed by the fringe layer ( ϕ ) and the width ratio of the anteroposterior canal within the mouth along the tongue ( A'",
+          "decoded": "'ility of the porous media formed by the fringe layer ( φ ) and the width ratio of the anteroposterior canal within the mouth along the tongue ( A'",
+          "original_char": {
+            "char": "ϕ",
+            "codepoint": "U+03D5",
+            "name": "GREEK PHI SYMBOL"
+          },
+          "decoded_char": {
+            "char": "φ",
+            "codepoint": "U+03C6",
+            "name": "GREEK SMALL LETTER PHI"
+          }
+        },
+        "original_length": 1749,
+        "decoded_length": 1749
+      },
+      {
+        "source": "held_out",
+        "index": 200611,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 1491,
+          "original": "'tween CLE and PET / CT in diagnosing early CRC ( stage Ⅰ CRC and advanced adenoma ) was 100 % . The level of agreement of CLE images with histopa'",
+          "decoded": "'tween CLE and PET / CT in diagnosing early CRC ( stage I CRC and advanced adenoma ) was 100 % . The level of agreement of CLE images with histopa'",
+          "original_char": {
+            "char": "Ⅰ",
+            "codepoint": "U+2160",
+            "name": "ROMAN NUMERAL ONE"
+          },
+          "decoded_char": {
+            "char": "I",
+            "codepoint": "U+0049",
+            "name": "LATIN CAPITAL LETTER I"
+          }
+        },
+        "original_length": 2208,
+        "decoded_length": 2208
+      },
+      {
+        "source": "held_out",
+        "index": 163427,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 1193,
+          "original": "'a size of 342 nm , a charge of + 4.39 and released 100 µg / mL of the drug after four days . The antimicrobial activity of TOB-CS NPs was lower t'",
+          "decoded": "'a size of 342 nm , a charge of + 4.39 and released 100 μg / mL of the drug after four days . The antimicrobial activity of TOB-CS NPs was lower t'",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 1535,
+        "decoded_length": 1535
+      },
+      {
+        "source": "held_out",
+        "index": 158050,
+        "category": "NFKC_plus_whitespace",
+        "first_difference": {
+          "offset": 294,
+          "original": "'rom the Atlantic Rainforest ( ARF ) , one of the world ´ s leading biodiversity hotspot , which may represent a risk for environmental and human '",
+          "decoded": "'rom the Atlantic Rainforest ( ARF ) , one of the world ́ s leading biodiversity hotspot , which may represent a risk for environmental and human '",
+          "original_char": {
+            "char": "´",
+            "codepoint": "U+00B4",
+            "name": "ACUTE ACCENT"
+          },
+          "decoded_char": {
+            "char": "́",
+            "codepoint": "U+0301",
+            "name": "COMBINING ACUTE ACCENT"
+          }
+        },
+        "original_length": 2181,
+        "decoded_length": 2181
+      },
+      {
+        "source": "held_out",
+        "index": 189091,
+        "category": "NFKC_equivalent",
+        "first_difference": {
+          "offset": 831,
+          "original": "'formed . Recipients were treated with alemtuzumab ( 10 µg , IP ) on days -2 , -1 , 2 , and 4 and anti-CD25mAb ( PC61 , 100 µg , IP ) on day 7 to '",
+          "decoded": "'formed . Recipients were treated with alemtuzumab ( 10 μg , IP ) on days -2 , -1 , 2 , and 4 and anti-CD25mAb ( PC61 , 100 μg , IP ) on day 7 to '",
+          "original_char": {
+            "char": "µ",
+            "codepoint": "U+00B5",
+            "name": "MICRO SIGN"
+          },
+          "decoded_char": {
+            "char": "μ",
+            "codepoint": "U+03BC",
+            "name": "GREEK SMALL LETTER MU"
+          }
+        },
+        "original_length": 1946,
+        "decoded_length": 1946
+      }
+    ]
+  },
+  "hybrid_only_examples": [],
+  "p2_only_examples": [],
+  "marker_checks": {
+    "HYBRID70_30": {
+      "markers": [
+        "<|title|>",
+        "<|abstract|>",
+        "<|endoftext|>"
+      ],
+      "ids": [
+        4,
+        5,
+        11
+      ],
+      "all_markers_present_in_correct_order": true,
+      "note": "Manual split wrapper required; plain sp.encode does not embed control symbols"
+    },
+    "P2_v2": {
+      "markers": [
+        "<|title|>",
+        "<|abstract|>",
+        "<|endoftext|>"
+      ],
+      "ids": [
+        4,
+        5,
+        11
+      ],
+      "all_markers_present_in_correct_order": true,
+      "note": "Manual split wrapper required; plain sp.encode does not embed control symbols"
+    }
+  },
+  "interpretation_note": "NFKC equivalence is not proof that the text retains scientific formatting or clinical meaning. Inspect superscript and unit changes."
+}

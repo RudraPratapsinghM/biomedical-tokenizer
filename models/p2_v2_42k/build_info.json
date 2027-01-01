@@ -1,0 +1,25 @@
+{
+  "recipe": "L: no injected terms, markers as control_symbols (removed from training text), byte_fallback",
+  "training_source": "/content/drive/MyDrive/TRANSFER/tokenizer_ready/corpus_train_sample_mixed_with_wiki.txt",
+  "training_source_bytes": 1988101690,
+  "train_input_lines": 1946904,
+  "train_input_sha256": "dbf5afb411d5fc75600ff896987e7211000a9048d0ef55f469acdfd53a9368d5",
+  "train_args": {
+    "model_type": "unigram",
+    "vocab_size": "42000",
+    "character_coverage": "0.9995",
+    "pad_id": "0",
+    "unk_id": "1",
+    "bos_id": "-1",
+    "eos_id": "-1",
+    "pad_piece": "<pad>",
+    "unk_piece": "<unk>",
+    "control_symbols": "<s>,</s>,<|title|>,<|abstract|>,<|translated|>,<|background|>,<|methods|>,<|results|>,<|conclusions|>,<|endoftext|>",
+    "byte_fallback": "True",
+    "input_sentence_size": "5000000",
+    "shuffle_input_sentence": "True",
+    "train_extremely_large_corpus": "True"
+  },
+  "vocab_size": 42000,
+  "self_tests_passed": true
+}

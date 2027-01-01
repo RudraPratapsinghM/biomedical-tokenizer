@@ -1,0 +1,17 @@
+{
+  "vocab_size": 42000,
+  "model_type": "unigram",
+  "character_coverage": 0.9995,
+  "byte_fallback": true,
+  "input_sentence_size": 5000000,
+  "seed_sentencepiece_size": 1000000,
+  "shrinking_factor": 0.75,
+  "shuffle_input_sentence": true,
+  "train_extremely_large_corpus": true,
+  "pad_id": 0,
+  "unk_id": 1,
+  "bos_id": -1,
+  "eos_id": -1,
+  "pad_piece": "<pad>",
+  "unk_piece": "<unk>"
+}

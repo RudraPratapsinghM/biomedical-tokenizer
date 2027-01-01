@@ -1,0 +1,449 @@
+{
+  "status": "complete",
+  "type": "EXPLORATORY development-informed audit, NOT independent validation",
+  "created_utc": "2026-10-25T19:50:00.542667+00:00",
+  "model_sha256": {
+    "HYBRID70_30": "2d9f9bebe27fc812cb2f22fb576ce23d9576e2c70512274c9dd035f132cd12c5",
+    "P2_v2": "4ebfedde689b566e18d3a5f64f6111c59f54d842203caf35f28d76d8d3eb1885"
+  },
+  "terms_sha256": "788760ab3b4bfb6d1cbe9982336f86146bb5929369304cb7e1034dfc22c87d93",
+  "fresh_2026": {
+    "path": "/content/drive/MyDrive/TRANSFER/tokenizer_ready/pubmed_2026_eval_sample.tsv",
+    "sha256": "c8703f1c19433024176ab395989e9593c6b487d334ac967acdc9e38f1d3aaeb6",
+    "documents": 4985,
+    "words": 1449605,
+    "models": {
+      "HYBRID70_30": {
+        "fertility": 1.1564598632041143,
+        "total_tokens": 1676410,
+        "unknown_tokens": 0
+      },
+      "P2_v2": {
+        "fertility": 1.169257832306042,
+        "total_tokens": 1694962,
+        "unknown_tokens": 0
+      },
+      "BioGPT": {
+        "fertility": 1.1693875228079373,
+        "total_tokens": 1695150,
+        "unknown_tokens": 24
+      }
+    },
+    "vs_P2_v2": {
+      "gain_pct": 1.0945378126471228,
+      "net_tokens_saved": 18552
+    },
+    "vs_BioGPT": {
+      "gain_pct": 1.105506887296115,
+      "net_tokens_saved": 18740
+    }
+  },
+  "cached_full_benchmark_validated": true,
+  "unicode_groups": {
+    "A_ASCII_only": {
+      "documents": 163440,
+      "words": 38061890,
+      "fertility": {
+        "HYBRID70_30": 1.1106131093332465,
+        "P2_v2": 1.1274918034811199,
+        "BioGPT": 1.1270026527847146
+      },
+      "hybrid_worse_than_p2_docs": 10555
+    },
+    "B_nonASCII_no_nonLatin_letters": {
+      "documents": 20574,
+      "words": 6237705,
+      "fertility": {
+        "HYBRID70_30": 1.1383047130314756,
+        "P2_v2": 1.1522200873558464,
+        "BioGPT": 1.1416261269168708
+      },
+      "hybrid_worse_than_p2_docs": 2524
+    },
+    "C_nonASCII_with_some_nonLatin_letters": {
+      "documents": 16606,
+      "words": 4683762,
+      "fertility": {
+        "HYBRID70_30": 1.1829268865497435,
+        "P2_v2": 1.2004871297901132,
+        "BioGPT": 1.1770493462306582
+      },
+      "hybrid_worse_than_p2_docs": 1581
+    },
+    "D_substantial_nonLatin_script": {
+      "documents": 1,
+      "words": 309,
+      "fertility": {
+        "HYBRID70_30": 11.119741100323624,
+        "P2_v2": 11.119741100323624,
+        "BioGPT": 5.326860841423948
+      },
+      "hybrid_worse_than_p2_docs": 0
+    }
+  },
+  "doc_level_regressions": {
+    "hybrid_worst_20_vs_P2": [
+      {
+        "extra_tokens": 106,
+        "doc_index": 167188,
+        "preview": "DSM-5 TÜRKÇE ÇEVİRİYE BİR KISMİ ELEŞTİRİ . Sayın Editör , Bu yazıda amaç Türkçe DSM-5 için daha akıcı ve anlaşılabilir ortak bir dil oluşturma çabasıdır . Yöntem : DSM-5'in ya da DSM 'nin 5. baskısının Türkçe ve İngilizc"
+      },
+      {
+        "extra_tokens": 43,
+        "doc_index": 193713,
+        "preview": "Prospective Intraindividual Comparison of Automated Customized Ray-Tracing-Guided versus Wavefront-Optimized LASIK . To compare automated customized ray-tracing-guided LASIK with wavefront-optimized LASIK by assessing in"
+      },
+      {
+        "extra_tokens": 41,
+        "doc_index": 119228,
+        "preview": "Concordance of chlamydia infections of the rectum and urethra in same-sex male partnerships : a cross-sectional analysis . Our study aimed to describe the concordance of chlamydia infections of the rectum and urethra in "
+      },
+      {
+        "extra_tokens": 38,
+        "doc_index": 149904,
+        "preview": "The spider genus Olios Walckenaer , 1837 ( Araneae : Sparassidae ) -Part 1 : species groups , diagnoses , identification keys , distribution maps and revision of the argelasius- , coenobitus- and auricomis-groups . The g"
+      },
+      {
+        "extra_tokens": 37,
+        "doc_index": 86892,
+        "preview": "[ Improvement of cardiac function by recombinant adenovirus Ad-hBNP in rats with chronic heart failure ] . To evaluate the therapeutic effect of hBNP on rats with chronic heart failure ( CHF ) . Thirty CHF rats defined b"
+      },
+      {
+        "extra_tokens": 37,
+        "doc_index": 23655,
+        "preview": "Identification of tropomyosin as the major shrimp allergen and characterization of its IgE-binding epitopes . The major heat-stable shrimp allergen ( designated as Sa-II ) , capable of provoking IgE-mediated immediate ty"
+      },
+      {
+        "extra_tokens": 33,
+        "doc_index": 162350,
+        "preview": "Menthol versus non-menthol flavouring and switching to e-cigarettes in black and Latinx adult menthol combustible cigarette smokers : secondary analyses from a randomised clinical trial . As the US Food and Drug Administ"
+      },
+      {
+        "extra_tokens": 31,
+        "doc_index": 120348,
+        "preview": "Pinus sylvestris as a bio-indicator of territory pollution from aluminum smelter emissions . The study demonstrates the efficiency of using Pinus sylvestris L. as a bio-indicator of polluting substances that enter the en"
+      },
+      {
+        "extra_tokens": 31,
+        "doc_index": 82559,
+        "preview": "Experimental study of the relative efficiency of nonlinear and restricted selection indices for ratios including quadratic and cubic terms . A nonlinear selection index ( NL ) method was compared with restricted linear i"
+      },
+      {
+        "extra_tokens": 31,
+        "doc_index": 11910,
+        "preview": "Inhibitory effect of glycyrrhetinic acid on testosterone production in rat gonads . We studied the effects of shakuyaku-kanzo-toh ( a Chinese herbal medicine ) and its components on testosterone production by rat gonads "
+      },
+      {
+        "extra_tokens": 30,
+        "doc_index": 168484,
+        "preview": "Encapsulated salts in velvet worm slime drive its hardening . Slime expelled by velvet worms entraps prey insects within seconds in a hardened biopolymer network that matches the mechanical strength of industrial polymer"
+      },
+      {
+        "extra_tokens": 29,
+        "doc_index": 178965,
+        "preview": "Method validation for ( ultra ) -trace element concentrations in urine for small sample volumes in large epidemiological studies : application to the population-based epidemiological multi-ethnic study of atherosclerosis"
+      },
+      {
+        "extra_tokens": 29,
+        "doc_index": 121558,
+        "preview": "Complete versus culprit-only revascularisation in ST elevation myocardial infarction with multi-vessel disease . Multi-vessel coronary disease in people with ST elevation myocardial infarction ( STEMI ) is common and is "
+      },
+      {
+        "extra_tokens": 28,
+        "doc_index": 185976,
+        "preview": "Nicotine-Induced Endoplasmic Reticulum Stress and Airway Smooth Muscle Cell Proliferation Is Mediated by α7nAChR and Chaperones-RIC-3 and TMEM35 . Nicotine exposure in the context of smoking or vaping worsens airway func"
+      },
+      {
+        "extra_tokens": 28,
+        "doc_index": 165170,
+        "preview": "Proposal for a modified classification of isolated zygomatic arch fractures . Although the zygomatic arch is an important structure determining facial prominence and width , no consensus exists regarding the classificati"
+      },
+      {
+        "extra_tokens": 28,
+        "doc_index": 129110,
+        "preview": "New , optimized , dual-lumen cannula for veno-venous ECMO . The present study was designed to assess in vivo a new , optimized , virtually wall-less , dual-lumen , bi-caval cannula for veno-venous ECMO in comparison to a"
+      },
+      {
+        "extra_tokens": 28,
+        "doc_index": 126899,
+        "preview": "Effects of the toxic benthic dinoflagellate Ostreopsis cf. ovata on fertilization and early development of the sea urchin Lytechinus variegatus . Blooms of the benthic dinoflagellate Ostreopsis cf. ovata have been record"
+      },
+      {
+        "extra_tokens": 28,
+        "doc_index": 107791,
+        "preview": "Activation of α7 nicotinic acetylcholine receptors increases intracellular cAMP levels via activation of AC1 in hippocampal neurons . The activation of α7 nAChRs has been shown to improve hippocampal-dependent learning a"
+      },
+      {
+        "extra_tokens": 28,
+        "doc_index": 37906,
+        "preview": "The ends of tropomyosin are major determinants of actin affinity and myosin subfragment 1-induced binding to F-actin in the open state . Tropomyosin ( TM ) is thought to exist in equilibrium between two states on F-actin"
+      },
+      {
+        "extra_tokens": 27,
+        "doc_index": 80574,
+        "preview": "[ Effects of n-3 polyunsaturated fatty acids on hemorheology and coagulation in atherosclerotic rats ] . To investigate the effect of n-3 polyunsaturated fatty acids ( n-3PUFAs ) on the hemorheology and coagulation funct"
+      }
+    ],
+    "hybrid_best_20_vs_P2": [
+      {
+        "tokens_saved": 66,
+        "doc_index": 41853,
+        "preview": "Soluble receptors released during acute pancreatitis interfere with the detection of tumor necrosis factor-alpha . To evaluate the interfering effect of tumor necrosis factor-alpha soluble receptor when measuring circula"
+      },
+      {
+        "tokens_saved": 51,
+        "doc_index": 184399,
+        "preview": "Effect of Remote Ischemic Conditioning on Organ Transplantation : A Meta-Analysis of Randomized Controlled Trials . Remote ischemic conditioning ( RIC ) has shown great advantages in protecting organs from ischemia-reper"
+      },
+      {
+        "tokens_saved": 45,
+        "doc_index": 116990,
+        "preview": "USP7 promotes cell proliferation through the stabilization of Ki-67 protein in non-small cell lung cancer cells . The Ki-67 antigen ( Ki-67 ) is the most reliable immunohistochemical marker for evaluation of cell prolife"
+      },
+      {
+        "tokens_saved": 44,
+        "doc_index": 73692,
+        "preview": "Combined survival analysis of prospective clinical trials of gefitinib for non-small cell lung cancer with EGFR mutations . Somatic mutations of the epidermal growth factor receptor ( EGFR ) gene are associated with an i"
+      },
+      {
+        "tokens_saved": 40,
+        "doc_index": 128047,
+        "preview": "Hesperidin suppresses the migration and invasion of non-small cell lung cancer cells by inhibiting the SDF-1 / CXCR-4 pathway . The present study aimed to investigate the ability of hesperidin to suppress the migration a"
+      },
+      {
+        "tokens_saved": 40,
+        "doc_index": 99737,
+        "preview": "Platinum doublets as first-line treatment for elderly patients with advanced non-small cell lung cancer . AIMS AND More than 50 % of patients with advanced non-small cell lung cancer are diagnosed in the elderly . Few pr"
+      },
+      {
+        "tokens_saved": 40,
+        "doc_index": 90903,
+        "preview": "Prevalence and outcomes of pediatric in-hospital cardiopulmonary resuscitation in the United States : an analysis of the Kids ' Inpatient Database * . Population-based data on pediatric in-hospital cardiopulmonary resusc"
+      },
+      {
+        "tokens_saved": 39,
+        "doc_index": 154349,
+        "preview": "The Effects of Salvia miltiorrhiza on Reproduction and Metabolism in Women with Polycystic Ovary Syndrome : A Systematic Review and Meta-Analysis . Polycystic ovary syndrome ( PCOS ) is the most common endocrine disorder"
+      },
+      {
+        "tokens_saved": 39,
+        "doc_index": 92818,
+        "preview": "Predictors of mortality in patients with cardiovascular implantable electronic device infections . Infection reduces survival in cardiovascular implantable electronic device ( CIED ) recipients . However , the clinical p"
+      },
+      {
+        "tokens_saved": 38,
+        "doc_index": 36163,
+        "preview": "Role of mitogen-activated protein kinase and phosphoinositide 3-kinase in the differentiation of rat pancreatic AR42J cells induced by hepatocyte growth factor . AIMS / HYPOTHESIS : Pancreatic AR42J cells express both ex"
+      },
+      {
+        "tokens_saved": 38,
+        "doc_index": 7409,
+        "preview": "Linkage relationship of X-linked juvenile retinoschisis with Xp22.1-p22.3 probes . Linkage analysis was performed to evaluate the relationship between the locus for X-linked juvenile retinoschisis ( RS ) and five X-chrom"
+      },
+      {
+        "tokens_saved": 37,
+        "doc_index": 180417,
+        "preview": "Burden of diabetic ketoacidosis among patients with diabetes mellitus in Ethiopia : a systematic review and meta-analysis . This systematic review and meta-analysis aimed to assess the magnitude and determinants of diabe"
+      },
+      {
+        "tokens_saved": 37,
+        "doc_index": 171804,
+        "preview": "Effects of second responder programs on repeat incidents of family abuse : An updated systematic review and meta-analysis . Family abuse is a recurrent phenomenon within a select population of households . This form of a"
+      },
+      {
+        "tokens_saved": 37,
+        "doc_index": 151481,
+        "preview": "Smoking history and the efficacy of immune checkpoint inhibitors in patients with advanced non-small cell lung cancer : a systematic review and meta-analysis . Some studies imply a strong correlation between smoking hist"
+      },
+      {
+        "tokens_saved": 37,
+        "doc_index": 103255,
+        "preview": "Budesonide for maintenance of remission in Crohn 's disease . Corticosteroids are effective for induction , but not maintenance of remission in Crohn 's disease . Significant concerns exist regarding the risk for adverse"
+      },
+      {
+        "tokens_saved": 37,
+        "doc_index": 73369,
+        "preview": "A cohort study of thiazolidinediones and fractures in older adults with diabetes . Thiazolidenediones ( TZDs ) are selective ligands of peroxisome-proliferator-activated receptor-gamma and have been shown to reduce bone "
+      },
+      {
+        "tokens_saved": 37,
+        "doc_index": 59471,
+        "preview": "Cost-minimization analysis for Portugal of five doublet chemotherapy regimens from two phase III trials in the treatment of advanced non-small cell lung cancer . Economic evaluations of chemotherapy regimens for stage II"
+      },
+      {
+        "tokens_saved": 36,
+        "doc_index": 108842,
+        "preview": "Nonsteroidal anti-inflammatory drugs ( NSAIDs ) and non-opioids for acute renal colic . Renal colic is acute pain caused by urinary stones . The prevalence of urinary stones is between 10 % and 15 % in the United States "
+      },
+      {
+        "tokens_saved": 36,
+        "doc_index": 101114,
+        "preview": "Prognostic value of secreted phosphoprotein-1 in pleural effusion associated with non-small cell lung cancer . Malignant pleural effusion ( MPE ) is a common complication of advanced lung cancer . Research has shown that"
+      },
+      {
+        "tokens_saved": 36,
+        "doc_index": 85592,
+        "preview": "Surveillance for waterborne disease outbreaks associated with drinking water---United States , 2007--2008 . PROBLEM / CONDITION : Since 1971 , CDC , the Environmental Protection Agency ( EPA ) , and the Council of State "
+      }
+    ]
+  },
+  "monitored_symbols": {
+    "HYBRID70_30": {
+      "%": true,
+      "/": true,
+      ":": true,
+      "=": true,
+      ";": true,
+      "+": true,
+      "-": true,
+      "<": true,
+      "[": true,
+      "]": true,
+      "\"": true,
+      "±": false,
+      ">": false
+    },
+    "P2_v2": {
+      "%": true,
+      "/": true,
+      ":": true,
+      "=": true,
+      ";": true,
+      "+": true,
+      "-": true,
+      "<": true,
+      "[": true,
+      "]": true,
+      "\"": true,
+      "±": true,
+      ">": true
+    }
+  },
+  "missing_hybrid_symbols": [
+    "±",
+    ">"
+  ],
+  "snippet_token_counts": [
+    {
+      "text": "The difference was statistically significant (p < 0.05; 95% CI, 1.2–3.4).",
+      "HYBRID70_30": 19,
+      "P2_v2": 19,
+      "BioGPT": 19
+    },
+    {
+      "text": "Serum glucose ≥ 7.0 mmol/L; sodium ≤ 135 mmol/L; temperature 37 °C.",
+      "HYBRID70_30": 28,
+      "P2_v2": 28,
+      "BioGPT": 19
+    },
+    {
+      "text": "The dose was 5 μg/mL, and the concentration was 10 μM.",
+      "HYBRID70_30": 21,
+      "P2_v2": 21,
+      "BioGPT": 15
+    },
+    {
+      "text": "NF-κB, TNF-α, IL-6 and H2O2 were quantified by RT-PCR.",
+      "HYBRID70_30": 25,
+      "P2_v2": 25,
+      "BioGPT": 20
+    },
+    {
+      "text": "Patients received 20 mg/kg/day (n = 250; 47.5% female).",
+      "HYBRID70_30": 18,
+      "P2_v2": 18,
+      "BioGPT": 18
+    },
+    {
+      "text": "Fold-change (log2) = −1.25 ± 0.34; adjusted P-value < 0.01.",
+      "HYBRID70_30": 25,
+      "P2_v2": 24,
+      "BioGPT": 21
+    },
+    {
+      "text": "We observed 5 × 10⁻³ mol/L and β-amyloid accumulation.",
+      "HYBRID70_30": 20,
+      "P2_v2": 20,
+      "BioGPT": 16
+    },
+    {
+      "text": "Русский текст: Привет мир; Türkçe sonuçları: ölçüm değerlendirildi.",
+      "HYBRID70_30": 81,
+      "P2_v2": 81,
+      "BioGPT": 48
+    },
+    {
+      "text": "No adverse events occurred in patients with severe COVID-19.",
+      "HYBRID70_30": 9,
+      "P2_v2": 11,
+      "BioGPT": 12
+    },
+    {
+      "text": "Liquid chromatography-tandem mass spectrometry measured metabolites.",
+      "HYBRID70_30": 5,
+      "P2_v2": 9,
+      "BioGPT": 9
+    }
+  ],
+  "round_trip": {
+    "HYBRID70_30": {
+      "tested": 14985,
+      "mismatches": 423,
+      "unknown_count": 0,
+      "mismatch_examples": [
+        {
+          "text": "Omentin and chemerin and their association with obesity in women with polycystic ovary syndrome . We aimed to investigate whether overweight / obesity is associated with omentin and chemerin . The stu",
+          "decoded": "Omentin and chemerin and their association with obesity in women with polycystic ovary syndrome . We aimed to investigate whether overweight / obesity is associated with omentin and chemerin . The stu"
+        },
+        {
+          "text": "Initial clinical experience using the two-stage aspiration technique ( TSAT ) with proximal flow arrest by a balloon guiding catheter for acute ischemic stroke of the anterior circulation . Our initia",
+          "decoded": "Initial clinical experience using the two-stage aspiration technique ( TSAT ) with proximal flow arrest by a balloon guiding catheter for acute ischemic stroke of the anterior circulation . Our initia"
+        },
+        {
+          "text": "Engineering Human TMJ Discs with Protein-Releasing 3D-Printed Scaffolds . The temporomandibular joint ( TMJ ) disc is a heterogeneous fibrocartilaginous tissue positioned between the mandibular condyl",
+          "decoded": "Engineering Human TMJ Discs with Protein-Releasing 3D-Printed Scaffolds . The temporomandibular joint ( TMJ ) disc is a heterogeneous fibrocartilaginous tissue positioned between the mandibular condyl"
+        },
+        {
+          "text": "Isolation of Small Preantral Follicles from the Bovine Ovary Using a Combination of Fragmentation , Homogenization , and Serial Filtration . Understanding the full process of mammalian folliculogenesi",
+          "decoded": "Isolation of Small Preantral Follicles from the Bovine Ovary Using a Combination of Fragmentation , Homogenization , and Serial Filtration . Understanding the full process of mammalian folliculogenesi"
+        },
+        {
+          "text": "Development of highly sensitive electrochemical immunosensor using PPy-MoS2-based nanocomposites modified with 90 MeV C6 + ion beams . The evaluation of electrochemical sensing activity of hydrotherma",
+          "decoded": "Development of highly sensitive electrochemical immunosensor using PPy-MoS2-based nanocomposites modified with 90 MeV C6 + ion beams . The evaluation of electrochemical sensing activity of hydrotherma"
+        }
+      ]
+    },
+    "P2_v2": {
+      "tested": 14985,
+      "mismatches": 423,
+      "unknown_count": 0,
+      "mismatch_examples": [
+        {
+          "text": "Omentin and chemerin and their association with obesity in women with polycystic ovary syndrome . We aimed to investigate whether overweight / obesity is associated with omentin and chemerin . The stu",
+          "decoded": "Omentin and chemerin and their association with obesity in women with polycystic ovary syndrome . We aimed to investigate whether overweight / obesity is associated with omentin and chemerin . The stu"
+        },
+        {
+          "text": "Initial clinical experience using the two-stage aspiration technique ( TSAT ) with proximal flow arrest by a balloon guiding catheter for acute ischemic stroke of the anterior circulation . Our initia",
+          "decoded": "Initial clinical experience using the two-stage aspiration technique ( TSAT ) with proximal flow arrest by a balloon guiding catheter for acute ischemic stroke of the anterior circulation . Our initia"
+        },
+        {
+          "text": "Engineering Human TMJ Discs with Protein-Releasing 3D-Printed Scaffolds . The temporomandibular joint ( TMJ ) disc is a heterogeneous fibrocartilaginous tissue positioned between the mandibular condyl",
+          "decoded": "Engineering Human TMJ Discs with Protein-Releasing 3D-Printed Scaffolds . The temporomandibular joint ( TMJ ) disc is a heterogeneous fibrocartilaginous tissue positioned between the mandibular condyl"
+        },
+        {
+          "text": "Isolation of Small Preantral Follicles from the Bovine Ovary Using a Combination of Fragmentation , Homogenization , and Serial Filtration . Understanding the full process of mammalian folliculogenesi",
+          "decoded": "Isolation of Small Preantral Follicles from the Bovine Ovary Using a Combination of Fragmentation , Homogenization , and Serial Filtration . Understanding the full process of mammalian folliculogenesi"
+        },
+        {
+          "text": "Development of highly sensitive electrochemical immunosensor using PPy-MoS2-based nanocomposites modified with 90 MeV C6 + ion beams . The evaluation of electrochemical sensing activity of hydrotherma",
+          "decoded": "Development of highly sensitive electrochemical immunosensor using PPy-MoS2-based nanocomposites modified with 90 MeV C6 + ion beams . The evaluation of electrochemical sensing activity of hydrotherma"
+        }
+      ]
+    }
+  },
+  "cautions": [
+    "2026 sample has been examined before; not a pristine test",
+    "Model-selected multiword user-defined symbols may affect decode behaviour at word boundaries",
+    "Group D classification is heuristic and may differ from the prior Step3A grouping"
+  ]
+}

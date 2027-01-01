@@ -1,0 +1,6 @@
+cohort,protocol,tokenizer,total_token_ids
+oct20_26_2026_2000,retrospective_frozen_raw_posthoc,P3_HYBRID70_30,675333
+oct20_26_2026_2000,retrospective_frozen_raw_posthoc,FREQUENCY100,676809
+oct20_26_2026_2000,retrospective_frozen_raw_posthoc,BioGPT,677170
+oct20_26_2026_2000,retrospective_frozen_raw_posthoc,RANDOM100,681722
+oct20_26_2026_2000,retrospective_frozen_raw_posthoc,P2_v2_plain,682027

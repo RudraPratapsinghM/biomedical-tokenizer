@@ -1,0 +1,106 @@
+{
+  "type": "EXPLORATORY previously examined data, NOT a pristine independent test",
+  "timestamp_utc": "2026-10-25T19:32:27.623557+00:00",
+  "full_build_manifest": "/content/drive/MyDrive/TRANSFER/tokenizer_ready/HYBRID70_30_FULL/build_manifest.json",
+  "training_terms_sha256": "788760ab3b4bfb6d1cbe9982336f86146bb5929369304cb7e1034dfc22c87d93",
+  "evaluation": {
+    "held_size": 306245199,
+    "held_mtime": 1790768927000000000,
+    "mesh_size": 641394,
+    "mesh_mtime": 1788969439000000000,
+    "docs": 200621,
+    "mesh_count": 27455,
+    "quick": false,
+    "eval_cleaning": "marker removal + whitespace collapse v1"
+  },
+  "models": {
+    "HYBRID70_30": {
+      "fertility": 1.1211171291262683,
+      "total_tokens": 54916427,
+      "ascii_fertility": 1.1106131093332465,
+      "nonascii_fertility": 1.1577231578453908,
+      "mesh": 3.8588963758878165,
+      "mesh_lowercase": 3.2792205427062466,
+      "unknown_tokens": 0,
+      "byte_ids": 228472,
+      "lone_per_100_words": 0.77396820401315,
+      "symbol_pieces_retained": 11
+    },
+    "P2_v2": {
+      "fertility": 1.1376835290359852,
+      "total_tokens": 55727910,
+      "ascii_fertility": 1.1274918034811199,
+      "nonascii_fertility": 1.1732012266136935,
+      "mesh": 3.854562010562739,
+      "mesh_lowercase": 3.2515388818065927,
+      "unknown_tokens": 0,
+      "byte_ids": 228472,
+      "lone_per_100_words": 0.4705507341978038,
+      "symbol_pieces_retained": 13
+    },
+    "BioGPT": {
+      "fertility": 1.1336767444070028,
+      "total_tokens": 55531643,
+      "ascii_fertility": 1.1270026527847146,
+      "nonascii_fertility": 1.1569356485611864,
+      "mesh": 3.8784556547077034,
+      "mesh_lowercase": 3.184847932981242,
+      "unknown_tokens": 1662,
+      "byte_ids": 0,
+      "lone_per_100_words": 0.0
+    }
+  },
+  "comparisons": {
+    "HYBRID_vs_P2_v2": {
+      "general_fertility_gain_pct": 1.4561518635814785,
+      "meSH_regression_pct": 0.1124476740340441,
+      "lowercase_meSH_regression_pct": 0.8513403008815867,
+      "net_tokens_saved": 811483
+    },
+    "HYBRID_vs_BioGPT": {
+      "general_fertility_gain_pct": 1.1078656541820608,
+      "meSH_regression_pct": -0.504305851638287,
+      "lowercase_meSH_regression_pct": 2.9631747483989113,
+      "net_tokens_saved": 615216
+    }
+  },
+  "rules": {
+    "preferred": true,
+    "conditional": true,
+    "beats_biogpt_on_general_fertility": true,
+    "beats_biogpt_on_original_case_mesh": true,
+    "warning": "Pass rules are exploratory only; symbol and lowercase MeSH regressions require separate scrutiny."
+  },
+  "symbol_checks": {
+    "HYBRID70_30": {
+      "%": true,
+      "/": true,
+      ":": true,
+      "=": true,
+      ";": true,
+      "+": true,
+      "-": true,
+      "<": true,
+      "[": true,
+      "]": true,
+      "\"": true,
+      "±": false,
+      ">": false
+    },
+    "P2_v2": {
+      "%": true,
+      "/": true,
+      ":": true,
+      "=": true,
+      ";": true,
+      "+": true,
+      "-": true,
+      "<": true,
+      "[": true,
+      "]": true,
+      "\"": true,
+      "±": true,
+      ">": true
+    }
+  }
+}

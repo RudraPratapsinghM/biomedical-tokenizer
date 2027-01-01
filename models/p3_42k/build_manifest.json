@@ -1,0 +1,19 @@
+{
+  "recipe": "P2_v2 except 100 exact anchored HYBRID70_30 user-defined multiword phrases",
+  "source_sha256": "e838055c862259a9684053c580d5d5d21c5cecd5071875f08fafc9b19a6ba056",
+  "marker_free_sha256": "dbf5afb411d5fc75600ff896987e7211000a9048d0ef55f469acdfd53a9368d5",
+  "lines": 1946904,
+  "base_model_sha256": "4ebfedde689b566e18d3a5f64f6111c59f54d842203caf35f28d76d8d3eb1885",
+  "screen_training_sha256": "904666d7022f25ec65b72fb161d13e7445c16523a73113a257cc8f7d4818dd27",
+  "terms_sha256": "788760ab3b4bfb6d1cbe9982336f86146bb5929369304cb7e1034dfc22c87d93",
+  "vocab_size": 42000,
+  "character_coverage": 0.9995,
+  "input_sentence_size": 5000000,
+  "model_type": "unigram",
+  "byte_fallback": true,
+  "phrase_count": 100,
+  "marker_count": 8,
+  "model_sha256": "2d9f9bebe27fc812cb2f22fb576ce23d9576e2c70512274c9dd035f132cd12c5",
+  "completed_utc": "2026-10-25T19:16:56.530759+00:00",
+  "self_tests_passed": true
+}

@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite this repository if you use its software."
+title: "Biomedical Tokenizer: P1 to P3 Hybrid Phrase Selection"
+type: software
+authors:
+  - family-names: "Singh"
+    given-names: "Rudra Pratap"
+license: MIT

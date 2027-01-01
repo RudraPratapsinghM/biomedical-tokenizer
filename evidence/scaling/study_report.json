@@ -1,0 +1,1453 @@
+{
+  "study": "Full-scale vocabulary sweep and targeted quality checks, exploratory only",
+  "date_utc": "2026-10-26T09:46:33.142020+00:00",
+  "vocabulary_sizes": [
+    48000,
+    64000
+  ],
+  "train_corpus_sha256": "e838055c862259a9684053c580d5d5d21c5cecd5071875f08fafc9b19a6ba056",
+  "train_marker_free_sha256": "dbf5afb411d5fc75600ff896987e7211000a9048d0ef55f469acdfd53a9368d5",
+  "hybrid_terms_sha256": "788760ab3b4bfb6d1cbe9982336f86146bb5929369304cb7e1034dfc22c87d93",
+  "methods": {
+    "eval": "held-out previously examined; 2026 previously examined; neither is untouched",
+    "sampling": "all 200,621 previously examined held-out documents, in original order",
+    "fertility": "total encoded tokens / total whitespace-separated words, no special tokens",
+    "bootstrap": "paired document bootstrap, 500 iterations, relative tokens saved",
+    "normalization": "actual round-trip vs NFKC and whitespace-collapsed expectation"
+  },
+  "models": {
+    "P2_v2_42K": {
+      "vocabulary_size": 42000,
+      "sets": {
+        "held_development": {
+          "fertility": 1.1376835290359852,
+          "tokens": 55727910,
+          "unknown": 0,
+          "byte_ids": 228472,
+          "lone_spaces": 230493
+        },
+        "pubmed_2026": {
+          "fertility": 1.169257832306042,
+          "tokens": 1694962,
+          "unknown": 0,
+          "byte_ids": 10450,
+          "lone_spaces": 8393
+        },
+        "mesh_original": {
+          "fertility": 3.854562010562739,
+          "tokens": 105827,
+          "unknown": 0,
+          "byte_ids": 0,
+          "lone_spaces": 317
+        },
+        "mesh_lowercase": {
+          "fertility": 3.2515388818065927,
+          "tokens": 89271,
+          "unknown": 0,
+          "byte_ids": 0,
+          "lone_spaces": 2021
+        }
+      },
+      "unicode_groups": {
+        "A_ASCII": {
+          "docs": 163440,
+          "fertility": 1.1274918034811199
+        },
+        "B_NONASCII_LATIN_OR_SYMBOLS": {
+          "docs": 20574,
+          "fertility": 1.1522200873558464
+        },
+        "C_MIXED_SCRIPT": {
+          "docs": 16606,
+          "fertility": 1.2004871297901132
+        },
+        "D_HEAVY_NONLATIN": {
+          "docs": 1,
+          "fertility": 11.119741100323624
+        }
+      },
+      "roundtrip": {
+        "tested": 7500,
+        "exact": 7375,
+        "classes": {
+          "exact": 7375,
+          "nfkc_only": 122,
+          "nfkc_and_whitespace": 2,
+          "UNEXPLAINED": 1
+        },
+        "examples": [
+          {
+            "category": "nfkc_only",
+            "position": 901,
+            "original": "'ive performance , with a high µC * value of up to 168.89 F cm-1 V-1 s-1 and a low Vth of 0.13 V'",
+            "decoded": "'ive performance , with a high μC * value of up to 168.89 F cm-1 V-1 s-1 and a low Vth of 0.13 V'"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 568,
+            "original": "'a nitrate yield rate of 47.38 µg h-1 mgcat -1 with Faradaic efficiency ( NO3 - ) of 18.77 % , o'",
+            "decoded": "'a nitrate yield rate of 47.38 μg h-1 mgcat -1 with Faradaic efficiency ( NO3 - ) of 18.77 % , o'"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 895,
+            "original": "'ter decreases from 3.4 to 2.1 µm , accompanied by an increased conduction transition threshold '",
+            "decoded": "'ter decreases from 3.4 to 2.1 μm , accompanied by an increased conduction transition threshold '"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 319,
+            "original": "', achieving LOQs of 0.24-3.41 µg L-1 and recoveries of 77.0-99.0 % . Real-sample analysis revea'",
+            "decoded": "', achieving LOQs of 0.24-3.41 μg L-1 and recoveries of 77.0-99.0 % . Real-sample analysis revea'"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 1952,
+            "original": "' ) concentration from 0 to 15 µM , with an estimated limit of detection ( LOD ) of around 260 n'",
+            "decoded": "' ) concentration from 0 to 15 μM , with an estimated limit of detection ( LOD ) of around 260 n'"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 849,
+            "original": "'.0 for the first time . Large ‑ scale simulations for nine Chinese lakes indicate that SRCC red'",
+            "decoded": "'.0 for the first time . Large ‐ scale simulations for nine Chinese lakes indicate that SRCC red'"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 737,
+            "original": "' GeneStudio & lt ; sup & gt ; ™ & lt ; / sup & gt ; S5 Prime System , covering 2,484,843 reads '",
+            "decoded": "' GeneStudio & lt ; sup & gt ; TM & lt ; / sup & gt ; S5 Prime System , covering 2,484,843 reads'"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 1152,
+            "original": "'231 breast cancer cells by 50 µM of the transporter compared with untransformed MCF-10A breast '",
+            "decoded": "'231 breast cancer cells by 50 μM of the transporter compared with untransformed MCF-10A breast '"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 387,
+            "original": "'. Although teamwork is a well ‑ established driver of handoffs , prior research suggests that i'",
+            "decoded": "'. Although teamwork is a well ‐ established driver of handoffs , prior research suggests that i'"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 1065,
+            "original": "' 95 % CI : 20.88 to 36.02 ; I ² = 61.8 % ) and 39.33 for control / helplessness ( 95 % CI : 24.'",
+            "decoded": "' 95 % CI : 20.88 to 36.02 ; I 2 = 61.8 % ) and 39.33 for control / helplessness ( 95 % CI : 24.'"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 1145,
+            "original": "'s ranged from 28.52 to 397.63 µM , indicating substantial preliminary concentration margins rel'",
+            "decoded": "'s ranged from 28.52 to 397.63 μM , indicating substantial preliminary concentration margins rel'"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 1301,
+            "original": "'heral oxygen saturation ( SpO ₂ ) / fraction of inspired oxygen ( FiO ₂ ) ratio , rising lactat'",
+            "decoded": "'heral oxygen saturation ( SpO 2 ) / fraction of inspired oxygen ( FiO 2 ) ratio , rising lactat'"
+          }
+        ]
+      },
+      "symbol_piece_presence": {
+        "%": true,
+        "/": true,
+        ":": true,
+        "=": true,
+        ";": true,
+        "+": true,
+        "-": true,
+        "<": true,
+        "[": true,
+        "]": true,
+        "\"": true,
+        "±": true,
+        ">": true
+      }
+    },
+    "HYBRID_42K": {
+      "vocabulary_size": 42000,
+      "sets": {
+        "held_development": {
+          "fertility": 1.1211171291262683,
+          "tokens": 54916427,
+          "unknown": 0,
+          "byte_ids": 228472,
+          "lone_spaces": 379118
+        },
+        "pubmed_2026": {
+          "fertility": 1.1564598632041143,
+          "tokens": 1676410,
+          "unknown": 0,
+          "byte_ids": 10450,
+          "lone_spaces": 12624
+        },
+        "mesh_original": {
+          "fertility": 3.8588963758878165,
+          "tokens": 105946,
+          "unknown": 0,
+          "byte_ids": 0,
+          "lone_spaces": 671
+        },
+        "mesh_lowercase": {
+          "fertility": 3.2792205427062466,
+          "tokens": 90031,
+          "unknown": 0,
+          "byte_ids": 0,
+          "lone_spaces": 3341
+        }
+      },
+      "unicode_groups": {
+        "A_ASCII": {
+          "docs": 163440,
+          "fertility": 1.1106131093332465
+        },
+        "B_NONASCII_LATIN_OR_SYMBOLS": {
+          "docs": 20574,
+          "fertility": 1.1383047130314756
+        },
+        "C_MIXED_SCRIPT": {
+          "docs": 16606,
+          "fertility": 1.1829268865497435
+        },
+        "D_HEAVY_NONLATIN": {
+          "docs": 1,
+          "fertility": 11.119741100323624
+        }
+      },
+      "roundtrip": {
+        "tested": 7500,
+        "exact": 7375,
+        "classes": {
+          "exact": 7375,
+          "nfkc_only": 122,
+          "nfkc_and_whitespace": 2,
+          "UNEXPLAINED": 1
+        },
+        "examples": [
+          {
+            "category": "nfkc_only",
+            "position": 901,
+            "original": "'ive performance , with a high µC * value of up to 168.89 F cm-1 V-1 s-1 and a low Vth of 0.13 V'",
+            "decoded": "'ive performance , with a high μC * value of up to 168.89 F cm-1 V-1 s-1 and a low Vth of 0.13 V'"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 568,
+            "original": "'a nitrate yield rate of 47.38 µg h-1 mgcat -1 with Faradaic efficiency ( NO3 - ) of 18.77 % , o'",
+            "decoded": "'a nitrate yield rate of 47.38 μg h-1 mgcat -1 with Faradaic efficiency ( NO3 - ) of 18.77 % , o'"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 895,
+            "original": "'ter decreases from 3.4 to 2.1 µm , accompanied by an increased conduction transition threshold '",
+            "decoded": "'ter decreases from 3.4 to 2.1 μm , accompanied by an increased conduction transition threshold '"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 319,
+            "original": "', achieving LOQs of 0.24-3.41 µg L-1 and recoveries of 77.0-99.0 % . Real-sample analysis revea'",
+            "decoded": "', achieving LOQs of 0.24-3.41 μg L-1 and recoveries of 77.0-99.0 % . Real-sample analysis revea'"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 1952,
+            "original": "' ) concentration from 0 to 15 µM , with an estimated limit of detection ( LOD ) of around 260 n'",
+            "decoded": "' ) concentration from 0 to 15 μM , with an estimated limit of detection ( LOD ) of around 260 n'"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 849,
+            "original": "'.0 for the first time . Large ‑ scale simulations for nine Chinese lakes indicate that SRCC red'",
+            "decoded": "'.0 for the first time . Large ‐ scale simulations for nine Chinese lakes indicate that SRCC red'"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 737,
+            "original": "' GeneStudio & lt ; sup & gt ; ™ & lt ; / sup & gt ; S5 Prime System , covering 2,484,843 reads '",
+            "decoded": "' GeneStudio & lt ; sup & gt ; TM & lt ; / sup & gt ; S5 Prime System , covering 2,484,843 reads'"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 1152,
+            "original": "'231 breast cancer cells by 50 µM of the transporter compared with untransformed MCF-10A breast '",
+            "decoded": "'231 breast cancer cells by 50 μM of the transporter compared with untransformed MCF-10A breast '"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 387,
+            "original": "'. Although teamwork is a well ‑ established driver of handoffs , prior research suggests that i'",
+            "decoded": "'. Although teamwork is a well ‐ established driver of handoffs , prior research suggests that i'"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 1065,
+            "original": "' 95 % CI : 20.88 to 36.02 ; I ² = 61.8 % ) and 39.33 for control / helplessness ( 95 % CI : 24.'",
+            "decoded": "' 95 % CI : 20.88 to 36.02 ; I 2 = 61.8 % ) and 39.33 for control / helplessness ( 95 % CI : 24.'"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 1145,
+            "original": "'s ranged from 28.52 to 397.63 µM , indicating substantial preliminary concentration margins rel'",
+            "decoded": "'s ranged from 28.52 to 397.63 μM , indicating substantial preliminary concentration margins rel'"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 1301,
+            "original": "'heral oxygen saturation ( SpO ₂ ) / fraction of inspired oxygen ( FiO ₂ ) ratio , rising lactat'",
+            "decoded": "'heral oxygen saturation ( SpO 2 ) / fraction of inspired oxygen ( FiO 2 ) ratio , rising lactat'"
+          }
+        ]
+      },
+      "symbol_piece_presence": {
+        "%": true,
+        "/": true,
+        ":": true,
+        "=": true,
+        ";": true,
+        "+": true,
+        "-": true,
+        "<": true,
+        "[": true,
+        "]": true,
+        "\"": true,
+        "±": false,
+        ">": false
+      }
+    },
+    "PLAIN_48K": {
+      "vocabulary_size": 48000,
+      "sets": {
+        "held_development": {
+          "fertility": 1.1294874499593395,
+          "tokens": 55326436,
+          "unknown": 0,
+          "byte_ids": 228472,
+          "lone_spaces": 213304
+        },
+        "pubmed_2026": {
+          "fertility": 1.1601953635645572,
+          "tokens": 1681825,
+          "unknown": 0,
+          "byte_ids": 10450,
+          "lone_spaces": 7958
+        },
+        "mesh_original": {
+          "fertility": 3.687780003642324,
+          "tokens": 101248,
+          "unknown": 0,
+          "byte_ids": 0,
+          "lone_spaces": 340
+        },
+        "mesh_lowercase": {
+          "fertility": 3.1706428701511564,
+          "tokens": 87050,
+          "unknown": 0,
+          "byte_ids": 0,
+          "lone_spaces": 1818
+        }
+      },
+      "unicode_groups": {
+        "A_ASCII": {
+          "docs": 163440,
+          "fertility": 1.1194176379575476
+        },
+        "B_NONASCII_LATIN_OR_SYMBOLS": {
+          "docs": 20574,
+          "fertility": 1.1437640927232051
+        },
+        "C_MIXED_SCRIPT": {
+          "docs": 16606,
+          "fertility": 1.1916461596468821
+        },
+        "D_HEAVY_NONLATIN": {
+          "docs": 1,
+          "fertility": 11.116504854368932
+        }
+      },
+      "roundtrip": {
+        "tested": 7500,
+        "exact": 7375,
+        "classes": {
+          "exact": 7375,
+          "nfkc_only": 122,
+          "nfkc_and_whitespace": 2,
+          "UNEXPLAINED": 1
+        },
+        "examples": [
+          {
+            "category": "nfkc_only",
+            "position": 901,
+            "original": "'ive performance , with a high µC * value of up to 168.89 F cm-1 V-1 s-1 and a low Vth of 0.13 V'",
+            "decoded": "'ive performance , with a high μC * value of up to 168.89 F cm-1 V-1 s-1 and a low Vth of 0.13 V'"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 568,
+            "original": "'a nitrate yield rate of 47.38 µg h-1 mgcat -1 with Faradaic efficiency ( NO3 - ) of 18.77 % , o'",
+            "decoded": "'a nitrate yield rate of 47.38 μg h-1 mgcat -1 with Faradaic efficiency ( NO3 - ) of 18.77 % , o'"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 895,
+            "original": "'ter decreases from 3.4 to 2.1 µm , accompanied by an increased conduction transition threshold '",
+            "decoded": "'ter decreases from 3.4 to 2.1 μm , accompanied by an increased conduction transition threshold '"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 319,
+            "original": "', achieving LOQs of 0.24-3.41 µg L-1 and recoveries of 77.0-99.0 % . Real-sample analysis revea'",
+            "decoded": "', achieving LOQs of 0.24-3.41 μg L-1 and recoveries of 77.0-99.0 % . Real-sample analysis revea'"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 1952,
+            "original": "' ) concentration from 0 to 15 µM , with an estimated limit of detection ( LOD ) of around 260 n'",
+            "decoded": "' ) concentration from 0 to 15 μM , with an estimated limit of detection ( LOD ) of around 260 n'"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 849,
+            "original": "'.0 for the first time . Large ‑ scale simulations for nine Chinese lakes indicate that SRCC red'",
+            "decoded": "'.0 for the first time . Large ‐ scale simulations for nine Chinese lakes indicate that SRCC red'"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 737,
+            "original": "' GeneStudio & lt ; sup & gt ; ™ & lt ; / sup & gt ; S5 Prime System , covering 2,484,843 reads '",
+            "decoded": "' GeneStudio & lt ; sup & gt ; TM & lt ; / sup & gt ; S5 Prime System , covering 2,484,843 reads'"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 1152,
+            "original": "'231 breast cancer cells by 50 µM of the transporter compared with untransformed MCF-10A breast '",
+            "decoded": "'231 breast cancer cells by 50 μM of the transporter compared with untransformed MCF-10A breast '"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 387,
+            "original": "'. Although teamwork is a well ‑ established driver of handoffs , prior research suggests that i'",
+            "decoded": "'. Although teamwork is a well ‐ established driver of handoffs , prior research suggests that i'"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 1065,
+            "original": "' 95 % CI : 20.88 to 36.02 ; I ² = 61.8 % ) and 39.33 for control / helplessness ( 95 % CI : 24.'",
+            "decoded": "' 95 % CI : 20.88 to 36.02 ; I 2 = 61.8 % ) and 39.33 for control / helplessness ( 95 % CI : 24.'"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 1145,
+            "original": "'s ranged from 28.52 to 397.63 µM , indicating substantial preliminary concentration margins rel'",
+            "decoded": "'s ranged from 28.52 to 397.63 μM , indicating substantial preliminary concentration margins rel'"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 1301,
+            "original": "'heral oxygen saturation ( SpO ₂ ) / fraction of inspired oxygen ( FiO ₂ ) ratio , rising lactat'",
+            "decoded": "'heral oxygen saturation ( SpO 2 ) / fraction of inspired oxygen ( FiO 2 ) ratio , rising lactat'"
+          }
+        ]
+      },
+      "symbol_piece_presence": {
+        "%": true,
+        "/": true,
+        ":": true,
+        "=": true,
+        ";": true,
+        "+": true,
+        "-": true,
+        "<": true,
+        "[": true,
+        "]": true,
+        "\"": true,
+        "±": true,
+        ">": true
+      }
+    },
+    "HYBRID_48K": {
+      "vocabulary_size": 48000,
+      "sets": {
+        "held_development": {
+          "fertility": 1.1126979144435616,
+          "tokens": 54504023,
+          "unknown": 0,
+          "byte_ids": 228472,
+          "lone_spaces": 354320
+        },
+        "pubmed_2026": {
+          "fertility": 1.1472366610214506,
+          "tokens": 1663040,
+          "unknown": 0,
+          "byte_ids": 10450,
+          "lone_spaces": 11964
+        },
+        "mesh_original": {
+          "fertility": 3.6991804771444183,
+          "tokens": 101561,
+          "unknown": 0,
+          "byte_ids": 0,
+          "lone_spaces": 671
+        },
+        "mesh_lowercase": {
+          "fertility": 3.199016572573302,
+          "tokens": 87829,
+          "unknown": 0,
+          "byte_ids": 0,
+          "lone_spaces": 3155
+        }
+      },
+      "unicode_groups": {
+        "A_ASCII": {
+          "docs": 163440,
+          "fertility": 1.102305035299088
+        },
+        "B_NONASCII_LATIN_OR_SYMBOLS": {
+          "docs": 20574,
+          "fertility": 1.1296646763513183
+        },
+        "C_MIXED_SCRIPT": {
+          "docs": 16606,
+          "fertility": 1.173898033247633
+        },
+        "D_HEAVY_NONLATIN": {
+          "docs": 1,
+          "fertility": 11.119741100323624
+        }
+      },
+      "roundtrip": {
+        "tested": 7500,
+        "exact": 7375,
+        "classes": {
+          "exact": 7375,
+          "nfkc_only": 122,
+          "nfkc_and_whitespace": 2,
+          "UNEXPLAINED": 1
+        },
+        "examples": [
+          {
+            "category": "nfkc_only",
+            "position": 901,
+            "original": "'ive performance , with a high µC * value of up to 168.89 F cm-1 V-1 s-1 and a low Vth of 0.13 V'",
+            "decoded": "'ive performance , with a high μC * value of up to 168.89 F cm-1 V-1 s-1 and a low Vth of 0.13 V'"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 568,
+            "original": "'a nitrate yield rate of 47.38 µg h-1 mgcat -1 with Faradaic efficiency ( NO3 - ) of 18.77 % , o'",
+            "decoded": "'a nitrate yield rate of 47.38 μg h-1 mgcat -1 with Faradaic efficiency ( NO3 - ) of 18.77 % , o'"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 895,
+            "original": "'ter decreases from 3.4 to 2.1 µm , accompanied by an increased conduction transition threshold '",
+            "decoded": "'ter decreases from 3.4 to 2.1 μm , accompanied by an increased conduction transition threshold '"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 319,
+            "original": "', achieving LOQs of 0.24-3.41 µg L-1 and recoveries of 77.0-99.0 % . Real-sample analysis revea'",
+            "decoded": "', achieving LOQs of 0.24-3.41 μg L-1 and recoveries of 77.0-99.0 % . Real-sample analysis revea'"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 1952,
+            "original": "' ) concentration from 0 to 15 µM , with an estimated limit of detection ( LOD ) of around 260 n'",
+            "decoded": "' ) concentration from 0 to 15 μM , with an estimated limit of detection ( LOD ) of around 260 n'"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 849,
+            "original": "'.0 for the first time . Large ‑ scale simulations for nine Chinese lakes indicate that SRCC red'",
+            "decoded": "'.0 for the first time . Large ‐ scale simulations for nine Chinese lakes indicate that SRCC red'"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 737,
+            "original": "' GeneStudio & lt ; sup & gt ; ™ & lt ; / sup & gt ; S5 Prime System , covering 2,484,843 reads '",
+            "decoded": "' GeneStudio & lt ; sup & gt ; TM & lt ; / sup & gt ; S5 Prime System , covering 2,484,843 reads'"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 1152,
+            "original": "'231 breast cancer cells by 50 µM of the transporter compared with untransformed MCF-10A breast '",
+            "decoded": "'231 breast cancer cells by 50 μM of the transporter compared with untransformed MCF-10A breast '"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 387,
+            "original": "'. Although teamwork is a well ‑ established driver of handoffs , prior research suggests that i'",
+            "decoded": "'. Although teamwork is a well ‐ established driver of handoffs , prior research suggests that i'"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 1065,
+            "original": "' 95 % CI : 20.88 to 36.02 ; I ² = 61.8 % ) and 39.33 for control / helplessness ( 95 % CI : 24.'",
+            "decoded": "' 95 % CI : 20.88 to 36.02 ; I 2 = 61.8 % ) and 39.33 for control / helplessness ( 95 % CI : 24.'"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 1145,
+            "original": "'s ranged from 28.52 to 397.63 µM , indicating substantial preliminary concentration margins rel'",
+            "decoded": "'s ranged from 28.52 to 397.63 μM , indicating substantial preliminary concentration margins rel'"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 1301,
+            "original": "'heral oxygen saturation ( SpO ₂ ) / fraction of inspired oxygen ( FiO ₂ ) ratio , rising lactat'",
+            "decoded": "'heral oxygen saturation ( SpO 2 ) / fraction of inspired oxygen ( FiO 2 ) ratio , rising lactat'"
+          }
+        ]
+      },
+      "symbol_piece_presence": {
+        "%": true,
+        "/": true,
+        ":": true,
+        "=": true,
+        ";": true,
+        "+": true,
+        "-": true,
+        "<": true,
+        "[": true,
+        "]": true,
+        "\"": true,
+        "±": false,
+        ">": false
+      }
+    },
+    "PLAIN_64K": {
+      "vocabulary_size": 64000,
+      "sets": {
+        "held_development": {
+          "fertility": 1.1155693001826363,
+          "tokens": 54644674,
+          "unknown": 0,
+          "byte_ids": 228472,
+          "lone_spaces": 195968
+        },
+        "pubmed_2026": {
+          "fertility": 1.1447214930963951,
+          "tokens": 1659394,
+          "unknown": 0,
+          "byte_ids": 10450,
+          "lone_spaces": 7560
+        },
+        "mesh_original": {
+          "fertility": 3.4309233290839556,
+          "tokens": 94196,
+          "unknown": 0,
+          "byte_ids": 0,
+          "lone_spaces": 336
+        },
+        "mesh_lowercase": {
+          "fertility": 3.031396831178292,
+          "tokens": 83227,
+          "unknown": 0,
+          "byte_ids": 0,
+          "lone_spaces": 1630
+        }
+      },
+      "unicode_groups": {
+        "A_ASCII": {
+          "docs": 163440,
+          "fertility": 1.1057343710467347
+        },
+        "B_NONASCII_LATIN_OR_SYMBOLS": {
+          "docs": 20574,
+          "fertility": 1.1295146211627514
+        },
+        "C_MIXED_SCRIPT": {
+          "docs": 16606,
+          "fertility": 1.1762600234597744
+        },
+        "D_HEAVY_NONLATIN": {
+          "docs": 1,
+          "fertility": 11.110032362459547
+        }
+      },
+      "roundtrip": {
+        "tested": 7500,
+        "exact": 7375,
+        "classes": {
+          "exact": 7375,
+          "nfkc_only": 122,
+          "nfkc_and_whitespace": 2,
+          "UNEXPLAINED": 1
+        },
+        "examples": [
+          {
+            "category": "nfkc_only",
+            "position": 901,
+            "original": "'ive performance , with a high µC * value of up to 168.89 F cm-1 V-1 s-1 and a low Vth of 0.13 V'",
+            "decoded": "'ive performance , with a high μC * value of up to 168.89 F cm-1 V-1 s-1 and a low Vth of 0.13 V'"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 568,
+            "original": "'a nitrate yield rate of 47.38 µg h-1 mgcat -1 with Faradaic efficiency ( NO3 - ) of 18.77 % , o'",
+            "decoded": "'a nitrate yield rate of 47.38 μg h-1 mgcat -1 with Faradaic efficiency ( NO3 - ) of 18.77 % , o'"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 895,
+            "original": "'ter decreases from 3.4 to 2.1 µm , accompanied by an increased conduction transition threshold '",
+            "decoded": "'ter decreases from 3.4 to 2.1 μm , accompanied by an increased conduction transition threshold '"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 319,
+            "original": "', achieving LOQs of 0.24-3.41 µg L-1 and recoveries of 77.0-99.0 % . Real-sample analysis revea'",
+            "decoded": "', achieving LOQs of 0.24-3.41 μg L-1 and recoveries of 77.0-99.0 % . Real-sample analysis revea'"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 1952,
+            "original": "' ) concentration from 0 to 15 µM , with an estimated limit of detection ( LOD ) of around 260 n'",
+            "decoded": "' ) concentration from 0 to 15 μM , with an estimated limit of detection ( LOD ) of around 260 n'"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 849,
+            "original": "'.0 for the first time . Large ‑ scale simulations for nine Chinese lakes indicate that SRCC red'",
+            "decoded": "'.0 for the first time . Large ‐ scale simulations for nine Chinese lakes indicate that SRCC red'"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 737,
+            "original": "' GeneStudio & lt ; sup & gt ; ™ & lt ; / sup & gt ; S5 Prime System , covering 2,484,843 reads '",
+            "decoded": "' GeneStudio & lt ; sup & gt ; TM & lt ; / sup & gt ; S5 Prime System , covering 2,484,843 reads'"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 1152,
+            "original": "'231 breast cancer cells by 50 µM of the transporter compared with untransformed MCF-10A breast '",
+            "decoded": "'231 breast cancer cells by 50 μM of the transporter compared with untransformed MCF-10A breast '"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 387,
+            "original": "'. Although teamwork is a well ‑ established driver of handoffs , prior research suggests that i'",
+            "decoded": "'. Although teamwork is a well ‐ established driver of handoffs , prior research suggests that i'"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 1065,
+            "original": "' 95 % CI : 20.88 to 36.02 ; I ² = 61.8 % ) and 39.33 for control / helplessness ( 95 % CI : 24.'",
+            "decoded": "' 95 % CI : 20.88 to 36.02 ; I 2 = 61.8 % ) and 39.33 for control / helplessness ( 95 % CI : 24.'"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 1145,
+            "original": "'s ranged from 28.52 to 397.63 µM , indicating substantial preliminary concentration margins rel'",
+            "decoded": "'s ranged from 28.52 to 397.63 μM , indicating substantial preliminary concentration margins rel'"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 1301,
+            "original": "'heral oxygen saturation ( SpO ₂ ) / fraction of inspired oxygen ( FiO ₂ ) ratio , rising lactat'",
+            "decoded": "'heral oxygen saturation ( SpO 2 ) / fraction of inspired oxygen ( FiO 2 ) ratio , rising lactat'"
+          }
+        ]
+      },
+      "symbol_piece_presence": {
+        "%": true,
+        "/": true,
+        ":": true,
+        "=": true,
+        ";": true,
+        "+": true,
+        "-": true,
+        "<": true,
+        "[": true,
+        "]": true,
+        "\"": true,
+        "±": true,
+        ">": true
+      }
+    },
+    "HYBRID_64K": {
+      "vocabulary_size": 64000,
+      "sets": {
+        "held_development": {
+          "fertility": 1.0983922069042362,
+          "tokens": 53803277,
+          "unknown": 0,
+          "byte_ids": 228472,
+          "lone_spaces": 311222
+        },
+        "pubmed_2026": {
+          "fertility": 1.131477885354976,
+          "tokens": 1640196,
+          "unknown": 0,
+          "byte_ids": 10450,
+          "lone_spaces": 10924
+        },
+        "mesh_original": {
+          "fertility": 3.4408668730650156,
+          "tokens": 94469,
+          "unknown": 0,
+          "byte_ids": 0,
+          "lone_spaces": 544
+        },
+        "mesh_lowercase": {
+          "fertility": 3.0479694044800585,
+          "tokens": 83682,
+          "unknown": 0,
+          "byte_ids": 0,
+          "lone_spaces": 2727
+        }
+      },
+      "unicode_groups": {
+        "A_ASCII": {
+          "docs": 163440,
+          "fertility": 1.0882148784519108
+        },
+        "B_NONASCII_LATIN_OR_SYMBOLS": {
+          "docs": 20574,
+          "fertility": 1.1151266371205435
+        },
+        "C_MIXED_SCRIPT": {
+          "docs": 16606,
+          "fertility": 1.1581497949725028
+        },
+        "D_HEAVY_NONLATIN": {
+          "docs": 1,
+          "fertility": 11.110032362459547
+        }
+      },
+      "roundtrip": {
+        "tested": 7500,
+        "exact": 7375,
+        "classes": {
+          "exact": 7375,
+          "nfkc_only": 122,
+          "nfkc_and_whitespace": 2,
+          "UNEXPLAINED": 1
+        },
+        "examples": [
+          {
+            "category": "nfkc_only",
+            "position": 901,
+            "original": "'ive performance , with a high µC * value of up to 168.89 F cm-1 V-1 s-1 and a low Vth of 0.13 V'",
+            "decoded": "'ive performance , with a high μC * value of up to 168.89 F cm-1 V-1 s-1 and a low Vth of 0.13 V'"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 568,
+            "original": "'a nitrate yield rate of 47.38 µg h-1 mgcat -1 with Faradaic efficiency ( NO3 - ) of 18.77 % , o'",
+            "decoded": "'a nitrate yield rate of 47.38 μg h-1 mgcat -1 with Faradaic efficiency ( NO3 - ) of 18.77 % , o'"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 895,
+            "original": "'ter decreases from 3.4 to 2.1 µm , accompanied by an increased conduction transition threshold '",
+            "decoded": "'ter decreases from 3.4 to 2.1 μm , accompanied by an increased conduction transition threshold '"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 319,
+            "original": "', achieving LOQs of 0.24-3.41 µg L-1 and recoveries of 77.0-99.0 % . Real-sample analysis revea'",
+            "decoded": "', achieving LOQs of 0.24-3.41 μg L-1 and recoveries of 77.0-99.0 % . Real-sample analysis revea'"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 1952,
+            "original": "' ) concentration from 0 to 15 µM , with an estimated limit of detection ( LOD ) of around 260 n'",
+            "decoded": "' ) concentration from 0 to 15 μM , with an estimated limit of detection ( LOD ) of around 260 n'"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 849,
+            "original": "'.0 for the first time . Large ‑ scale simulations for nine Chinese lakes indicate that SRCC red'",
+            "decoded": "'.0 for the first time . Large ‐ scale simulations for nine Chinese lakes indicate that SRCC red'"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 737,
+            "original": "' GeneStudio & lt ; sup & gt ; ™ & lt ; / sup & gt ; S5 Prime System , covering 2,484,843 reads '",
+            "decoded": "' GeneStudio & lt ; sup & gt ; TM & lt ; / sup & gt ; S5 Prime System , covering 2,484,843 reads'"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 1152,
+            "original": "'231 breast cancer cells by 50 µM of the transporter compared with untransformed MCF-10A breast '",
+            "decoded": "'231 breast cancer cells by 50 μM of the transporter compared with untransformed MCF-10A breast '"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 387,
+            "original": "'. Although teamwork is a well ‑ established driver of handoffs , prior research suggests that i'",
+            "decoded": "'. Although teamwork is a well ‐ established driver of handoffs , prior research suggests that i'"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 1065,
+            "original": "' 95 % CI : 20.88 to 36.02 ; I ² = 61.8 % ) and 39.33 for control / helplessness ( 95 % CI : 24.'",
+            "decoded": "' 95 % CI : 20.88 to 36.02 ; I 2 = 61.8 % ) and 39.33 for control / helplessness ( 95 % CI : 24.'"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 1145,
+            "original": "'s ranged from 28.52 to 397.63 µM , indicating substantial preliminary concentration margins rel'",
+            "decoded": "'s ranged from 28.52 to 397.63 μM , indicating substantial preliminary concentration margins rel'"
+          },
+          {
+            "category": "nfkc_only",
+            "position": 1301,
+            "original": "'heral oxygen saturation ( SpO ₂ ) / fraction of inspired oxygen ( FiO ₂ ) ratio , rising lactat'",
+            "decoded": "'heral oxygen saturation ( SpO 2 ) / fraction of inspired oxygen ( FiO 2 ) ratio , rising lactat'"
+          }
+        ]
+      },
+      "symbol_piece_presence": {
+        "%": true,
+        "/": true,
+        ":": true,
+        "=": true,
+        ";": true,
+        "+": true,
+        "-": true,
+        "<": true,
+        "[": true,
+        "]": true,
+        "\"": true,
+        "±": false,
+        ">": false
+      }
+    },
+    "BioGPT": {
+      "vocabulary_size": null,
+      "sets": {
+        "held_development": {
+          "fertility": 1.1336767444070028,
+          "tokens": 55531643,
+          "unknown": 1662,
+          "byte_ids": 0,
+          "lone_spaces": 0
+        },
+        "pubmed_2026": {
+          "fertility": 1.1693875228079373,
+          "tokens": 1695150,
+          "unknown": 24,
+          "byte_ids": 0,
+          "lone_spaces": 0
+        },
+        "mesh_original": {
+          "fertility": 3.8784556547077034,
+          "tokens": 106483,
+          "unknown": 0,
+          "byte_ids": 0,
+          "lone_spaces": 0
+        },
+        "mesh_lowercase": {
+          "fertility": 3.184847932981242,
+          "tokens": 87440,
+          "unknown": 0,
+          "byte_ids": 0,
+          "lone_spaces": 0
+        }
+      },
+      "unicode_groups": {
+        "A_ASCII": {
+          "docs": 163440,
+          "fertility": 1.1270026527847146
+        },
+        "B_NONASCII_LATIN_OR_SYMBOLS": {
+          "docs": 20574,
+          "fertility": 1.1416261269168708
+        },
+        "C_MIXED_SCRIPT": {
+          "docs": 16606,
+          "fertility": 1.1770493462306582
+        },
+        "D_HEAVY_NONLATIN": {
+          "docs": 1,
+          "fertility": 5.326860841423948
+        }
+      }
+    }
+  },
+  "comparisons": {
+    "HYBRID_42K_vs_BioGPT": {
+      "held_development": {
+        "relative_gain_pct": 1.107865654182072,
+        "net_tokens_saved": 615216,
+        "paired_bootstrap_gain_95pct_CI": [
+          1.0905514172127635,
+          1.1241019070344003
+        ]
+      },
+      "pubmed_2026": {
+        "relative_gain_pct": 1.105506887296115,
+        "net_tokens_saved": 18740,
+        "paired_bootstrap_gain_95pct_CI": [
+          1.0056478027657896,
+          1.1908204808642913
+        ]
+      },
+      "mesh_original": {
+        "relative_gain_pct": 0.504305851638287,
+        "net_tokens_saved": 537
+      },
+      "mesh_lowercase": {
+        "relative_gain_pct": -2.9631747483989113,
+        "net_tokens_saved": -2591
+      }
+    },
+    "HYBRID_42K_vs_P2_v2_42K": {
+      "held_development": {
+        "relative_gain_pct": 1.4561518635814674,
+        "net_tokens_saved": 811483,
+        "paired_bootstrap_gain_95pct_CI": [
+          1.4499836230837184,
+          1.4627654166704522
+        ]
+      },
+      "pubmed_2026": {
+        "relative_gain_pct": 1.0945378126471228,
+        "net_tokens_saved": 18552,
+        "paired_bootstrap_gain_95pct_CI": [
+          1.0627924034989151,
+          1.127492144669665
+        ]
+      },
+      "mesh_original": {
+        "relative_gain_pct": -0.1124476740340441,
+        "net_tokens_saved": -119
+      },
+      "mesh_lowercase": {
+        "relative_gain_pct": -0.8513403008815867,
+        "net_tokens_saved": -760
+      }
+    },
+    "PLAIN_48K_vs_P2_v2_42K": {
+      "held_development": {
+        "relative_gain_pct": 0.7204181890187566,
+        "net_tokens_saved": 401474,
+        "paired_bootstrap_gain_95pct_CI": [
+          0.7162022108535404,
+          0.7251160695403094
+        ]
+      },
+      "pubmed_2026": {
+        "relative_gain_pct": 0.7750616238004104,
+        "net_tokens_saved": 13137,
+        "paired_bootstrap_gain_95pct_CI": [
+          0.7507840981442324,
+          0.8004155096115692
+        ]
+      },
+      "mesh_original": {
+        "relative_gain_pct": 4.326873104217254,
+        "net_tokens_saved": 4579
+      },
+      "mesh_lowercase": {
+        "relative_gain_pct": 2.487930010865791,
+        "net_tokens_saved": 2221
+      }
+    },
+    "HYBRID_48K_vs_PLAIN_48K": {
+      "held_development": {
+        "relative_gain_pct": 1.4864738440769965,
+        "net_tokens_saved": 822413,
+        "paired_bootstrap_gain_95pct_CI": [
+          1.4799782922179714,
+          1.493244671444161
+        ]
+      },
+      "pubmed_2026": {
+        "relative_gain_pct": 1.1169414178050618,
+        "net_tokens_saved": 18785,
+        "paired_bootstrap_gain_95pct_CI": [
+          1.08519544847707,
+          1.1497007452017503
+        ]
+      },
+      "mesh_original": {
+        "relative_gain_pct": -0.30914190897597393,
+        "net_tokens_saved": -313
+      },
+      "mesh_lowercase": {
+        "relative_gain_pct": -0.894887995404936,
+        "net_tokens_saved": -779
+      }
+    },
+    "HYBRID_48K_vs_BioGPT": {
+      "held_development": {
+        "relative_gain_pct": 1.8505125086970664,
+        "net_tokens_saved": 1027620,
+        "paired_bootstrap_gain_95pct_CI": [
+          1.8333060574366191,
+          1.8669916025969417
+        ]
+      },
+      "pubmed_2026": {
+        "relative_gain_pct": 1.894227649470548,
+        "net_tokens_saved": 32110,
+        "paired_bootstrap_gain_95pct_CI": [
+          1.7936262069934057,
+          1.9819470346173762
+        ]
+      },
+      "mesh_original": {
+        "relative_gain_pct": 4.622334081496582,
+        "net_tokens_saved": 4922
+      },
+      "mesh_lowercase": {
+        "relative_gain_pct": -0.44487648673376956,
+        "net_tokens_saved": -389
+      }
+    },
+    "PLAIN_64K_vs_P2_v2_42K": {
+      "held_development": {
+        "relative_gain_pct": 1.9437944110949124,
+        "net_tokens_saved": 1083236,
+        "paired_bootstrap_gain_95pct_CI": [
+          1.9363335759916396,
+          1.9519367195999784
+        ]
+      },
+      "pubmed_2026": {
+        "relative_gain_pct": 2.0984541246352406,
+        "net_tokens_saved": 35568,
+        "paired_bootstrap_gain_95pct_CI": [
+          2.0555295806246914,
+          2.1403470339658615
+        ]
+      },
+      "mesh_original": {
+        "relative_gain_pct": 10.990578963780507,
+        "net_tokens_saved": 11631
+      },
+      "mesh_lowercase": {
+        "relative_gain_pct": 6.770395761221448,
+        "net_tokens_saved": 6044
+      }
+    },
+    "HYBRID_64K_vs_PLAIN_64K": {
+      "held_development": {
+        "relative_gain_pct": 1.539760306740967,
+        "net_tokens_saved": 841397,
+        "paired_bootstrap_gain_95pct_CI": [
+          1.533989517885704,
+          1.5461881598579912
+        ]
+      },
+      "pubmed_2026": {
+        "relative_gain_pct": 1.1569283726468815,
+        "net_tokens_saved": 19198,
+        "paired_bootstrap_gain_95pct_CI": [
+          1.1266240958625746,
+          1.189369612947363
+        ]
+      },
+      "mesh_original": {
+        "relative_gain_pct": -0.28982122383116593,
+        "net_tokens_saved": -273
+      },
+      "mesh_lowercase": {
+        "relative_gain_pct": -0.546697586119893,
+        "net_tokens_saved": -455
+      }
+    },
+    "HYBRID_64K_vs_BioGPT": {
+      "held_development": {
+        "relative_gain_pct": 3.112398457218346,
+        "net_tokens_saved": 1728366,
+        "paired_bootstrap_gain_95pct_CI": [
+          3.0953586549311867,
+          3.1286265980803933
+        ]
+      },
+      "pubmed_2026": {
+        "relative_gain_pct": 3.2418370055747325,
+        "net_tokens_saved": 54954,
+        "paired_bootstrap_gain_95pct_CI": [
+          3.1423549649395968,
+          3.3299759264037836
+        ]
+      },
+      "mesh_original": {
+        "relative_gain_pct": 11.282552144473767,
+        "net_tokens_saved": 12014
+      },
+      "mesh_lowercase": {
+        "relative_gain_pct": 4.297804208600187,
+        "net_tokens_saved": 3758
+      }
+    }
+  },
+  "roundtrips": {},
+  "scientific_snippets": [
+    {
+      "text": "The difference was statistically significant (p < 0.05; 95% CI, 1.2–3.4).",
+      "tokens": {
+        "P2_v2_42K": 19,
+        "HYBRID_42K": 19,
+        "PLAIN_48K": 19,
+        "HYBRID_48K": 19,
+        "PLAIN_64K": 19,
+        "HYBRID_64K": 19,
+        "BioGPT": 19
+      }
+    },
+    {
+      "text": "Serum glucose ≥ 7.0 mmol/L; sodium ≤ 135 mmol/L; temperature 37 °C.",
+      "tokens": {
+        "P2_v2_42K": 28,
+        "HYBRID_42K": 28,
+        "PLAIN_48K": 28,
+        "HYBRID_48K": 28,
+        "PLAIN_64K": 28,
+        "HYBRID_64K": 28,
+        "BioGPT": 19
+      }
+    },
+    {
+      "text": "The dose was 5 μg/mL, and the concentration was 10 μM.",
+      "tokens": {
+        "P2_v2_42K": 21,
+        "HYBRID_42K": 21,
+        "PLAIN_48K": 21,
+        "HYBRID_48K": 21,
+        "PLAIN_64K": 21,
+        "HYBRID_64K": 21,
+        "BioGPT": 15
+      }
+    },
+    {
+      "text": "NF-κB, TNF-α, IL-6 and H2O2 were quantified by RT-PCR.",
+      "tokens": {
+        "P2_v2_42K": 25,
+        "HYBRID_42K": 25,
+        "PLAIN_48K": 25,
+        "HYBRID_48K": 25,
+        "PLAIN_64K": 25,
+        "HYBRID_64K": 25,
+        "BioGPT": 20
+      }
+    },
+    {
+      "text": "Fold-change (log2) = −1.25 ± 0.34; adjusted P-value < 0.01.",
+      "tokens": {
+        "P2_v2_42K": 24,
+        "HYBRID_42K": 25,
+        "PLAIN_48K": 24,
+        "HYBRID_48K": 25,
+        "PLAIN_64K": 24,
+        "HYBRID_64K": 25,
+        "BioGPT": 21
+      }
+    },
+    {
+      "text": "We observed 5 × 10⁻³ mol/L and β-amyloid accumulation.",
+      "tokens": {
+        "P2_v2_42K": 20,
+        "HYBRID_42K": 20,
+        "PLAIN_48K": 20,
+        "HYBRID_48K": 20,
+        "PLAIN_64K": 20,
+        "HYBRID_64K": 20,
+        "BioGPT": 16
+      }
+    },
+    {
+      "text": "Русский текст: Привет мир; Türkçe sonuçları: ölçüm değerlendirildi.",
+      "tokens": {
+        "P2_v2_42K": 81,
+        "HYBRID_42K": 81,
+        "PLAIN_48K": 81,
+        "HYBRID_48K": 81,
+        "PLAIN_64K": 81,
+        "HYBRID_64K": 81,
+        "BioGPT": 48
+      }
+    },
+    {
+      "text": "No adverse events occurred in patients with severe COVID-19.",
+      "tokens": {
+        "P2_v2_42K": 11,
+        "HYBRID_42K": 9,
+        "PLAIN_48K": 11,
+        "HYBRID_48K": 9,
+        "PLAIN_64K": 11,
+        "HYBRID_64K": 9,
+        "BioGPT": 12
+      }
+    },
+    {
+      "text": "Liquid chromatography-tandem mass spectrometry measured metabolites.",
+      "tokens": {
+        "P2_v2_42K": 9,
+        "HYBRID_42K": 5,
+        "PLAIN_48K": 9,
+        "HYBRID_48K": 5,
+        "PLAIN_64K": 9,
+        "HYBRID_64K": 5,
+        "BioGPT": 9
+      }
+    }
+  ],
+  "limits": [
+    "Larger vocabularies are NOT size-matched comparisons with BioGPT 42K.",
+    "Corpus already examined in development, so not publication-grade independent validation.",
+    "Raw tokenizer token count is not downstream model quality."
+  ],
+  "worst_regressions": {
+    "HYBRID_48K_vs_PLAIN_48K": [
+      {
+        "delta_tokens": 119,
+        "doc_index": 167188,
+        "sample": "DSM-5 TÜRKÇE ÇEVİRİYE BİR KISMİ ELEŞTİRİ . Sayın Editör , Bu yazıda amaç Türkçe DSM-5 için daha akıcı ve anlaşılabilir ortak bir dil oluşturma çabasıdır . Yöntem : DSM-5'in ya da DSM 'nin 5. baskısının Türkçe ve İngilizce baskıları karşılaştırılmıştır . Bu yazıda ana bölüm 2'ye k"
+      },
+      {
+        "delta_tokens": 38,
+        "doc_index": 86892,
+        "sample": "[ Improvement of cardiac function by recombinant adenovirus Ad-hBNP in rats with chronic heart failure ] . To evaluate the therapeutic effect of hBNP on rats with chronic heart failure ( CHF ) . Thirty CHF rats defined by echocardiography at 12 weeks post abdominal aortic constri"
+      },
+      {
+        "delta_tokens": 37,
+        "doc_index": 23655,
+        "sample": "Identification of tropomyosin as the major shrimp allergen and characterization of its IgE-binding epitopes . The major heat-stable shrimp allergen ( designated as Sa-II ) , capable of provoking IgE-mediated immediate type hypersensitivity reactions after the ingestion of cooked "
+      },
+      {
+        "delta_tokens": 36,
+        "doc_index": 50468,
+        "sample": "Prevention of ginsenoside-induced desensitization of Ca2 + -activated Cl- current by microinjection of inositol hexakisphosphate in Xenopus laevis oocytes : involvement of GRK2 and beta-arrestin I. We demonstrated that ginsenosides , the active ingredient of Panax ginseng , enhan"
+      },
+      {
+        "delta_tokens": 36,
+        "doc_index": 27598,
+        "sample": "The incidence of reflux oesophagitis . A study of endoscopy reports from a defined catchment area in Sweden . Very few epidemiologic data on reflux oesophagitis are available . To estimate the incidence of reflux oesophagitis , all reports ( n = 6733 ) of upper gastrointestinal e"
+      },
+      {
+        "delta_tokens": 33,
+        "doc_index": 162350,
+        "sample": "Menthol versus non-menthol flavouring and switching to e-cigarettes in black and Latinx adult menthol combustible cigarette smokers : secondary analyses from a randomised clinical trial . As the US Food and Drug Administration takes regulatory action on menthol cigarettes , debat"
+      },
+      {
+        "delta_tokens": 32,
+        "doc_index": 82559,
+        "sample": "Experimental study of the relative efficiency of nonlinear and restricted selection indices for ratios including quadratic and cubic terms . A nonlinear selection index ( NL ) method was compared with restricted linear index ( RI ) using two experiments of upward selection for th"
+      },
+      {
+        "delta_tokens": 31,
+        "doc_index": 11910,
+        "sample": "Inhibitory effect of glycyrrhetinic acid on testosterone production in rat gonads . We studied the effects of shakuyaku-kanzo-toh ( a Chinese herbal medicine ) and its components on testosterone production by rat gonads . We used paeoniflorin as a main component of shakuyaku ( pa"
+      },
+      {
+        "delta_tokens": 31,
+        "doc_index": 178965,
+        "sample": "Method validation for ( ultra ) -trace element concentrations in urine for small sample volumes in large epidemiological studies : application to the population-based epidemiological multi-ethnic study of atherosclerosis ( MESA ) . Analysis of essential and non-essential trace el"
+      },
+      {
+        "delta_tokens": 30,
+        "doc_index": 49664,
+        "sample": "Induction of cIAP-2 in human colon cancer cells through PKC delta / NF-kappa B. Activation of protein kinase C ( PKC ) prevents apoptosis in certain cells ; however , the mechanisms are largely unknown . Inhibitors of apoptosis ( IAP ) family members , including NAIP , cIAP-1 , c"
+      },
+      {
+        "delta_tokens": 29,
+        "doc_index": 90685,
+        "sample": "Benefits in cognitive function , blood pressure , and insulin resistance through cocoa flavanol consumption in elderly subjects with mild cognitive impairment : the Cocoa , Cognition , and Aging ( CoCoA ) study . Flavanol consumption is favorably associated with cognitive functio"
+      },
+      {
+        "delta_tokens": 28,
+        "doc_index": 37906,
+        "sample": "The ends of tropomyosin are major determinants of actin affinity and myosin subfragment 1-induced binding to F-actin in the open state . Tropomyosin ( TM ) is thought to exist in equilibrium between two states on F-actin , closed and open [ Geeves , M. A. , and Lehrer , S. S. ( 1"
+      },
+      {
+        "delta_tokens": 28,
+        "doc_index": 83269,
+        "sample": "Assessment of UDP-glucuronosyltransferase catalyzed formation of Picroside II glucuronide in microsomes of different species and recombinant UGTs . This study compared the hepatic glucuronidation of Picroside II in different species and characterized the glucuronidation activitie"
+      },
+      {
+        "delta_tokens": 27,
+        "doc_index": 129110,
+        "sample": "New , optimized , dual-lumen cannula for veno-venous ECMO . The present study was designed to assess in vivo a new , optimized , virtually wall-less , dual-lumen , bi-caval cannula for veno-venous ECMO in comparison to a commercially available cannula . Veno-venous extracorporeal"
+      },
+      {
+        "delta_tokens": 26,
+        "doc_index": 125255,
+        "sample": "Erratum to : Pilot and Feasibility Studies , Vol . 4 . [ This corrects the article DOI : 10.1186 / s40814-017-0145-8 . ] [ This corrects the article DOI : 10.1186 / s40814-017-0149-4 . ] [ This corrects the article DOI : 10.1186 / s40814-017-0151-x . ] [ This corrects the article"
+      }
+    ],
+    "HYBRID_64K_vs_PLAIN_64K": [
+      {
+        "delta_tokens": 125,
+        "doc_index": 167188,
+        "sample": "DSM-5 TÜRKÇE ÇEVİRİYE BİR KISMİ ELEŞTİRİ . Sayın Editör , Bu yazıda amaç Türkçe DSM-5 için daha akıcı ve anlaşılabilir ortak bir dil oluşturma çabasıdır . Yöntem : DSM-5'in ya da DSM 'nin 5. baskısının Türkçe ve İngilizce baskıları karşılaştırılmıştır . Bu yazıda ana bölüm 2'ye k"
+      },
+      {
+        "delta_tokens": 59,
+        "doc_index": 98422,
+        "sample": "Contemporary attitudes and their ideological representation in Flanders ( Belgium ) , Poland , and the Ukraine . The present research tests the validity of a two-dimensional cultural and economic right-wing model of ideology , as well as the relationships between these dimensions"
+      },
+      {
+        "delta_tokens": 39,
+        "doc_index": 86892,
+        "sample": "[ Improvement of cardiac function by recombinant adenovirus Ad-hBNP in rats with chronic heart failure ] . To evaluate the therapeutic effect of hBNP on rats with chronic heart failure ( CHF ) . Thirty CHF rats defined by echocardiography at 12 weeks post abdominal aortic constri"
+      },
+      {
+        "delta_tokens": 36,
+        "doc_index": 157888,
+        "sample": "Strengthening the Collection and Use of Disaggregated Data to Understand and Monitor the Risk and Burden of COVID-19 Among Racialized Populations . There is growing evidence that the risk and burden of COVID-19 infections are not equally distributed across population subgroups an"
+      },
+      {
+        "delta_tokens": 32,
+        "doc_index": 80574,
+        "sample": "[ Effects of n-3 polyunsaturated fatty acids on hemorheology and coagulation in atherosclerotic rats ] . To investigate the effect of n-3 polyunsaturated fatty acids ( n-3PUFAs ) on the hemorheology and coagulation function of high-fat induced atherosclerotic rats and understand "
+      },
+      {
+        "delta_tokens": 30,
+        "doc_index": 184632,
+        "sample": "Multifractal perturbations to multiplicative cascades promote multifractal nonlinearity with asymmetric spectra . Biological and psychological processes have been conceptualized as emerging from intricate multiplicative interactions among component processes across various spatia"
+      },
+      {
+        "delta_tokens": 29,
+        "doc_index": 178965,
+        "sample": "Method validation for ( ultra ) -trace element concentrations in urine for small sample volumes in large epidemiological studies : application to the population-based epidemiological multi-ethnic study of atherosclerosis ( MESA ) . Analysis of essential and non-essential trace el"
+      },
+      {
+        "delta_tokens": 28,
+        "doc_index": 116580,
+        "sample": "[ Not Available ] . Introducción : la categorización del estado nutricional a través del índice de masa corporal ( IMC ) es uno de los recursos de valoración clínica más utilizados en el síndrome metabólico ( SM ) . Sin embargo , es desconocida su capacidad para identificar las d"
+      },
+      {
+        "delta_tokens": 27,
+        "doc_index": 129110,
+        "sample": "New , optimized , dual-lumen cannula for veno-venous ECMO . The present study was designed to assess in vivo a new , optimized , virtually wall-less , dual-lumen , bi-caval cannula for veno-venous ECMO in comparison to a commercially available cannula . Veno-venous extracorporeal"
+      },
+      {
+        "delta_tokens": 27,
+        "doc_index": 80305,
+        "sample": "Nucleophilic addition to 2,3-disubstituted butanal derivatives and their application to natural product synthesis . The reaction of 2,3-anti-2-tert-butyldimethylsiloxy-3-substituted butanal derivative [ anti-B , ( ± ) -10 and ( ± ) -16 ] derived from trans- ( 2,3 ) -epoxy butanoa"
+      },
+      {
+        "delta_tokens": 27,
+        "doc_index": 127538,
+        "sample": "The cucurbitacins D , E , and I from Ecballium elaterium ( L. ) upregulate the LC3 gene and induce cell-cycle arrest in human gastric cancer cell line AGS . Cucurbitacins exhibit a range of anti-cancer functions . We investigated the effects of cucurbitacins D , E , and I purifie"
+      },
+      {
+        "delta_tokens": 26,
+        "doc_index": 161944,
+        "sample": "Correlation and prediction of arterial partial pressure of carbon dioxide from venous umbilical blood gases . Arterial partial pressure of carbon dioxide ( pCO < sub > 2 < / sub > ) samples are lower in children and higher in fetuses when compared with venous samples . The correl"
+      },
+      {
+        "delta_tokens": 26,
+        "doc_index": 125255,
+        "sample": "Erratum to : Pilot and Feasibility Studies , Vol . 4 . [ This corrects the article DOI : 10.1186 / s40814-017-0145-8 . ] [ This corrects the article DOI : 10.1186 / s40814-017-0149-4 . ] [ This corrects the article DOI : 10.1186 / s40814-017-0151-x . ] [ This corrects the article"
+      },
+      {
+        "delta_tokens": 25,
+        "doc_index": 82559,
+        "sample": "Experimental study of the relative efficiency of nonlinear and restricted selection indices for ratios including quadratic and cubic terms . A nonlinear selection index ( NL ) method was compared with restricted linear index ( RI ) using two experiments of upward selection for th"
+      },
+      {
+        "delta_tokens": 25,
+        "doc_index": 156563,
+        "sample": "Association of COVID-19 with impaired endothelial glycocalyx , vascular function and myocardial deformation 4 months after infection . AIMS : SARS-CoV-2 infection may lead to endothelial and vascular dysfunction . We investigated alterations of arterial stiffness , endothelial co"
+      }
+    ]
+  }
+}
